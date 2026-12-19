@@ -1,0 +1,2687 @@
+{
+  "E_ctrl_vox": {
+    "square_axis_aligned": 1.0,
+    "round_axis_aligned": 1.4,
+    "round_oblique": 1.9
+  },
+  "cases": [
+    {
+      "case": "mount_PA12",
+      "role": "reported_table_s4",
+      "material": "PA12",
+      "spec": {
+        "family": "resonator",
+        "kind": "cube_bars",
+        "params": {
+          "c": 0.592174,
+          "w": 0.151304
+        }
+      },
+      "cell_mm": 20.0,
+      "connector_class": "square_axis_aligned",
+      "E_ctrl_vox": 1.0,
+      "nominal_connector_mm": 3.02608,
+      "limits_mm": [
+        0.8
+      ],
+      "voxel_measurements": {
+        "48": {
+          "0": {
+            "resolved": true,
+            "connector_class": "square_axis_aligned",
+            "span_definition": "straight square bars along x,y,z from core face u=0.296087 to 0.703913 a",
+            "nominal_a": 0.151304,
+            "s_junc_a": 0.296087,
+            "span_length_a": 0.407826,
+            "d_span_min_a": 0.16666666666666666,
+            "d_span_max_a": 0.16666666666666666,
+            "d_junc_min_a": 0.16666666666666666,
+            "d_eff_a": 0.16666666666666666,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.16666666666666666,
+              "no_necking": true,
+              "min_interface_voxels": 64
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 18,
+                "n_junc_slices": 6,
+                "span_min_a": 0.16666666666666666,
+                "span_max_a": 0.16666666666666666,
+                "junc_min_a": 0.16666666666666666,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 18,
+                "n_junc_slices": 6,
+                "span_min_a": 0.16666666666666666,
+                "span_max_a": 0.16666666666666666,
+                "junc_min_a": 0.16666666666666666,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 18,
+                "n_junc_slices": 6,
+                "span_min_a": 0.16666666666666666,
+                "span_max_a": 0.16666666666666666,
+                "junc_min_a": 0.16666666666666666,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 3.333333333333333,
+            "d_span_max_mm": 3.333333333333333,
+            "d_junc_min_mm": 3.333333333333333,
+            "d_eff_mm": 3.333333333333333,
+            "nominal_mm": 3.02608
+          },
+          "0.25": {
+            "resolved": true,
+            "connector_class": "square_axis_aligned",
+            "span_definition": "straight square bars along x,y,z from core face u=0.296087 to 0.703913 a",
+            "nominal_a": 0.151304,
+            "s_junc_a": 0.296087,
+            "span_length_a": 0.407826,
+            "d_span_min_a": 0.14583333333333331,
+            "d_span_max_a": 0.14583333333333331,
+            "d_junc_min_a": 0.14583333333333331,
+            "d_eff_a": 0.14583333333333331,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.14583333333333331,
+              "no_necking": true,
+              "min_interface_voxels": 49
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 19,
+                "n_junc_slices": 6,
+                "span_min_a": 0.14583333333333331,
+                "span_max_a": 0.14583333333333331,
+                "junc_min_a": 0.14583333333333331,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 19,
+                "n_junc_slices": 6,
+                "span_min_a": 0.14583333333333331,
+                "span_max_a": 0.14583333333333331,
+                "junc_min_a": 0.14583333333333331,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 19,
+                "n_junc_slices": 6,
+                "span_min_a": 0.14583333333333331,
+                "span_max_a": 0.14583333333333331,
+                "junc_min_a": 0.14583333333333331,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 2.916666666666666,
+            "d_span_max_mm": 2.916666666666666,
+            "d_junc_min_mm": 2.916666666666666,
+            "d_eff_mm": 2.916666666666666,
+            "nominal_mm": 3.02608
+          }
+        },
+        "64": {
+          "0": {
+            "resolved": true,
+            "connector_class": "square_axis_aligned",
+            "span_definition": "straight square bars along x,y,z from core face u=0.296087 to 0.703913 a",
+            "nominal_a": 0.151304,
+            "s_junc_a": 0.296087,
+            "span_length_a": 0.407826,
+            "d_span_min_a": 0.15625,
+            "d_span_max_a": 0.15625,
+            "d_junc_min_a": 0.15625,
+            "d_eff_a": 0.15625,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.15625,
+              "no_necking": true,
+              "min_interface_voxels": 100
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 26,
+                "n_junc_slices": 6,
+                "span_min_a": 0.15625,
+                "span_max_a": 0.15625,
+                "junc_min_a": 0.15625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 26,
+                "n_junc_slices": 6,
+                "span_min_a": 0.15625,
+                "span_max_a": 0.15625,
+                "junc_min_a": 0.15625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 26,
+                "n_junc_slices": 6,
+                "span_min_a": 0.15625,
+                "span_max_a": 0.15625,
+                "junc_min_a": 0.15625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 3.125,
+            "d_span_max_mm": 3.125,
+            "d_junc_min_mm": 3.125,
+            "d_eff_mm": 3.125,
+            "nominal_mm": 3.02608
+          },
+          "0.25": {
+            "resolved": true,
+            "connector_class": "square_axis_aligned",
+            "span_definition": "straight square bars along x,y,z from core face u=0.296087 to 0.703913 a",
+            "nominal_a": 0.151304,
+            "s_junc_a": 0.296087,
+            "span_length_a": 0.407826,
+            "d_span_min_a": 0.15625,
+            "d_span_max_a": 0.15625,
+            "d_junc_min_a": 0.15625,
+            "d_eff_a": 0.15625,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.15625,
+              "no_necking": true,
+              "min_interface_voxels": 100
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 25,
+                "n_junc_slices": 6,
+                "span_min_a": 0.15625,
+                "span_max_a": 0.15625,
+                "junc_min_a": 0.15625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 25,
+                "n_junc_slices": 6,
+                "span_min_a": 0.15625,
+                "span_max_a": 0.15625,
+                "junc_min_a": 0.15625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 25,
+                "n_junc_slices": 6,
+                "span_min_a": 0.15625,
+                "span_max_a": 0.15625,
+                "junc_min_a": 0.15625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 3.125,
+            "d_span_max_mm": 3.125,
+            "d_junc_min_mm": 3.125,
+            "d_eff_mm": 3.125,
+            "nominal_mm": 3.02608
+          }
+        },
+        "96": {
+          "0": {
+            "resolved": true,
+            "connector_class": "square_axis_aligned",
+            "span_definition": "straight square bars along x,y,z from core face u=0.296087 to 0.703913 a",
+            "nominal_a": 0.151304,
+            "s_junc_a": 0.296087,
+            "span_length_a": 0.407826,
+            "d_span_min_a": 0.14583333333333331,
+            "d_span_max_a": 0.14583333333333331,
+            "d_junc_min_a": 0.14583333333333331,
+            "d_eff_a": 0.14583333333333331,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.14583333333333331,
+              "no_necking": true,
+              "min_interface_voxels": 196
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 38,
+                "n_junc_slices": 6,
+                "span_min_a": 0.14583333333333331,
+                "span_max_a": 0.14583333333333331,
+                "junc_min_a": 0.14583333333333331,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 38,
+                "n_junc_slices": 6,
+                "span_min_a": 0.14583333333333331,
+                "span_max_a": 0.14583333333333331,
+                "junc_min_a": 0.14583333333333331,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 38,
+                "n_junc_slices": 6,
+                "span_min_a": 0.14583333333333331,
+                "span_max_a": 0.14583333333333331,
+                "junc_min_a": 0.14583333333333331,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 2.916666666666666,
+            "d_span_max_mm": 2.916666666666666,
+            "d_junc_min_mm": 2.916666666666666,
+            "d_eff_mm": 2.916666666666666,
+            "nominal_mm": 3.02608
+          },
+          "0.25": {
+            "resolved": true,
+            "connector_class": "square_axis_aligned",
+            "span_definition": "straight square bars along x,y,z from core face u=0.296087 to 0.703913 a",
+            "nominal_a": 0.151304,
+            "s_junc_a": 0.296087,
+            "span_length_a": 0.407826,
+            "d_span_min_a": 0.15625,
+            "d_span_max_a": 0.15625,
+            "d_junc_min_a": 0.15625,
+            "d_eff_a": 0.15625,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.15625,
+              "no_necking": true,
+              "min_interface_voxels": 225
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 38,
+                "n_junc_slices": 6,
+                "span_min_a": 0.15625,
+                "span_max_a": 0.15625,
+                "junc_min_a": 0.15625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 38,
+                "n_junc_slices": 6,
+                "span_min_a": 0.15625,
+                "span_max_a": 0.15625,
+                "junc_min_a": 0.15625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 38,
+                "n_junc_slices": 6,
+                "span_min_a": 0.15625,
+                "span_max_a": 0.15625,
+                "junc_min_a": 0.15625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 3.125,
+            "d_span_max_mm": 3.125,
+            "d_junc_min_mm": 3.125,
+            "d_eff_mm": 3.125,
+            "nominal_mm": 3.02608
+          }
+        },
+        "128": {
+          "0": {
+            "resolved": true,
+            "connector_class": "square_axis_aligned",
+            "span_definition": "straight square bars along x,y,z from core face u=0.296087 to 0.703913 a",
+            "nominal_a": 0.151304,
+            "s_junc_a": 0.296087,
+            "span_length_a": 0.407826,
+            "d_span_min_a": 0.15625,
+            "d_span_max_a": 0.15625,
+            "d_junc_min_a": 0.15625,
+            "d_eff_a": 0.15625,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.15625,
+              "no_necking": true,
+              "min_interface_voxels": 400
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 52,
+                "n_junc_slices": 6,
+                "span_min_a": 0.15625,
+                "span_max_a": 0.15625,
+                "junc_min_a": 0.15625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 52,
+                "n_junc_slices": 6,
+                "span_min_a": 0.15625,
+                "span_max_a": 0.15625,
+                "junc_min_a": 0.15625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 52,
+                "n_junc_slices": 6,
+                "span_min_a": 0.15625,
+                "span_max_a": 0.15625,
+                "junc_min_a": 0.15625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 3.125,
+            "d_span_max_mm": 3.125,
+            "d_junc_min_mm": 3.125,
+            "d_eff_mm": 3.125,
+            "nominal_mm": 3.02608
+          },
+          "0.25": {
+            "resolved": true,
+            "connector_class": "square_axis_aligned",
+            "span_definition": "straight square bars along x,y,z from core face u=0.296087 to 0.703913 a",
+            "nominal_a": 0.151304,
+            "s_junc_a": 0.296087,
+            "span_length_a": 0.407826,
+            "d_span_min_a": 0.1484375,
+            "d_span_max_a": 0.1484375,
+            "d_junc_min_a": 0.1484375,
+            "d_eff_a": 0.1484375,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.1484375,
+              "no_necking": true,
+              "min_interface_voxels": 361
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 51,
+                "n_junc_slices": 6,
+                "span_min_a": 0.1484375,
+                "span_max_a": 0.1484375,
+                "junc_min_a": 0.1484375,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 51,
+                "n_junc_slices": 6,
+                "span_min_a": 0.1484375,
+                "span_max_a": 0.1484375,
+                "junc_min_a": 0.1484375,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 51,
+                "n_junc_slices": 6,
+                "span_min_a": 0.1484375,
+                "span_max_a": 0.1484375,
+                "junc_min_a": 0.1484375,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 2.96875,
+            "d_span_max_mm": 2.96875,
+            "d_junc_min_mm": 2.96875,
+            "d_eff_mm": 2.96875,
+            "nominal_mm": 3.02608
+          }
+        }
+      },
+      "bulk_checks": {
+        "64": {
+          "voxel_mm": 0.3125,
+          "solid_est_mm": 2.1875,
+          "void_est_mm": 5.3125,
+          "limits": {
+            "0.8": {
+              "limit_voxels": 2.56,
+              "solid_removed": 0.0,
+              "solid_passed": true,
+              "void_removed": 0.0,
+              "void_passed": true
+            }
+          }
+        },
+        "96": {
+          "voxel_mm": 0.20833333333333334,
+          "solid_est_mm": 1.875,
+          "void_est_mm": 4.375,
+          "limits": {
+            "0.8": {
+              "limit_voxels": 3.84,
+              "solid_removed": 4.017354973484544e-05,
+              "solid_passed": true,
+              "void_removed": 0.0,
+              "void_passed": true
+            }
+          }
+        },
+        "128": {
+          "voxel_mm": 0.15625,
+          "solid_est_mm": 2.03125,
+          "void_est_mm": 4.21875,
+          "limits": {
+            "0.8": {
+              "limit_voxels": 5.12,
+              "solid_removed": 0.00298378861373505,
+              "solid_passed": true,
+              "void_removed": 0.0002707146867730881,
+              "void_passed": true
+            }
+          }
+        }
+      },
+      "exported_contours": {
+        "64": {
+          "method": "marching_cubes",
+          "watertight": true,
+          "n_triangles": 23564,
+          "resolved": true,
+          "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+          "connector_class": "square_axis_aligned",
+          "span_definition": "straight square bars along x,y,z from core face u=0.296087 to 0.703913 a (excluding single-cell wall caps within 1.25 h of walls)",
+          "n_stations_total": 144,
+          "span_min_a": 0.15331193799999993,
+          "span_max_a": 0.1554583202315734,
+          "span_min_mm": 3.0662387599999983,
+          "span_max_mm": 3.109166404631468,
+          "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid."
+        },
+        "96": {
+          "method": "marching_cubes",
+          "watertight": true,
+          "n_triangles": 51068,
+          "resolved": true,
+          "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+          "connector_class": "square_axis_aligned",
+          "span_definition": "straight square bars along x,y,z from core face u=0.296087 to 0.703913 a (excluding single-cell wall caps within 1.25 h of walls)",
+          "n_stations_total": 222,
+          "span_min_a": 0.14932550795049104,
+          "span_max_a": 0.1511549235653542,
+          "span_min_mm": 2.986510159009821,
+          "span_max_mm": 3.023098471307084,
+          "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid."
+        },
+        "128": {
+          "method": "marching_cubes",
+          "watertight": true,
+          "n_triangles": 94268,
+          "resolved": true,
+          "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+          "connector_class": "square_axis_aligned",
+          "span_definition": "straight square bars along x,y,z from core face u=0.296087 to 0.703913 a (excluding single-cell wall caps within 1.25 h of walls)",
+          "n_stations_total": 300,
+          "span_min_a": 0.15263161000000003,
+          "span_max_a": 0.15497990663576505,
+          "span_min_mm": 3.0526322000000006,
+          "span_max_mm": 3.0995981327153013,
+          "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid."
+        }
+      },
+      "archived_v6_stl_contour": {
+        "source_stl": "case1\\session_design\\exports\\cube_bars_7db650ec_08d264\\cell.stl",
+        "watertight": true,
+        "n_triangles": 23564,
+        "resolved": true,
+        "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+        "connector_class": "square_axis_aligned",
+        "span_definition": "straight square bars along x,y,z from core face u=0.296087 to 0.703913 a (excluding single-cell wall caps within 1.25 h of walls)",
+        "n_stations_total": 144,
+        "span_min_a": 0.15331195000000009,
+        "span_max_a": 0.15545829841262115,
+        "span_min_mm": 3.0662390000000017,
+        "span_max_mm": 3.109165968252423,
+        "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid."
+      },
+      "envelopes": {
+        "0.8": {
+          "48_64": {
+            "grids": [
+              48,
+              64
+            ],
+            "limit_mm": 0.8,
+            "d_prev_mm": [
+              3.333333333333333,
+              2.916666666666666
+            ],
+            "d_fine_mm": [
+              3.125,
+              3.125
+            ],
+            "d_mid_mm": 3.125,
+            "u_phase_mm": 0.0,
+            "u_grid_mm": 0.20833333333333393,
+            "u_ctrl_mm": 0.3125,
+            "U_total_mm": 0.5208333333333339,
+            "envelope_mm": [
+              2.604166666666666,
+              3.645833333333334
+            ],
+            "span_connected": true,
+            "junc_connected": true,
+            "junc_no_necking": true,
+            "status": "pass",
+            "passed": true,
+            "resolved": true
+          },
+          "64_96": {
+            "grids": [
+              64,
+              96
+            ],
+            "limit_mm": 0.8,
+            "d_prev_mm": [
+              3.125,
+              3.125
+            ],
+            "d_fine_mm": [
+              2.916666666666666,
+              3.125
+            ],
+            "d_mid_mm": 3.020833333333333,
+            "u_phase_mm": 0.10416666666666696,
+            "u_grid_mm": 0.20833333333333393,
+            "u_ctrl_mm": 0.20833333333333334,
+            "U_total_mm": 0.5208333333333343,
+            "envelope_mm": [
+              2.4999999999999987,
+              3.5416666666666674
+            ],
+            "span_connected": true,
+            "junc_connected": true,
+            "junc_no_necking": true,
+            "status": "pass",
+            "passed": true,
+            "resolved": true
+          },
+          "96_128": {
+            "grids": [
+              96,
+              128
+            ],
+            "limit_mm": 0.8,
+            "d_prev_mm": [
+              2.916666666666666,
+              3.125
+            ],
+            "d_fine_mm": [
+              3.125,
+              2.96875
+            ],
+            "d_mid_mm": 3.046875,
+            "u_phase_mm": 0.078125,
+            "u_grid_mm": 0.20833333333333393,
+            "u_ctrl_mm": 0.15625,
+            "U_total_mm": 0.4427083333333339,
+            "envelope_mm": [
+              2.604166666666666,
+              3.489583333333334
+            ],
+            "span_connected": true,
+            "junc_connected": true,
+            "junc_no_necking": true,
+            "status": "pass",
+            "passed": true,
+            "resolved": true
+          }
+        }
+      },
+      "n192_analysis": {
+        "triggered": false,
+        "reason": "all limits resolved at (96, 128)"
+      }
+    },
+    {
+      "case": "mount_ref_PA12",
+      "role": "reported_table_s4",
+      "material": "PA12",
+      "spec": {
+        "family": "struts",
+        "kind": "octet",
+        "params": {
+          "r": 0.05913,
+          "R": 0.2
+        }
+      },
+      "cell_mm": 20.0,
+      "connector_class": "round_oblique",
+      "E_ctrl_vox": 1.9,
+      "nominal_connector_mm": 2.3652,
+      "limits_mm": [
+        0.8
+      ],
+      "voxel_measurements": {
+        "48": {
+          "0": {
+            "resolved": true,
+            "connector_class": "round_oblique",
+            "span_definition": "24 unique periodic octet struts (L=0.707107 a), free span [0.191059, 0.516048] a between junctions",
+            "nominal_a": 0.11826,
+            "s_junc_a": 0.19105926593599173,
+            "span_length_a": 0.3249882493145641,
+            "n_struts": 24,
+            "n_stations_per_strut": 31,
+            "k_sub": 4,
+            "clearance_entry_a": 0.047202177928975686,
+            "clearance_mid_a": 0.18792621784789723,
+            "d_span_min_a": 0.08730757611583442,
+            "d_span_max_a": 0.10112754082785208,
+            "d_junc_min_a": 0.08730757611583442,
+            "d_eff_a": 0.08730757611583442,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.08730757611583442,
+              "no_necking": true
+            },
+            "strut_min_range_a": [
+              0.08730757611583442,
+              0.08730757611583442
+            ],
+            "d_span_min_mm": 1.7461515223166884,
+            "d_span_max_mm": 2.0225508165570414,
+            "d_junc_min_mm": 1.7461515223166884,
+            "d_eff_mm": 1.7461515223166884,
+            "nominal_mm": 2.3652
+          },
+          "0.25": {
+            "resolved": true,
+            "connector_class": "round_oblique",
+            "span_definition": "24 unique periodic octet struts (L=0.707107 a), free span [0.191059, 0.516048] a between junctions",
+            "nominal_a": 0.11826,
+            "s_junc_a": 0.19105926593599173,
+            "span_length_a": 0.3249882493145641,
+            "n_struts": 24,
+            "n_stations_per_strut": 31,
+            "k_sub": 4,
+            "clearance_entry_a": 0.047202177928975686,
+            "clearance_mid_a": 0.18792621784789723,
+            "d_span_min_a": 0.08854166666666666,
+            "d_span_max_a": 0.09895833333333333,
+            "d_junc_min_a": 0.08854166666666666,
+            "d_eff_a": 0.08854166666666666,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.08854166666666666,
+              "no_necking": true
+            },
+            "strut_min_range_a": [
+              0.08854166666666666,
+              0.09229190180556954
+            ],
+            "d_span_min_mm": 1.770833333333333,
+            "d_span_max_mm": 1.9791666666666665,
+            "d_junc_min_mm": 1.770833333333333,
+            "d_eff_mm": 1.770833333333333,
+            "nominal_mm": 2.3652
+          }
+        },
+        "64": {
+          "0": {
+            "resolved": true,
+            "connector_class": "round_oblique",
+            "span_definition": "24 unique periodic octet struts (L=0.707107 a), free span [0.191059, 0.516048] a between junctions",
+            "nominal_a": 0.11826,
+            "s_junc_a": 0.19105926593599173,
+            "span_length_a": 0.3249882493145641,
+            "n_struts": 24,
+            "n_stations_per_strut": 41,
+            "k_sub": 4,
+            "clearance_entry_a": 0.047202177928975686,
+            "clearance_mid_a": 0.18792621784789723,
+            "d_span_min_a": 0.09512340360848376,
+            "d_span_max_a": 0.11328125,
+            "d_junc_min_a": 0.09512340360848376,
+            "d_eff_a": 0.09512340360848376,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.09512340360848376,
+              "no_necking": true
+            },
+            "strut_min_range_a": [
+              0.09512340360848376,
+              0.09512340360848376
+            ],
+            "d_span_min_mm": 1.9024680721696752,
+            "d_span_max_mm": 2.265625,
+            "d_junc_min_mm": 1.9024680721696752,
+            "d_eff_mm": 1.9024680721696752,
+            "nominal_mm": 2.3652
+          },
+          "0.25": {
+            "resolved": true,
+            "connector_class": "round_oblique",
+            "span_definition": "24 unique periodic octet struts (L=0.707107 a), free span [0.191059, 0.516048] a between junctions",
+            "nominal_a": 0.11826,
+            "s_junc_a": 0.19105926593599173,
+            "span_length_a": 0.3249882493145641,
+            "n_struts": 24,
+            "n_stations_per_strut": 41,
+            "k_sub": 4,
+            "clearance_entry_a": 0.047202177928975686,
+            "clearance_mid_a": 0.18792621784789723,
+            "d_span_min_a": 0.09614454958063146,
+            "d_span_max_a": 0.10437511695352729,
+            "d_junc_min_a": 0.09614454958063146,
+            "d_eff_a": 0.09614454958063146,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.09614454958063146,
+              "no_necking": true
+            },
+            "strut_min_range_a": [
+              0.09614454958063146,
+              0.0973557877789631
+            ],
+            "d_span_min_mm": 1.922890991612629,
+            "d_span_max_mm": 2.0875023390705456,
+            "d_junc_min_mm": 1.922890991612629,
+            "d_eff_mm": 1.922890991612629,
+            "nominal_mm": 2.3652
+          }
+        },
+        "96": {
+          "0": {
+            "resolved": true,
+            "connector_class": "round_oblique",
+            "span_definition": "24 unique periodic octet struts (L=0.707107 a), free span [0.191059, 0.516048] a between junctions",
+            "nominal_a": 0.11826,
+            "s_junc_a": 0.19105926593599173,
+            "span_length_a": 0.3249882493145641,
+            "n_struts": 24,
+            "n_stations_per_strut": 62,
+            "k_sub": 4,
+            "clearance_entry_a": 0.047202177928975686,
+            "clearance_mid_a": 0.18792621784789723,
+            "d_span_min_a": 0.1015625,
+            "d_span_max_a": 0.10574969012628621,
+            "d_junc_min_a": 0.10262531507936475,
+            "d_eff_a": 0.1015625,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.10262531507936475,
+              "no_necking": true
+            },
+            "strut_min_range_a": [
+              0.1015625,
+              0.1015625
+            ],
+            "d_span_min_mm": 2.03125,
+            "d_span_max_mm": 2.114993802525724,
+            "d_junc_min_mm": 2.052506301587295,
+            "d_eff_mm": 2.03125,
+            "nominal_mm": 2.3652
+          },
+          "0.25": {
+            "resolved": true,
+            "connector_class": "round_oblique",
+            "span_definition": "24 unique periodic octet struts (L=0.707107 a), free span [0.191059, 0.516048] a between junctions",
+            "nominal_a": 0.11826,
+            "s_junc_a": 0.19105926593599173,
+            "span_length_a": 0.3249882493145641,
+            "n_struts": 24,
+            "n_stations_per_strut": 62,
+            "k_sub": 4,
+            "clearance_entry_a": 0.047202177928975686,
+            "clearance_mid_a": 0.18792621784789723,
+            "d_span_min_a": 0.10209529054121176,
+            "d_span_max_a": 0.11093749999999998,
+            "d_junc_min_a": 0.10324855813494174,
+            "d_eff_a": 0.10209529054121176,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.10324855813494174,
+              "no_necking": true
+            },
+            "strut_min_range_a": [
+              0.10209529054121176,
+              0.10365761030243323
+            ],
+            "d_span_min_mm": 2.041905810824235,
+            "d_span_max_mm": 2.2187499999999996,
+            "d_junc_min_mm": 2.0649711626988347,
+            "d_eff_mm": 2.041905810824235,
+            "nominal_mm": 2.3652
+          }
+        },
+        "128": {
+          "0": {
+            "resolved": true,
+            "connector_class": "round_oblique",
+            "span_definition": "24 unique periodic octet struts (L=0.707107 a), free span [0.191059, 0.516048] a between junctions",
+            "nominal_a": 0.11826,
+            "s_junc_a": 0.19105926593599173,
+            "span_length_a": 0.3249882493145641,
+            "n_struts": 24,
+            "n_stations_per_strut": 83,
+            "k_sub": 4,
+            "clearance_entry_a": 0.047202177928975686,
+            "clearance_mid_a": 0.18792621784789723,
+            "d_span_min_a": 0.10784716947092596,
+            "d_span_max_a": 0.11105366387366797,
+            "d_junc_min_a": 0.10953183510007776,
+            "d_eff_a": 0.10784716947092596,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.10953183510007776,
+              "no_necking": true
+            },
+            "strut_min_range_a": [
+              0.10784716947092596,
+              0.10784716947092596
+            ],
+            "d_span_min_mm": 2.1569433894185193,
+            "d_span_max_mm": 2.2210732774733595,
+            "d_junc_min_mm": 2.190636702001555,
+            "d_eff_mm": 2.1569433894185193,
+            "nominal_mm": 2.3652
+          },
+          "0.25": {
+            "resolved": true,
+            "connector_class": "round_oblique",
+            "span_definition": "24 unique periodic octet struts (L=0.707107 a), free span [0.191059, 0.516048] a between junctions",
+            "nominal_a": 0.11826,
+            "s_junc_a": 0.19105926593599173,
+            "span_length_a": 0.3249882493145641,
+            "n_struts": 24,
+            "n_stations_per_strut": 83,
+            "k_sub": 4,
+            "clearance_entry_a": 0.047202177928975686,
+            "clearance_mid_a": 0.18792621784789723,
+            "d_span_min_a": 0.10498587377074238,
+            "d_span_max_a": 0.11019918267973337,
+            "d_junc_min_a": 0.10798573604626271,
+            "d_eff_a": 0.10498587377074238,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.10798573604626271,
+              "no_necking": true
+            },
+            "strut_min_range_a": [
+              0.10498587377074238,
+              0.10737285813492392
+            ],
+            "d_span_min_mm": 2.0997174754148475,
+            "d_span_max_mm": 2.2039836535946673,
+            "d_junc_min_mm": 2.1597147209252543,
+            "d_eff_mm": 2.0997174754148475,
+            "nominal_mm": 2.3652
+          }
+        }
+      },
+      "bulk_checks": {
+        "64": {
+          "voxel_mm": 0.3125,
+          "solid_est_mm": 2.03125,
+          "void_est_mm": 5.15625,
+          "limits": {
+            "0.8": {
+              "limit_voxels": 2.56,
+              "solid_removed": 0.0,
+              "solid_passed": true,
+              "void_removed": 0.0,
+              "void_passed": true
+            }
+          }
+        },
+        "96": {
+          "voxel_mm": 0.20833333333333334,
+          "solid_est_mm": 1.9921875,
+          "void_est_mm": 4.375,
+          "limits": {
+            "0.8": {
+              "limit_voxels": 3.84,
+              "solid_removed": 0.0,
+              "solid_passed": true,
+              "void_removed": 0.0,
+              "void_passed": true
+            }
+          }
+        },
+        "128": {
+          "voxel_mm": 0.15625,
+          "solid_est_mm": 2.109375,
+          "void_est_mm": 4.0625,
+          "limits": {
+            "0.8": {
+              "limit_voxels": 5.12,
+              "solid_removed": 0.0,
+              "solid_passed": true,
+              "void_removed": 0.0,
+              "void_passed": true
+            }
+          }
+        }
+      },
+      "exported_contours": {
+        "64": {
+          "method": "marching_cubes",
+          "watertight": true,
+          "n_triangles": 75640,
+          "resolved": true,
+          "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+          "connector_class": "round_oblique",
+          "n_stations_total": 492,
+          "span_min_a": 0.11650137947261119,
+          "span_max_a": 0.1166701271002343,
+          "span_min_mm": 2.3300275894522238,
+          "span_max_mm": 2.333402542004686,
+          "note": "Measured directly on interior struts of the exported triangle surface (excluding struts clipped by single-cell walls); distinct from the binary voxel solid."
+        },
+        "96": {
+          "method": "marching_cubes",
+          "watertight": true,
+          "n_triangles": 165976,
+          "resolved": true,
+          "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+          "connector_class": "round_oblique",
+          "n_stations_total": 744,
+          "span_min_a": 0.11691302720168929,
+          "span_max_a": 0.1174731309387095,
+          "span_min_mm": 2.338260544033786,
+          "span_max_mm": 2.34946261877419,
+          "note": "Measured directly on interior struts of the exported triangle surface (excluding struts clipped by single-cell walls); distinct from the binary voxel solid."
+        },
+        "128": {
+          "method": "marching_cubes",
+          "watertight": true,
+          "n_triangles": 298168,
+          "resolved": true,
+          "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+          "connector_class": "round_oblique",
+          "n_stations_total": 996,
+          "span_min_a": 0.11697814595519229,
+          "span_max_a": 0.11726320795431627,
+          "span_min_mm": 2.339562919103846,
+          "span_max_mm": 2.3452641590863257,
+          "note": "Measured directly on interior struts of the exported triangle surface (excluding struts clipped by single-cell walls); distinct from the binary voxel solid."
+        }
+      },
+      "archived_v6_stl_contour": {
+        "source_stl": "case1\\session_reference\\exports\\octet_688ee126_093755\\cell.stl",
+        "watertight": true,
+        "n_triangles": 75640,
+        "resolved": true,
+        "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+        "connector_class": "round_oblique",
+        "n_stations_total": 492,
+        "span_min_a": 0.11650135348446246,
+        "span_max_a": 0.1166700974689772,
+        "span_min_mm": 2.3300270696892493,
+        "span_max_mm": 2.333401949379544,
+        "note": "Measured directly on interior struts of the exported triangle surface (excluding struts clipped by single-cell walls); distinct from the binary voxel solid."
+      },
+      "envelopes": {
+        "0.8": {
+          "48_64": {
+            "grids": [
+              48,
+              64
+            ],
+            "limit_mm": 0.8,
+            "d_prev_mm": [
+              1.7461515223166884,
+              1.770833333333333
+            ],
+            "d_fine_mm": [
+              1.9024680721696752,
+              1.922890991612629
+            ],
+            "d_mid_mm": 1.9126795318911523,
+            "u_phase_mm": 0.010211459721476968,
+            "u_grid_mm": 0.15631654985298682,
+            "u_ctrl_mm": 0.59375,
+            "U_total_mm": 0.7602780095744638,
+            "envelope_mm": [
+              1.1524015223166884,
+              2.672957541465616
+            ],
+            "span_connected": true,
+            "junc_connected": true,
+            "junc_no_necking": true,
+            "status": "pass",
+            "passed": true,
+            "resolved": true
+          },
+          "64_96": {
+            "grids": [
+              64,
+              96
+            ],
+            "limit_mm": 0.8,
+            "d_prev_mm": [
+              1.9024680721696752,
+              1.922890991612629
+            ],
+            "d_fine_mm": [
+              2.03125,
+              2.041905810824235
+            ],
+            "d_mid_mm": 2.0365779054121176,
+            "u_phase_mm": 0.005327905412117584,
+            "u_grid_mm": 0.12878192783032483,
+            "u_ctrl_mm": 0.3958333333333333,
+            "U_total_mm": 0.5299431665757757,
+            "envelope_mm": [
+              1.506634738836342,
+              2.5665210719878933
+            ],
+            "span_connected": true,
+            "junc_connected": true,
+            "junc_no_necking": true,
+            "status": "pass",
+            "passed": true,
+            "resolved": true
+          },
+          "96_128": {
+            "grids": [
+              96,
+              128
+            ],
+            "limit_mm": 0.8,
+            "d_prev_mm": [
+              2.03125,
+              2.041905810824235
+            ],
+            "d_fine_mm": [
+              2.1569433894185193,
+              2.0997174754148475
+            ],
+            "d_mid_mm": 2.1283304324166834,
+            "u_phase_mm": 0.02861295700183586,
+            "u_grid_mm": 0.12569338941851926,
+            "u_ctrl_mm": 0.296875,
+            "U_total_mm": 0.4511813464203551,
+            "envelope_mm": [
+              1.6771490859963283,
+              2.5795117788370385
+            ],
+            "span_connected": true,
+            "junc_connected": true,
+            "junc_no_necking": true,
+            "status": "pass",
+            "passed": true,
+            "resolved": true
+          }
+        }
+      },
+      "n192_analysis": {
+        "triggered": false,
+        "reason": "all limits resolved at (96, 128)"
+      }
+    },
+    {
+      "case": "filter_PA12",
+      "role": "reported_table_s4",
+      "material": "PA12",
+      "spec": {
+        "family": "resonator",
+        "kind": "sphere_ligaments",
+        "params": {
+          "c": 0.356522,
+          "w": 0.108696
+        }
+      },
+      "cell_mm": 10.0,
+      "connector_class": "round_axis_aligned",
+      "E_ctrl_vox": 1.4,
+      "nominal_connector_mm": 1.08696,
+      "limits_mm": [
+        0.8
+      ],
+      "voxel_measurements": {
+        "48": {
+          "0": {
+            "resolved": true,
+            "connector_class": "round_axis_aligned",
+            "span_definition": "straight round ligaments along x,y,z from core intersection u=0.352355 to 0.647645 a",
+            "nominal_a": 0.108696,
+            "s_junc_a": 0.35235526302298936,
+            "span_length_a": 0.2952894739540213,
+            "d_span_min_a": 0.09316949906249124,
+            "d_span_max_a": 0.09316949906249124,
+            "d_junc_min_a": 0.09316949906249124,
+            "d_eff_a": 0.09316949906249124,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.09316949906249124,
+              "no_necking": true,
+              "min_interface_voxels": 24
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 14,
+                "n_junc_slices": 6,
+                "span_min_a": 0.09316949906249124,
+                "span_max_a": 0.09316949906249124,
+                "junc_min_a": 0.09316949906249124,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 14,
+                "n_junc_slices": 6,
+                "span_min_a": 0.09316949906249124,
+                "span_max_a": 0.09316949906249124,
+                "junc_min_a": 0.09316949906249124,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 14,
+                "n_junc_slices": 6,
+                "span_min_a": 0.09316949906249124,
+                "span_max_a": 0.09316949906249124,
+                "junc_min_a": 0.09316949906249124,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 0.9316949906249123,
+            "d_span_max_mm": 0.9316949906249123,
+            "d_junc_min_mm": 0.9316949906249123,
+            "d_eff_mm": 0.9316949906249123,
+            "nominal_mm": 1.08696
+          },
+          "0.25": {
+            "resolved": true,
+            "connector_class": "round_axis_aligned",
+            "span_definition": "straight round ligaments along x,y,z from core intersection u=0.352355 to 0.647645 a",
+            "nominal_a": 0.108696,
+            "s_junc_a": 0.35235526302298936,
+            "span_length_a": 0.2952894739540213,
+            "d_span_min_a": 0.09047053406895651,
+            "d_span_max_a": 0.09047053406895651,
+            "d_junc_min_a": 0.09047053406895651,
+            "d_eff_a": 0.09047053406895651,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.09047053406895651,
+              "no_necking": true,
+              "min_interface_voxels": 22
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 13,
+                "n_junc_slices": 6,
+                "span_min_a": 0.09047053406895651,
+                "span_max_a": 0.09047053406895651,
+                "junc_min_a": 0.09047053406895651,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 13,
+                "n_junc_slices": 6,
+                "span_min_a": 0.09047053406895651,
+                "span_max_a": 0.09047053406895651,
+                "junc_min_a": 0.09047053406895651,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 13,
+                "n_junc_slices": 6,
+                "span_min_a": 0.09047053406895651,
+                "span_max_a": 0.09047053406895651,
+                "junc_min_a": 0.09047053406895651,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 0.9047053406895651,
+            "d_span_max_mm": 0.9047053406895651,
+            "d_junc_min_mm": 0.9047053406895651,
+            "d_eff_mm": 0.9047053406895651,
+            "nominal_mm": 1.08696
+          }
+        },
+        "64": {
+          "0": {
+            "resolved": true,
+            "connector_class": "round_axis_aligned",
+            "span_definition": "straight round ligaments along x,y,z from core intersection u=0.352355 to 0.647645 a",
+            "nominal_a": 0.108696,
+            "s_junc_a": 0.35235526302298936,
+            "span_length_a": 0.2952894739540213,
+            "d_span_min_a": 0.08838834764831845,
+            "d_span_max_a": 0.08838834764831845,
+            "d_junc_min_a": 0.08838834764831845,
+            "d_eff_a": 0.08838834764831845,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.08838834764831845,
+              "no_necking": true,
+              "min_interface_voxels": 32
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 18,
+                "n_junc_slices": 6,
+                "span_min_a": 0.08838834764831845,
+                "span_max_a": 0.08838834764831845,
+                "junc_min_a": 0.08838834764831845,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 18,
+                "n_junc_slices": 6,
+                "span_min_a": 0.08838834764831845,
+                "span_max_a": 0.08838834764831845,
+                "junc_min_a": 0.08838834764831845,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 18,
+                "n_junc_slices": 6,
+                "span_min_a": 0.08838834764831845,
+                "span_max_a": 0.08838834764831845,
+                "junc_min_a": 0.08838834764831845,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 0.8838834764831844,
+            "d_span_max_mm": 0.8838834764831844,
+            "d_junc_min_mm": 0.8838834764831844,
+            "d_eff_mm": 0.8838834764831844,
+            "nominal_mm": 1.08696
+          },
+          "0.25": {
+            "resolved": true,
+            "connector_class": "round_axis_aligned",
+            "span_definition": "straight round ligaments along x,y,z from core intersection u=0.352355 to 0.647645 a",
+            "nominal_a": 0.108696,
+            "s_junc_a": 0.35235526302298936,
+            "span_length_a": 0.2952894739540213,
+            "d_span_min_a": 0.08907620508587015,
+            "d_span_max_a": 0.08907620508587015,
+            "d_junc_min_a": 0.08907620508587015,
+            "d_eff_a": 0.08907620508587015,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.08907620508587015,
+              "no_necking": true,
+              "min_interface_voxels": 37
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 18,
+                "n_junc_slices": 6,
+                "span_min_a": 0.08907620508587015,
+                "span_max_a": 0.08907620508587015,
+                "junc_min_a": 0.08907620508587015,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 18,
+                "n_junc_slices": 6,
+                "span_min_a": 0.08907620508587015,
+                "span_max_a": 0.08907620508587015,
+                "junc_min_a": 0.08907620508587015,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 18,
+                "n_junc_slices": 6,
+                "span_min_a": 0.08907620508587015,
+                "span_max_a": 0.08907620508587015,
+                "junc_min_a": 0.08907620508587015,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 0.8907620508587015,
+            "d_span_max_mm": 0.8907620508587015,
+            "d_junc_min_mm": 0.8907620508587015,
+            "d_eff_mm": 0.8907620508587015,
+            "nominal_mm": 1.08696
+          }
+        },
+        "96": {
+          "0": {
+            "resolved": true,
+            "connector_class": "round_axis_aligned",
+            "span_definition": "straight round ligaments along x,y,z from core intersection u=0.352355 to 0.647645 a",
+            "nominal_a": 0.108696,
+            "s_junc_a": 0.35235526302298936,
+            "span_length_a": 0.2952894739540213,
+            "d_span_min_a": 0.10416666666666666,
+            "d_span_max_a": 0.10416666666666666,
+            "d_junc_min_a": 0.10416666666666666,
+            "d_eff_a": 0.10416666666666666,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.10416666666666666,
+              "no_necking": true,
+              "min_interface_voxels": 88
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 28,
+                "n_junc_slices": 6,
+                "span_min_a": 0.10416666666666666,
+                "span_max_a": 0.10416666666666666,
+                "junc_min_a": 0.10416666666666666,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 28,
+                "n_junc_slices": 6,
+                "span_min_a": 0.10416666666666666,
+                "span_max_a": 0.10416666666666666,
+                "junc_min_a": 0.10416666666666666,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 28,
+                "n_junc_slices": 6,
+                "span_min_a": 0.10416666666666666,
+                "span_max_a": 0.10416666666666666,
+                "junc_min_a": 0.10416666666666666,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 1.0416666666666665,
+            "d_span_max_mm": 1.0416666666666665,
+            "d_junc_min_mm": 1.0416666666666665,
+            "d_eff_mm": 1.0416666666666665,
+            "nominal_mm": 1.08696
+          },
+          "0.25": {
+            "resolved": true,
+            "connector_class": "round_axis_aligned",
+            "span_definition": "straight round ligaments along x,y,z from core intersection u=0.352355 to 0.647645 a",
+            "nominal_a": 0.108696,
+            "s_junc_a": 0.35235526302298936,
+            "span_length_a": 0.2952894739540213,
+            "d_span_min_a": 0.0960685801498798,
+            "d_span_max_a": 0.0960685801498798,
+            "d_junc_min_a": 0.0960685801498798,
+            "d_eff_a": 0.0960685801498798,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.0960685801498798,
+              "no_necking": true,
+              "min_interface_voxels": 83
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 27,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0960685801498798,
+                "span_max_a": 0.0960685801498798,
+                "junc_min_a": 0.0960685801498798,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 27,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0960685801498798,
+                "span_max_a": 0.0960685801498798,
+                "junc_min_a": 0.0960685801498798,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 27,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0960685801498798,
+                "span_max_a": 0.0960685801498798,
+                "junc_min_a": 0.0960685801498798,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 0.960685801498798,
+            "d_span_max_mm": 0.960685801498798,
+            "d_junc_min_mm": 0.960685801498798,
+            "d_eff_mm": 0.960685801498798,
+            "nominal_mm": 1.08696
+          }
+        },
+        "128": {
+          "0": {
+            "resolved": true,
+            "connector_class": "round_axis_aligned",
+            "span_definition": "straight round ligaments along x,y,z from core intersection u=0.352355 to 0.647645 a",
+            "nominal_a": 0.108696,
+            "s_junc_a": 0.35235526302298936,
+            "span_length_a": 0.2952894739540213,
+            "d_span_min_a": 0.09882117688026186,
+            "d_span_max_a": 0.09882117688026186,
+            "d_junc_min_a": 0.09882117688026186,
+            "d_eff_a": 0.09882117688026186,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.09882117688026186,
+              "no_necking": true,
+              "min_interface_voxels": 148
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 36,
+                "n_junc_slices": 6,
+                "span_min_a": 0.09882117688026186,
+                "span_max_a": 0.09882117688026186,
+                "junc_min_a": 0.09882117688026186,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 36,
+                "n_junc_slices": 6,
+                "span_min_a": 0.09882117688026186,
+                "span_max_a": 0.09882117688026186,
+                "junc_min_a": 0.09882117688026186,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 36,
+                "n_junc_slices": 6,
+                "span_min_a": 0.09882117688026186,
+                "span_max_a": 0.09882117688026186,
+                "junc_min_a": 0.09882117688026186,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 0.9882117688026186,
+            "d_span_max_mm": 0.9882117688026186,
+            "d_junc_min_mm": 0.9882117688026186,
+            "d_eff_mm": 0.9882117688026186,
+            "nominal_mm": 1.08696
+          },
+          "0.25": {
+            "resolved": true,
+            "connector_class": "round_axis_aligned",
+            "span_definition": "straight round ligaments along x,y,z from core intersection u=0.352355 to 0.647645 a",
+            "nominal_a": 0.108696,
+            "s_junc_a": 0.35235526302298936,
+            "span_length_a": 0.2952894739540213,
+            "d_span_min_a": 0.09959022487485908,
+            "d_span_max_a": 0.09959022487485908,
+            "d_junc_min_a": 0.09959022487485908,
+            "d_eff_a": 0.09959022487485908,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.09959022487485908,
+              "no_necking": true,
+              "min_interface_voxels": 152
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 37,
+                "n_junc_slices": 6,
+                "span_min_a": 0.09959022487485908,
+                "span_max_a": 0.09959022487485908,
+                "junc_min_a": 0.09959022487485908,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 37,
+                "n_junc_slices": 6,
+                "span_min_a": 0.09959022487485908,
+                "span_max_a": 0.09959022487485908,
+                "junc_min_a": 0.09959022487485908,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 37,
+                "n_junc_slices": 6,
+                "span_min_a": 0.09959022487485908,
+                "span_max_a": 0.09959022487485908,
+                "junc_min_a": 0.09959022487485908,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 0.9959022487485908,
+            "d_span_max_mm": 0.9959022487485908,
+            "d_junc_min_mm": 0.9959022487485908,
+            "d_eff_mm": 0.9959022487485908,
+            "nominal_mm": 1.08696
+          }
+        }
+      },
+      "bulk_checks": {
+        "64": {
+          "voxel_mm": 0.15625,
+          "solid_est_mm": 0.7421875,
+          "void_est_mm": 4.1015625,
+          "limits": {
+            "0.8": {
+              "limit_voxels": 5.12,
+              "solid_removed": 0.025648997357376024,
+              "solid_passed": false,
+              "void_removed": 0.0,
+              "void_passed": true
+            }
+          }
+        },
+        "96": {
+          "voxel_mm": 0.10416666666666667,
+          "solid_est_mm": 0.9375,
+          "void_est_mm": 4.140625,
+          "limits": {
+            "0.8": {
+              "limit_voxels": 7.68,
+              "solid_removed": 0.0,
+              "solid_passed": true,
+              "void_removed": 0.0,
+              "void_passed": true
+            }
+          }
+        },
+        "128": {
+          "voxel_mm": 0.078125,
+          "solid_est_mm": 0.91796875,
+          "void_est_mm": 4.1015625,
+          "limits": {
+            "0.8": {
+              "limit_voxels": 10.24,
+              "solid_removed": 0.0,
+              "solid_passed": true,
+              "void_removed": 5.7061612275810525e-05,
+              "void_passed": true
+            }
+          }
+        }
+      },
+      "exported_contours": {
+        "64": {
+          "method": "marching_cubes",
+          "watertight": true,
+          "n_triangles": 22364,
+          "resolved": true,
+          "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+          "connector_class": "round_axis_aligned",
+          "span_definition": "straight round ligaments along x,y,z from core intersection u=0.352355 to 0.647645 a (excluding single-cell wall caps within 1.25 h of walls)",
+          "n_stations_total": 102,
+          "span_min_a": 0.10609326009702538,
+          "span_max_a": 0.10897594683788425,
+          "span_min_mm": 1.0609326009702538,
+          "span_max_mm": 1.0897594683788425,
+          "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid."
+        },
+        "96": {
+          "method": "marching_cubes",
+          "watertight": true,
+          "n_triangles": 50876,
+          "resolved": true,
+          "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+          "connector_class": "round_axis_aligned",
+          "span_definition": "straight round ligaments along x,y,z from core intersection u=0.352355 to 0.647645 a (excluding single-cell wall caps within 1.25 h of walls)",
+          "n_stations_total": 156,
+          "span_min_a": 0.1061092772950965,
+          "span_max_a": 0.1087317932217714,
+          "span_min_mm": 1.061092772950965,
+          "span_max_mm": 1.087317932217714,
+          "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid."
+        },
+        "128": {
+          "method": "marching_cubes",
+          "watertight": true,
+          "n_triangles": 91004,
+          "resolved": true,
+          "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+          "connector_class": "round_axis_aligned",
+          "span_definition": "straight round ligaments along x,y,z from core intersection u=0.352355 to 0.647645 a (excluding single-cell wall caps within 1.25 h of walls)",
+          "n_stations_total": 216,
+          "span_min_a": 0.10758921819824631,
+          "span_max_a": 0.1079291021250525,
+          "span_min_mm": 1.0758921819824632,
+          "span_max_mm": 1.079291021250525,
+          "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid."
+        }
+      },
+      "archived_v6_stl_contour": {
+        "source_stl": "case2\\session_PA12\\exports\\sphere_ligaments_e5519f4f_e212dc\\cell.stl",
+        "watertight": true,
+        "n_triangles": 22364,
+        "resolved": true,
+        "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+        "connector_class": "round_axis_aligned",
+        "span_definition": "straight round ligaments along x,y,z from core intersection u=0.352355 to 0.647645 a (excluding single-cell wall caps within 1.25 h of walls)",
+        "n_stations_total": 102,
+        "span_min_a": 0.1060932558550768,
+        "span_max_a": 0.10897594941270711,
+        "span_min_mm": 1.060932558550768,
+        "span_max_mm": 1.0897594941270712,
+        "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid."
+      },
+      "envelopes": {
+        "0.8": {
+          "48_64": {
+            "grids": [
+              48,
+              64
+            ],
+            "limit_mm": 0.8,
+            "d_prev_mm": [
+              0.9316949906249123,
+              0.9047053406895651
+            ],
+            "d_fine_mm": [
+              0.8838834764831844,
+              0.8907620508587015
+            ],
+            "d_mid_mm": 0.887322763670943,
+            "u_phase_mm": 0.003439287187758544,
+            "u_grid_mm": 0.04781151414172791,
+            "u_ctrl_mm": 0.21875,
+            "U_total_mm": 0.27000080132948645,
+            "envelope_mm": [
+              0.6173219623414565,
+              1.1573235650004294
+            ],
+            "span_connected": true,
+            "junc_connected": true,
+            "junc_no_necking": true,
+            "status": "unresolved",
+            "passed": null,
+            "resolved": false
+          },
+          "64_96": {
+            "grids": [
+              64,
+              96
+            ],
+            "limit_mm": 0.8,
+            "d_prev_mm": [
+              0.8838834764831844,
+              0.8907620508587015
+            ],
+            "d_fine_mm": [
+              1.0416666666666665,
+              0.960685801498798
+            ],
+            "d_mid_mm": 1.0011762340827324,
+            "u_phase_mm": 0.040490432583934255,
+            "u_grid_mm": 0.15778319018348208,
+            "u_ctrl_mm": 0.14583333333333334,
+            "U_total_mm": 0.3441069561007497,
+            "envelope_mm": [
+              0.6570692779819827,
+              1.345283190183482
+            ],
+            "span_connected": true,
+            "junc_connected": true,
+            "junc_no_necking": true,
+            "status": "unresolved",
+            "passed": null,
+            "resolved": false
+          },
+          "96_128": {
+            "grids": [
+              96,
+              128
+            ],
+            "limit_mm": 0.8,
+            "d_prev_mm": [
+              1.0416666666666665,
+              0.960685801498798
+            ],
+            "d_fine_mm": [
+              0.9882117688026186,
+              0.9959022487485908
+            ],
+            "d_mid_mm": 0.9920570087756047,
+            "u_phase_mm": 0.003845239972986081,
+            "u_grid_mm": 0.05345489786404789,
+            "u_ctrl_mm": 0.109375,
+            "U_total_mm": 0.16667513783703397,
+            "envelope_mm": [
+              0.8253818709385707,
+              1.1587321466126386
+            ],
+            "span_connected": true,
+            "junc_connected": true,
+            "junc_no_necking": true,
+            "status": "pass",
+            "passed": true,
+            "resolved": true
+          }
+        }
+      },
+      "n192_analysis": {
+        "triggered": false,
+        "reason": "all limits resolved at (96, 128)"
+      }
+    },
+    {
+      "case": "filter_316L",
+      "role": "reported_table_s4",
+      "material": "316L",
+      "spec": {
+        "family": "resonator",
+        "kind": "cube_bars",
+        "params": {
+          "c": 0.786957,
+          "w": 0.06
+        }
+      },
+      "cell_mm": 10.0,
+      "connector_class": "square_axis_aligned",
+      "E_ctrl_vox": 1.0,
+      "nominal_connector_mm": 0.6,
+      "limits_mm": [
+        0.3,
+        0.5
+      ],
+      "voxel_measurements": {
+        "48": {
+          "0": {
+            "resolved": true,
+            "connector_class": "square_axis_aligned",
+            "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a",
+            "nominal_a": 0.06,
+            "s_junc_a": 0.3934785,
+            "span_length_a": 0.21304299999999998,
+            "d_span_min_a": 0.041666666666666664,
+            "d_span_max_a": 0.041666666666666664,
+            "d_junc_min_a": 0.041666666666666664,
+            "d_eff_a": 0.041666666666666664,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.041666666666666664,
+              "no_necking": true,
+              "min_interface_voxels": 4
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 10,
+                "n_junc_slices": 6,
+                "span_min_a": 0.041666666666666664,
+                "span_max_a": 0.041666666666666664,
+                "junc_min_a": 0.041666666666666664,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 10,
+                "n_junc_slices": 6,
+                "span_min_a": 0.041666666666666664,
+                "span_max_a": 0.041666666666666664,
+                "junc_min_a": 0.041666666666666664,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 10,
+                "n_junc_slices": 6,
+                "span_min_a": 0.041666666666666664,
+                "span_max_a": 0.041666666666666664,
+                "junc_min_a": 0.041666666666666664,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 0.41666666666666663,
+            "d_span_max_mm": 0.41666666666666663,
+            "d_junc_min_mm": 0.41666666666666663,
+            "d_eff_mm": 0.41666666666666663,
+            "nominal_mm": 0.6
+          },
+          "0.25": {
+            "resolved": true,
+            "connector_class": "square_axis_aligned",
+            "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a",
+            "nominal_a": 0.06,
+            "s_junc_a": 0.3934785,
+            "span_length_a": 0.21304299999999998,
+            "d_span_min_a": 0.0625,
+            "d_span_max_a": 0.0625,
+            "d_junc_min_a": 0.0625,
+            "d_eff_a": 0.0625,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.0625,
+              "no_necking": true,
+              "min_interface_voxels": 9
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 9,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 9,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 9,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 0.625,
+            "d_span_max_mm": 0.625,
+            "d_junc_min_mm": 0.625,
+            "d_eff_mm": 0.625,
+            "nominal_mm": 0.6
+          }
+        },
+        "64": {
+          "0": {
+            "resolved": true,
+            "connector_class": "square_axis_aligned",
+            "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a",
+            "nominal_a": 0.06,
+            "s_junc_a": 0.3934785,
+            "span_length_a": 0.21304299999999998,
+            "d_span_min_a": 0.0625,
+            "d_span_max_a": 0.0625,
+            "d_junc_min_a": 0.0625,
+            "d_eff_a": 0.0625,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.0625,
+              "no_necking": true,
+              "min_interface_voxels": 16
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 12,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 12,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 12,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 0.625,
+            "d_span_max_mm": 0.625,
+            "d_junc_min_mm": 0.625,
+            "d_eff_mm": 0.625,
+            "nominal_mm": 0.6
+          },
+          "0.25": {
+            "resolved": true,
+            "connector_class": "square_axis_aligned",
+            "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a",
+            "nominal_a": 0.06,
+            "s_junc_a": 0.3934785,
+            "span_length_a": 0.21304299999999998,
+            "d_span_min_a": 0.0625,
+            "d_span_max_a": 0.0625,
+            "d_junc_min_a": 0.0625,
+            "d_eff_a": 0.0625,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.0625,
+              "no_necking": true,
+              "min_interface_voxels": 16
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 13,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 13,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 13,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 0.625,
+            "d_span_max_mm": 0.625,
+            "d_junc_min_mm": 0.625,
+            "d_eff_mm": 0.625,
+            "nominal_mm": 0.6
+          }
+        },
+        "96": {
+          "0": {
+            "resolved": true,
+            "connector_class": "square_axis_aligned",
+            "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a",
+            "nominal_a": 0.06,
+            "s_junc_a": 0.3934785,
+            "span_length_a": 0.21304299999999998,
+            "d_span_min_a": 0.0625,
+            "d_span_max_a": 0.0625,
+            "d_junc_min_a": 0.0625,
+            "d_eff_a": 0.0625,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.0625,
+              "no_necking": true,
+              "min_interface_voxels": 36
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 20,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 20,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 20,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 0.625,
+            "d_span_max_mm": 0.625,
+            "d_junc_min_mm": 0.625,
+            "d_eff_mm": 0.625,
+            "nominal_mm": 0.6
+          },
+          "0.25": {
+            "resolved": true,
+            "connector_class": "square_axis_aligned",
+            "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a",
+            "nominal_a": 0.06,
+            "s_junc_a": 0.3934785,
+            "span_length_a": 0.21304299999999998,
+            "d_span_min_a": 0.0625,
+            "d_span_max_a": 0.0625,
+            "d_junc_min_a": 0.0625,
+            "d_eff_a": 0.0625,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.0625,
+              "no_necking": true,
+              "min_interface_voxels": 36
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 19,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 19,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 19,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 0.625,
+            "d_span_max_mm": 0.625,
+            "d_junc_min_mm": 0.625,
+            "d_eff_mm": 0.625,
+            "nominal_mm": 0.6
+          }
+        },
+        "128": {
+          "0": {
+            "resolved": true,
+            "connector_class": "square_axis_aligned",
+            "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a",
+            "nominal_a": 0.06,
+            "s_junc_a": 0.3934785,
+            "span_length_a": 0.21304299999999998,
+            "d_span_min_a": 0.0625,
+            "d_span_max_a": 0.0625,
+            "d_junc_min_a": 0.0625,
+            "d_eff_a": 0.0625,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.0625,
+              "no_necking": true,
+              "min_interface_voxels": 64
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 26,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 26,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 26,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 0.625,
+            "d_span_max_mm": 0.625,
+            "d_junc_min_mm": 0.625,
+            "d_eff_mm": 0.625,
+            "nominal_mm": 0.6
+          },
+          "0.25": {
+            "resolved": true,
+            "connector_class": "square_axis_aligned",
+            "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a",
+            "nominal_a": 0.06,
+            "s_junc_a": 0.3934785,
+            "span_length_a": 0.21304299999999998,
+            "d_span_min_a": 0.0625,
+            "d_span_max_a": 0.0625,
+            "d_junc_min_a": 0.0625,
+            "d_eff_a": 0.0625,
+            "span_connected": true,
+            "junction": {
+              "checked": true,
+              "connected": true,
+              "min_a": 0.0625,
+              "no_necking": true,
+              "min_interface_voxels": 64
+            },
+            "per_axis": {
+              "x": {
+                "n_span_slices": 26,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "y": {
+                "n_span_slices": 26,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              },
+              "z": {
+                "n_span_slices": 26,
+                "n_junc_slices": 6,
+                "span_min_a": 0.0625,
+                "span_max_a": 0.0625,
+                "junc_min_a": 0.0625,
+                "span_connected": true,
+                "junc_connected": true,
+                "no_necking": true
+              }
+            },
+            "d_span_min_mm": 0.625,
+            "d_span_max_mm": 0.625,
+            "d_junc_min_mm": 0.625,
+            "d_eff_mm": 0.625,
+            "nominal_mm": 0.6
+          }
+        }
+      },
+      "bulk_checks": {
+        "64": {
+          "voxel_mm": 0.15625,
+          "solid_est_mm": 1.40625,
+          "void_est_mm": 2.03125,
+          "limits": {
+            "0.3": {
+              "limit_voxels": 1.92,
+              "solid_removed": 0.0,
+              "solid_passed": true,
+              "void_removed": 0.0,
+              "void_passed": true
+            },
+            "0.5": {
+              "limit_voxels": 3.2,
+              "solid_removed": 0.0036921509962442034,
+              "solid_passed": true,
+              "void_removed": 0.0,
+              "void_passed": true
+            }
+          }
+        },
+        "96": {
+          "voxel_mm": 0.10416666666666667,
+          "solid_est_mm": 0.9375,
+          "void_est_mm": 1.9921875,
+          "limits": {
+            "0.3": {
+              "limit_voxels": 2.88,
+              "solid_removed": 0.0,
+              "solid_passed": true,
+              "void_removed": 0.0,
+              "void_passed": true
+            },
+            "0.5": {
+              "limit_voxels": 4.8,
+              "solid_removed": 0.0,
+              "solid_passed": true,
+              "void_removed": 0.0,
+              "void_passed": true
+            }
+          }
+        },
+        "128": {
+          "voxel_mm": 0.078125,
+          "solid_est_mm": 1.015625,
+          "void_est_mm": 2.109375,
+          "limits": {
+            "0.3": {
+              "limit_voxels": 3.84,
+              "solid_removed": 7.957221974663753e-06,
+              "solid_passed": true,
+              "void_removed": 0.0,
+              "void_passed": true
+            },
+            "0.5": {
+              "limit_voxels": 6.4,
+              "solid_removed": 7.957221974663753e-06,
+              "solid_passed": true,
+              "void_removed": 0.0,
+              "void_passed": true
+            }
+          }
+        }
+      },
+      "exported_contours": {
+        "64": {
+          "method": "marching_cubes",
+          "watertight": true,
+          "n_triangles": 31340,
+          "resolved": true,
+          "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+          "connector_class": "square_axis_aligned",
+          "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a (excluding single-cell wall caps within 1.25 h of walls)",
+          "n_stations_total": 72,
+          "span_min_a": 0.06114125200000009,
+          "span_max_a": 0.06286706459065605,
+          "span_min_mm": 0.6114125200000009,
+          "span_max_mm": 0.6286706459065605,
+          "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid."
+        },
+        "96": {
+          "method": "marching_cubes",
+          "watertight": true,
+          "n_triangles": 72188,
+          "resolved": true,
+          "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+          "connector_class": "square_axis_aligned",
+          "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a (excluding single-cell wall caps within 1.25 h of walls)",
+          "n_stations_total": 108,
+          "span_min_a": 0.061079621999999945,
+          "span_max_a": 0.0653013215350613,
+          "span_min_mm": 0.6107962199999994,
+          "span_max_mm": 0.653013215350613,
+          "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid."
+        },
+        "128": {
+          "method": "marching_cubes",
+          "watertight": true,
+          "n_triangles": 125372,
+          "resolved": true,
+          "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+          "connector_class": "square_axis_aligned",
+          "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a (excluding single-cell wall caps within 1.25 h of walls)",
+          "n_stations_total": 150,
+          "span_min_a": 0.06101188000000002,
+          "span_max_a": 0.06414087982796796,
+          "span_min_mm": 0.6101188000000002,
+          "span_max_mm": 0.6414087982796796,
+          "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid."
+        }
+      },
+      "archived_v6_stl_contour": {
+        "source_stl": "case2\\session_316L\\exports\\cube_bars_f1d00ed0_0dc7c1\\cell.stl",
+        "watertight": true,
+        "n_triangles": 31340,
+        "resolved": true,
+        "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+        "connector_class": "square_axis_aligned",
+        "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a (excluding single-cell wall caps within 1.25 h of walls)",
+        "n_stations_total": 72,
+        "span_min_a": 0.06114120000000001,
+        "span_max_a": 0.06286717116160001,
+        "span_min_mm": 0.6114120000000001,
+        "span_max_mm": 0.6286717116160001,
+        "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid."
+      },
+      "envelopes": {
+        "0.3": {
+          "48_64": {
+            "grids": [
+              48,
+              64
+            ],
+            "limit_mm": 0.3,
+            "d_prev_mm": [
+              0.41666666666666663,
+              0.625
+            ],
+            "d_fine_mm": [
+              0.625,
+              0.625
+            ],
+            "d_mid_mm": 0.625,
+            "u_phase_mm": 0.0,
+            "u_grid_mm": 0.20833333333333337,
+            "u_ctrl_mm": 0.15625,
+            "U_total_mm": 0.36458333333333337,
+            "envelope_mm": [
+              0.26041666666666663,
+              0.9895833333333334
+            ],
+            "span_connected": true,
+            "junc_connected": true,
+            "junc_no_necking": true,
+            "status": "unresolved",
+            "passed": null,
+            "resolved": false
+          },
+          "64_96": {
+            "grids": [
+              64,
+              96
+            ],
+            "limit_mm": 0.3,
+            "d_prev_mm": [
+              0.625,
+              0.625
+            ],
+            "d_fine_mm": [
+              0.625,
+              0.625
+            ],
+            "d_mid_mm": 0.625,
+            "u_phase_mm": 0.0,
+            "u_grid_mm": 0.0,
+            "u_ctrl_mm": 0.10416666666666667,
+            "U_total_mm": 0.10416666666666667,
+            "envelope_mm": [
+              0.5208333333333334,
+              0.7291666666666666
+            ],
+            "span_connected": true,
+            "junc_connected": true,
+            "junc_no_necking": true,
+            "status": "pass",
+            "passed": true,
+            "resolved": true
+          },
+          "96_128": {
+            "grids": [
+              96,
+              128
+            ],
+            "limit_mm": 0.3,
+            "d_prev_mm": [
+              0.625,
+              0.625
+            ],
+            "d_fine_mm": [
+              0.625,
+              0.625
+            ],
+            "d_mid_mm": 0.625,
+            "u_phase_mm": 0.0,
+            "u_grid_mm": 0.0,
+            "u_ctrl_mm": 0.078125,
+            "U_total_mm": 0.078125,
+            "envelope_mm": [
+              0.546875,
+              0.703125
+            ],
+            "span_connected": true,
+            "junc_connected": true,
+            "junc_no_necking": true,
+            "status": "pass",
+            "passed": true,
+            "resolved": true
+          }
+        },
+        "0.5": {
+          "48_64": {
+            "grids": [
+              48,
+              64
+            ],
+            "limit_mm": 0.5,
+            "d_prev_mm": [
+              0.41666666666666663,
+              0.625
+            ],
+            "d_fine_mm": [
+              0.625,
+              0.625
+            ],
+            "d_mid_mm": 0.625,
+            "u_phase_mm": 0.0,
+            "u_grid_mm": 0.20833333333333337,
+            "u_ctrl_mm": 0.15625,
+            "U_total_mm": 0.36458333333333337,
+            "envelope_mm": [
+              0.26041666666666663,
+              0.9895833333333334
+            ],
+            "span_connected": true,
+            "junc_connected": true,
+            "junc_no_necking": true,
+            "status": "unresolved",
+            "passed": null,
+            "resolved": false
+          },
+          "64_96": {
+            "grids": [
+              64,
+              96
+            ],
+            "limit_mm": 0.5,
+            "d_prev_mm": [
+              0.625,
+              0.625
+            ],
+            "d_fine_mm": [
+              0.625,
+              0.625
+            ],
+            "d_mid_mm": 0.625,
+            "u_phase_mm": 0.0,
+            "u_grid_mm": 0.0,
+            "u_ctrl_mm": 0.10416666666666667,
+            "U_total_mm": 0.10416666666666667,
+            "envelope_mm": [
+              0.5208333333333334,
+              0.7291666666666666
+            ],
+            "span_connected": true,
+            "junc_connected": true,
+            "junc_no_necking": true,
+            "status": "pass",
+            "passed": true,
+            "resolved": true
+          },
+          "96_128": {
+            "grids": [
+              96,
+              128
+            ],
+            "limit_mm": 0.5,
+            "d_prev_mm": [
+              0.625,
+              0.625
+            ],
+            "d_fine_mm": [
+              0.625,
+              0.625
+            ],
+            "d_mid_mm": 0.625,
+            "u_phase_mm": 0.0,
+            "u_grid_mm": 0.0,
+            "u_ctrl_mm": 0.078125,
+            "U_total_mm": 0.078125,
+            "envelope_mm": [
+              0.546875,
+              0.703125
+            ],
+            "span_connected": true,
+            "junc_connected": true,
+            "junc_no_necking": true,
+            "status": "pass",
+            "passed": true,
+            "resolved": true
+          }
+        }
+      },
+      "n192_analysis": {
+        "triggered": false,
+        "reason": "all limits resolved at (96, 128)"
+      }
+    }
+  ]
+}

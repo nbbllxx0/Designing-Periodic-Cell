@@ -1,0 +1,770 @@
+{
+  "ho_cb_c0.6191_w0.0657_nu0.3": {
+    "c": 0.6191,
+    "w": 0.0657,
+    "nu": 0.3,
+    "finest_conforming_m4": {
+      "lo": 0.10448001806098081,
+      "k_lo": "R",
+      "hi": 0.5638607337050239,
+      "k_hi": "Gamma"
+    },
+    "envelope_lo_h_geom": {
+      "status": "admissible_order",
+      "sequence_class": "admissible_order",
+      "extrapolation_valid": true,
+      "refinement_ok": true,
+      "refinement_note": "synchronized (2,3,4) envelope",
+      "h": [
+        0.5,
+        0.3333333333333333,
+        0.25
+      ],
+      "seq": [
+        0.10570716196674253,
+        0.10488271649251221,
+        0.10448001806098081
+      ],
+      "d12": -0.0008244454742303148,
+      "d23": -0.00040269843153140084,
+      "step_ratio": 0.4884476222121927,
+      "ratio_p0_limit": 0.7095112913514545,
+      "ratio_pmin": 0.5961185916546576,
+      "p_algebraic": 1.066113584218662,
+      "p_above_solve_bound": false,
+      "p_used": 1.066113584218662,
+      "ext": 0.10335809423289928,
+      "u": 0.0011219238280815334
+    },
+    "envelope_hi_h_geom": {
+      "status": "admissible_order",
+      "sequence_class": "admissible_order",
+      "extrapolation_valid": true,
+      "refinement_ok": true,
+      "refinement_note": "synchronized (2,3,4) envelope",
+      "h": [
+        0.5,
+        0.3333333333333333,
+        0.25
+      ],
+      "seq": [
+        0.5821021408138609,
+        0.5699819146418958,
+        0.5638607337050239
+      ],
+      "d12": -0.012120226171965065,
+      "d23": -0.006121180936871973,
+      "step_ratio": 0.5050385075346774,
+      "ratio_p0_limit": 0.7095112913514545,
+      "ratio_pmin": 0.5961185916546576,
+      "p_algebraic": 0.9716164897429909,
+      "p_above_solve_bound": false,
+      "p_used": 0.9716164897429909,
+      "ext": 0.5448797642140132,
+      "u": 0.018980969491010743
+    },
+    "envelope_lo_h_dof": {
+      "status": "admissible_order",
+      "sequence_class": "admissible_order",
+      "extrapolation_valid": true,
+      "refinement_ok": true,
+      "refinement_note": "synchronized (2,3,4) envelope h_dof",
+      "h": [
+        0.046468612563047566,
+        0.03192955968306472,
+        0.024325357514367665
+      ],
+      "seq": [
+        0.10570716196674253,
+        0.10488271649251221,
+        0.10448001806098081
+      ],
+      "d12": -0.0008244454742303148,
+      "d23": -0.00040269843153140084,
+      "step_ratio": 0.4884476222121927,
+      "ratio_p0_limit": 0.7248943645108908,
+      "ratio_pmin": 0.6161656215281145,
+      "p_algebraic": 1.2073881231285573,
+      "p_above_solve_bound": false,
+      "p_used": 1.2073881231285573,
+      "ext": 0.10344421582435619,
+      "u": 0.0010358022366246183
+    },
+    "envelope_hi_h_dof": {
+      "status": "admissible_order",
+      "sequence_class": "admissible_order",
+      "extrapolation_valid": true,
+      "refinement_ok": true,
+      "refinement_note": "synchronized (2,3,4) envelope h_dof",
+      "h": [
+        0.046468612563047566,
+        0.03192955968306472,
+        0.024325357514367665
+      ],
+      "seq": [
+        0.5821021408138609,
+        0.5699819146418958,
+        0.5638607337050239
+      ],
+      "d12": -0.012120226171965065,
+      "d23": -0.006121180936871973,
+      "step_ratio": 0.5050385075346774,
+      "ratio_p0_limit": 0.7248943645108908,
+      "ratio_pmin": 0.6161656215281145,
+      "p_algebraic": 1.1061806665092182,
+      "p_above_solve_bound": false,
+      "p_used": 1.1061806665092182,
+      "ext": 0.5464248503719562,
+      "u": 0.017435883333067684
+    },
+    "k_lo_by_level": {
+      "2": "R",
+      "3": "R",
+      "4": "R"
+    },
+    "k_hi_by_level": {
+      "2": "k(0.9969,0.0000,0.0000)pi",
+      "3": "k(0.9969,0.0000,0.0000)pi",
+      "4": "Gamma"
+    },
+    "per_k_extrapolated_envelope": {
+      "lo": {
+        "label": "R",
+        "fit": {
+          "status": "admissible_order",
+          "sequence_class": "admissible_order",
+          "extrapolation_valid": true,
+          "refinement_ok": true,
+          "refinement_note": "synchronized (2,3,4) self-similar ladder",
+          "h": [
+            0.5,
+            0.3333333333333333,
+            0.25
+          ],
+          "seq": [
+            0.10570716196674253,
+            0.10488271649251221,
+            0.10448001806098081
+          ],
+          "d12": -0.0008244454742303148,
+          "d23": -0.00040269843153140084,
+          "step_ratio": 0.4884476222121927,
+          "ratio_p0_limit": 0.7095112913514545,
+          "ratio_pmin": 0.5961185916546576,
+          "p_algebraic": 1.066113584218662,
+          "p_above_solve_bound": false,
+          "p_used": 1.066113584218662,
+          "ext": 0.10335809423289928,
+          "u": 0.0011219238280815334
+        }
+      },
+      "hi": {
+        "label": "X",
+        "fit": {
+          "status": "admissible_order",
+          "sequence_class": "admissible_order",
+          "extrapolation_valid": true,
+          "refinement_ok": true,
+          "refinement_note": "synchronized (2,3,4) self-similar ladder",
+          "h": [
+            0.5,
+            0.3333333333333333,
+            0.25
+          ],
+          "seq": [
+            0.5821021408138618,
+            0.5699819146419007,
+            0.5638607337050444
+          ],
+          "d12": -0.012120226171961068,
+          "d23": -0.006121180936856319,
+          "step_ratio": 0.5050385075335524,
+          "ratio_p0_limit": 0.7095112913514545,
+          "ratio_pmin": 0.5961185916546576,
+          "p_algebraic": 0.9716164897492996,
+          "p_above_solve_bound": false,
+          "p_used": 0.9716164897492996,
+          "ext": 0.5448797642142235,
+          "u": 0.01898096949082094
+        }
+      }
+    },
+    "elapsed_total_s": 1380.11
+  },
+  "ho_cb_c0.639_w0.0667_nu0.3": {
+    "c": 0.639,
+    "w": 0.0667,
+    "nu": 0.3,
+    "finest_conforming_m4": {
+      "lo": 0.10367307288609373,
+      "k_lo": "R",
+      "hi": 0.6195189123640054,
+      "k_hi": "k(0.9969,0.0000,0.0000)pi"
+    },
+    "envelope_lo_h_geom": {
+      "status": "admissible_order",
+      "sequence_class": "admissible_order",
+      "extrapolation_valid": true,
+      "refinement_ok": true,
+      "refinement_note": "synchronized (2,3,4) envelope",
+      "h": [
+        0.5,
+        0.3333333333333333,
+        0.25
+      ],
+      "seq": [
+        0.10498566843773781,
+        0.1041045118819808,
+        0.10367307288609373
+      ],
+      "d12": -0.0008811565557570039,
+      "d23": -0.00043143899588707346,
+      "step_ratio": 0.4896280837591035,
+      "ratio_p0_limit": 0.7095112913514545,
+      "ratio_pmin": 0.5961185916546576,
+      "p_algebraic": 1.0592903792441972,
+      "p_above_solve_bound": false,
+      "p_used": 1.0592903792441972,
+      "ext": 0.1024620866542556,
+      "u": 0.0012109862318381308
+    },
+    "envelope_hi_h_geom": {
+      "status": "admissible_order",
+      "sequence_class": "admissible_order",
+      "extrapolation_valid": true,
+      "refinement_ok": true,
+      "refinement_note": "synchronized (2,3,4) envelope",
+      "h": [
+        0.5,
+        0.3333333333333333,
+        0.25
+      ],
+      "seq": [
+        0.6400930730779892,
+        0.6264505027848066,
+        0.6195189123640054
+      ],
+      "d12": -0.01364257029318261,
+      "d23": -0.00693159042080127,
+      "step_ratio": 0.5080853733453062,
+      "ratio_p0_limit": 0.7095112913514545,
+      "ratio_pmin": 0.5961185916546576,
+      "p_algebraic": 0.9545822362779879,
+      "p_above_solve_bound": false,
+      "p_used": 0.9545822362779879,
+      "ext": 0.5975852683633572,
+      "u": 0.02193364400064811
+    },
+    "envelope_lo_h_dof": {
+      "status": "admissible_order",
+      "sequence_class": "admissible_order",
+      "extrapolation_valid": true,
+      "refinement_ok": true,
+      "refinement_note": "synchronized (2,3,4) envelope h_dof",
+      "h": [
+        0.046468612563047566,
+        0.03192955968306472,
+        0.024325357514367665
+      ],
+      "seq": [
+        0.10498566843773781,
+        0.1041045118819808,
+        0.10367307288609373
+      ],
+      "d12": -0.0008811565557570039,
+      "d23": -0.00043143899588707346,
+      "step_ratio": 0.4896280837591035,
+      "ratio_p0_limit": 0.7248943645108908,
+      "ratio_pmin": 0.6161656215281145,
+      "p_algebraic": 1.2000800123998367,
+      "p_above_solve_bound": false,
+      "p_used": 1.2000800123998367,
+      "ext": 0.1025554168143601,
+      "u": 0.0011176560717336284
+    },
+    "envelope_hi_h_dof": {
+      "status": "admissible_order",
+      "sequence_class": "admissible_order",
+      "extrapolation_valid": true,
+      "refinement_ok": true,
+      "refinement_note": "synchronized (2,3,4) envelope h_dof",
+      "h": [
+        0.046468612563047566,
+        0.03192955968306472,
+        0.024325357514367665
+      ],
+      "seq": [
+        0.6400930730779892,
+        0.6264505027848066,
+        0.6195189123640054
+      ],
+      "d12": -0.01364257029318261,
+      "d23": -0.00693159042080127,
+      "step_ratio": 0.5080853733453062,
+      "ratio_p0_limit": 0.7248943645108908,
+      "ratio_pmin": 0.6161656215281145,
+      "p_algebraic": 1.087938001044391,
+      "p_above_solve_bound": false,
+      "p_used": 1.087938001044391,
+      "ext": 0.5993911916943148,
+      "u": 0.02012772066969059
+    },
+    "k_lo_by_level": {
+      "2": "R",
+      "3": "R",
+      "4": "R"
+    },
+    "k_hi_by_level": {
+      "2": "k(0.9969,0.0000,0.0000)pi",
+      "3": "k(0.9969,0.0000,0.0000)pi",
+      "4": "k(0.9969,0.0000,0.0000)pi"
+    },
+    "per_k_extrapolated_envelope": {
+      "lo": {
+        "label": "R",
+        "fit": {
+          "status": "admissible_order",
+          "sequence_class": "admissible_order",
+          "extrapolation_valid": true,
+          "refinement_ok": true,
+          "refinement_note": "synchronized (2,3,4) self-similar ladder",
+          "h": [
+            0.5,
+            0.3333333333333333,
+            0.25
+          ],
+          "seq": [
+            0.10498566843773781,
+            0.1041045118819808,
+            0.10367307288609373
+          ],
+          "d12": -0.0008811565557570039,
+          "d23": -0.00043143899588707346,
+          "step_ratio": 0.4896280837591035,
+          "ratio_p0_limit": 0.7095112913514545,
+          "ratio_pmin": 0.5961185916546576,
+          "p_algebraic": 1.0592903792441972,
+          "p_above_solve_bound": false,
+          "p_used": 1.0592903792441972,
+          "ext": 0.1024620866542556,
+          "u": 0.0012109862318381308
+        }
+      },
+      "hi": {
+        "label": "X",
+        "fit": {
+          "status": "admissible_order",
+          "sequence_class": "admissible_order",
+          "extrapolation_valid": true,
+          "refinement_ok": true,
+          "refinement_note": "synchronized (2,3,4) self-similar ladder",
+          "h": [
+            0.5,
+            0.3333333333333333,
+            0.25
+          ],
+          "seq": [
+            0.6400930730779897,
+            0.626450502784813,
+            0.6195189123640077
+          ],
+          "d12": -0.013642570293176726,
+          "d23": -0.006931590420805267,
+          "step_ratio": 0.5080853733458184,
+          "ratio_p0_limit": 0.7095112913514545,
+          "ratio_pmin": 0.5961185916546576,
+          "p_algebraic": 0.9545822362751305,
+          "p_above_solve_bound": false,
+          "p_used": 0.9545822362751305,
+          "ext": 0.5975852683632719,
+          "u": 0.021933644000735813
+        }
+      }
+    },
+    "elapsed_total_s": 1163.42
+  },
+  "ho_cb_c0.4759_w0.0613_nu0.3": {
+    "c": 0.4759,
+    "w": 0.0613,
+    "nu": 0.3,
+    "finest_conforming_m4": {
+      "lo": 0.12442731210341111,
+      "k_lo": "R",
+      "hi": 0.31153100924698796,
+      "k_hi": "Gamma"
+    },
+    "envelope_lo_h_geom": {
+      "status": "admissible_order",
+      "sequence_class": "admissible_order",
+      "extrapolation_valid": true,
+      "refinement_ok": true,
+      "refinement_note": "synchronized (2,3,4) envelope",
+      "h": [
+        0.5,
+        0.3333333333333333,
+        0.25
+      ],
+      "seq": [
+        0.12531046957295675,
+        0.12471350320520104,
+        0.12442731210341111
+      ],
+      "d12": -0.0005969663677557052,
+      "d23": -0.0002861911017899288,
+      "step_ratio": 0.47940908776128227,
+      "ratio_p0_limit": 0.7095112913514545,
+      "ratio_pmin": 0.5961185916546576,
+      "p_algebraic": 1.1188806807209468,
+      "p_above_solve_bound": false,
+      "p_used": 1.1188806807209468,
+      "ext": 0.12367362592515055,
+      "u": 0.000753686178260556
+    },
+    "envelope_hi_h_geom": {
+      "status": "admissible_order",
+      "sequence_class": "admissible_order",
+      "extrapolation_valid": true,
+      "refinement_ok": true,
+      "refinement_note": "synchronized (2,3,4) envelope",
+      "h": [
+        0.5,
+        0.3333333333333333,
+        0.25
+      ],
+      "seq": [
+        0.3194070983309335,
+        0.3140711659128629,
+        0.31153100924698796
+      ],
+      "d12": -0.005335932418070621,
+      "d23": -0.0025401566658749264,
+      "step_ratio": 0.4760473834474467,
+      "ratio_p0_limit": 0.7095112913514545,
+      "ratio_pmin": 0.5961185916546576,
+      "p_algebraic": 1.138746914009843,
+      "p_above_solve_bound": false,
+      "p_used": 1.138746914009843,
+      "ext": 0.3049779603691824,
+      "u": 0.00655304887780554
+    },
+    "envelope_lo_h_dof": {
+      "status": "admissible_order",
+      "sequence_class": "admissible_order",
+      "extrapolation_valid": true,
+      "refinement_ok": true,
+      "refinement_note": "synchronized (2,3,4) envelope h_dof",
+      "h": [
+        0.046468612563047566,
+        0.03192955968306472,
+        0.024325357514367665
+      ],
+      "seq": [
+        0.12531046957295675,
+        0.12471350320520104,
+        0.12442731210341111
+      ],
+      "d12": -0.0005969663677557052,
+      "d23": -0.0002861911017899288,
+      "step_ratio": 0.47940908776128227,
+      "ratio_p0_limit": 0.7248943645108908,
+      "ratio_pmin": 0.6161656215281145,
+      "p_algebraic": 1.263907224198271,
+      "p_above_solve_bound": false,
+      "p_used": 1.263907224198271,
+      "ext": 0.1237297872775188,
+      "u": 0.0006975248258923115
+    },
+    "envelope_hi_h_dof": {
+      "status": "admissible_order",
+      "sequence_class": "admissible_order",
+      "extrapolation_valid": true,
+      "refinement_ok": true,
+      "refinement_note": "synchronized (2,3,4) envelope h_dof",
+      "h": [
+        0.046468612563047566,
+        0.03192955968306472,
+        0.024325357514367665
+      ],
+      "seq": [
+        0.3194070983309335,
+        0.3140711659128629,
+        0.31153100924698796
+      ],
+      "d12": -0.005335932418070621,
+      "d23": -0.0025401566658749264,
+      "step_ratio": 0.4760473834474467,
+      "ratio_p0_limit": 0.7248943645108908,
+      "ratio_pmin": 0.6161656215281145,
+      "p_algebraic": 1.2851869611529954,
+      "p_above_solve_bound": false,
+      "p_used": 1.2851869611529954,
+      "ext": 0.30546108150595924,
+      "u": 0.00606992774102871
+    },
+    "k_lo_by_level": {
+      "2": "R",
+      "3": "R",
+      "4": "R"
+    },
+    "k_hi_by_level": {
+      "2": "Gamma",
+      "3": "Gamma",
+      "4": "Gamma"
+    },
+    "per_k_extrapolated_envelope": {
+      "lo": {
+        "label": "R",
+        "fit": {
+          "status": "admissible_order",
+          "sequence_class": "admissible_order",
+          "extrapolation_valid": true,
+          "refinement_ok": true,
+          "refinement_note": "synchronized (2,3,4) self-similar ladder",
+          "h": [
+            0.5,
+            0.3333333333333333,
+            0.25
+          ],
+          "seq": [
+            0.12531046957295675,
+            0.12471350320520104,
+            0.12442731210341111
+          ],
+          "d12": -0.0005969663677557052,
+          "d23": -0.0002861911017899288,
+          "step_ratio": 0.47940908776128227,
+          "ratio_p0_limit": 0.7095112913514545,
+          "ratio_pmin": 0.5961185916546576,
+          "p_algebraic": 1.1188806807209468,
+          "p_above_solve_bound": false,
+          "p_used": 1.1188806807209468,
+          "ext": 0.12367362592515055,
+          "u": 0.000753686178260556
+        }
+      },
+      "hi": {
+        "label": "k(0.9844,0.0000,0.0000)pi",
+        "fit": {
+          "status": "admissible_order",
+          "sequence_class": "admissible_order",
+          "extrapolation_valid": true,
+          "refinement_ok": true,
+          "refinement_note": "synchronized (2,3,4) self-similar ladder",
+          "h": [
+            0.5,
+            0.3333333333333333,
+            0.25
+          ],
+          "seq": [
+            0.3194070983310033,
+            0.31407116591302753,
+            0.3115310092471094
+          ],
+          "d12": -0.005335932417975753,
+          "d23": -0.002540156665918114,
+          "step_ratio": 0.47604738346400416,
+          "ratio_p0_limit": 0.7095112913514545,
+          "ratio_pmin": 0.5961185916546576,
+          "p_algebraic": 1.1387469139116668,
+          "p_above_solve_bound": false,
+          "p_used": 1.1387469139116668,
+          "ext": 0.3049779603685299,
+          "u": 0.006553048878579504
+        }
+      }
+    },
+    "elapsed_total_s": 1324.29
+  },
+  "eng_316L_cb_c0.787_w0.06": {
+    "c": 0.786957,
+    "w": 0.06,
+    "nu": 0.3,
+    "finest_conforming_m4": {
+      "lo": 0.08787403108958576,
+      "k_lo": "R",
+      "hi": 0.5780455802349566,
+      "k_hi": "M"
+    },
+    "envelope_lo_h_geom": {
+      "status": "admissible_order",
+      "sequence_class": "admissible_order",
+      "extrapolation_valid": true,
+      "refinement_ok": true,
+      "refinement_note": "synchronized (2,3,4) envelope",
+      "h": [
+        0.5,
+        0.3333333333333333,
+        0.25
+      ],
+      "seq": [
+        0.09000566475665445,
+        0.08859459368994102,
+        0.08787403108958576
+      ],
+      "d12": -0.0014110710667134263,
+      "d23": -0.0007205626003552595,
+      "step_ratio": 0.5106494048053486,
+      "ratio_p0_limit": 0.7095112913514545,
+      "ratio_pmin": 0.5961185916546576,
+      "p_algebraic": 0.9403221011856925,
+      "p_above_solve_bound": false,
+      "p_used": 0.9403221011856925,
+      "ext": 0.08555440727738954,
+      "u": 0.0023196238121962233
+    },
+    "envelope_hi_h_geom": {
+      "status": "admissible_order",
+      "sequence_class": "admissible_order",
+      "extrapolation_valid": true,
+      "refinement_ok": true,
+      "refinement_note": "synchronized (2,3,4) envelope",
+      "h": [
+        0.5,
+        0.3333333333333333,
+        0.25
+      ],
+      "seq": [
+        0.5786793597359167,
+        0.578167788127599,
+        0.5780455802349566
+      ],
+      "d12": -0.000511571608317718,
+      "d23": -0.00012220789264238974,
+      "step_ratio": 0.2388871678087557,
+      "ratio_p0_limit": 0.7095112913514545,
+      "ratio_pmin": 0.5961185916546576,
+      "p_algebraic": 3.0513118152870415,
+      "p_above_solve_bound": false,
+      "p_used": 3.0513118152870415,
+      "ext": 0.5779586379004352,
+      "u": 8.694233452135076e-05
+    },
+    "envelope_lo_h_dof": {
+      "status": "admissible_order",
+      "sequence_class": "admissible_order",
+      "extrapolation_valid": true,
+      "refinement_ok": true,
+      "refinement_note": "synchronized (2,3,4) envelope h_dof",
+      "h": [
+        0.046468612563047566,
+        0.03192955968306472,
+        0.024325357514367665
+      ],
+      "seq": [
+        0.09000566475665445,
+        0.08859459368994102,
+        0.08787403108958576
+      ],
+      "d12": -0.0014110710667134263,
+      "d23": -0.0007205626003552595,
+      "step_ratio": 0.5106494048053486,
+      "ratio_p0_limit": 0.7248943645108908,
+      "ratio_pmin": 0.6161656215281145,
+      "p_algebraic": 1.0726665357494305,
+      "p_above_solve_bound": false,
+      "p_used": 1.0726665357494305,
+      "ext": 0.0857472686212437,
+      "u": 0.002126762468342064
+    },
+    "envelope_hi_h_dof": {
+      "status": "admissible_order",
+      "sequence_class": "admissible_order",
+      "extrapolation_valid": true,
+      "refinement_ok": true,
+      "refinement_note": "synchronized (2,3,4) envelope h_dof",
+      "h": [
+        0.046468612563047566,
+        0.03192955968306472,
+        0.024325357514367665
+      ],
+      "seq": [
+        0.5786793597359167,
+        0.578167788127599,
+        0.5780455802349566
+      ],
+      "d12": -0.000511571608317718,
+      "d23": -0.00012220789264238974,
+      "step_ratio": 0.2388871678087557,
+      "ratio_p0_limit": 0.7248943645108908,
+      "ratio_pmin": 0.6161656215281145,
+      "p_algebraic": 3.3360722215574183,
+      "p_above_solve_bound": false,
+      "p_used": 3.3360722215574183,
+      "ext": 0.5779628959959742,
+      "u": 8.268423898241549e-05
+    },
+    "k_lo_by_level": {
+      "2": "R",
+      "3": "R",
+      "4": "R"
+    },
+    "k_hi_by_level": {
+      "2": "M",
+      "3": "M",
+      "4": "M"
+    },
+    "per_k_extrapolated_envelope": {
+      "lo": {
+        "label": "R",
+        "fit": {
+          "status": "admissible_order",
+          "sequence_class": "admissible_order",
+          "extrapolation_valid": true,
+          "refinement_ok": true,
+          "refinement_note": "synchronized (2,3,4) self-similar ladder",
+          "h": [
+            0.5,
+            0.3333333333333333,
+            0.25
+          ],
+          "seq": [
+            0.09000566475665445,
+            0.08859459368994102,
+            0.08787403108958576
+          ],
+          "d12": -0.0014110710667134263,
+          "d23": -0.0007205626003552595,
+          "step_ratio": 0.5106494048053486,
+          "ratio_p0_limit": 0.7095112913514545,
+          "ratio_pmin": 0.5961185916546576,
+          "p_algebraic": 0.9403221011856925,
+          "p_above_solve_bound": false,
+          "p_used": 0.9403221011856925,
+          "ext": 0.08555440727738954,
+          "u": 0.0023196238121962233
+        }
+      },
+      "hi": {
+        "label": "M",
+        "fit": {
+          "status": "admissible_order",
+          "sequence_class": "admissible_order",
+          "extrapolation_valid": true,
+          "refinement_ok": true,
+          "refinement_note": "synchronized (2,3,4) self-similar ladder",
+          "h": [
+            0.5,
+            0.3333333333333333,
+            0.25
+          ],
+          "seq": [
+            0.5786793597359167,
+            0.578167788127599,
+            0.5780455802349566
+          ],
+          "d12": -0.000511571608317718,
+          "d23": -0.00012220789264238974,
+          "step_ratio": 0.2388871678087557,
+          "ratio_p0_limit": 0.7095112913514545,
+          "ratio_pmin": 0.5961185916546576,
+          "p_algebraic": 3.0513118152870415,
+          "p_above_solve_bound": false,
+          "p_used": 3.0513118152870415,
+          "ext": 0.5779586379004352,
+          "u": 8.694233452135076e-05
+        }
+      }
+    },
+    "elapsed_total_s": 3152.36
+  }
+}

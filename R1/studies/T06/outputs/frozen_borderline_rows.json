@@ -1,0 +1,1912 @@
+{
+  "criterion": "2.0 <= vox_corrected(n_orig) <= 4.0 (within one voxel of submitted 3-voxel threshold at stored finest resolution, using corrected -0.5 TPMS bottleneck)",
+  "total_universe_rows": 431,
+  "total_borderline_rows": 74,
+  "borderline_counts_by_dataset_and_block": {
+    "benchmark_85::gap": 28,
+    "benchmark_85::static": 22,
+    "dolfinx_8_gap::gap": 1,
+    "engineering_finer_2::gap": 1,
+    "engineering_nominal_11::gap": 1,
+    "engineering_nominal_11::static": 1,
+    "engineering_recheck_default_3::gap": 1,
+    "engineering_recheck_finer_2::gap": 1,
+    "finite_cell_v1b_gap::gap": 1,
+    "finite_cell_v1b_static::static": 1,
+    "gap_near_threshold_5_cells::gap": 1,
+    "heldout_10_gap::gap": 6,
+    "heldout_10_static::static": 2,
+    "static_50_cells::static": 5,
+    "witnesses_94::gap": 2
+  },
+  "rows_entering_borderline_due_to_tpms_fix": [
+    {
+      "dataset": "static_50_cells",
+      "block": "static",
+      "row_id": "867a7e97a71e67e6",
+      "kind": "schwarz_p",
+      "voxels_legacy": 4.742640687119285,
+      "voxels_corrected": 3.7426406871192848
+    },
+    {
+      "dataset": "static_50_cells",
+      "block": "static",
+      "row_id": "9fe1d5c78b597e77",
+      "kind": "diamond",
+      "voxels_legacy": 4.742640687119285,
+      "voxels_corrected": 3.7426406871192848
+    },
+    {
+      "dataset": "static_50_cells",
+      "block": "static",
+      "row_id": "ac6ca26b6b068b6c",
+      "kind": "gyroid",
+      "voxels_legacy": 4.375,
+      "voxels_corrected": 3.125
+    },
+    {
+      "dataset": "static_50_cells",
+      "block": "static",
+      "row_id": "e150510ea221d968",
+      "kind": "iwp",
+      "voxels_legacy": 4.742640687119285,
+      "voxels_corrected": 3.7426406871192848
+    },
+    {
+      "dataset": "static_50_cells",
+      "block": "static",
+      "row_id": "fba69fcc6c2dab85",
+      "kind": "iwp",
+      "voxels_legacy": 4.992640687119286,
+      "voxels_corrected": 3.4926406871192857
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "M11_2effc48ef52bbe43",
+      "kind": "schwarz_p",
+      "voxels_legacy": 4.623105625617661,
+      "voxels_corrected": 3.6231056256176606
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "S07_479f8845fb767607",
+      "kind": "gyroid",
+      "voxels_legacy": 4.858898943540674,
+      "voxels_corrected": 3.858898943540674
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "S07_aa3e84b2f34c32a1",
+      "kind": "diamond",
+      "voxels_legacy": 4.10555127546399,
+      "voxels_corrected": 3.105551275463989
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "S07_b3c8328d9c6ebe6a",
+      "kind": "diamond",
+      "voxels_legacy": 4.10555127546399,
+      "voxels_corrected": 3.105551275463989
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "S07_eb0de96776423885",
+      "kind": "gyroid",
+      "voxels_legacy": 4.241657386773941,
+      "voxels_corrected": 3.2416573867739413
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "S19_681bb6c1a463fc79",
+      "kind": "schwarz_p",
+      "voxels_legacy": 4.241657386773941,
+      "voxels_corrected": 3.2416573867739413
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "S19_f1cfe9bebedf0d20",
+      "kind": "schwarz_p",
+      "voxels_legacy": 4.241657386773941,
+      "voxels_corrected": 3.2416573867739413
+    }
+  ],
+  "rows_leaving_borderline_due_to_tpms_fix": [],
+  "borderline_rows": [
+    {
+      "dataset": "static_50_cells",
+      "block": "static",
+      "row_id": "867a7e97a71e67e6",
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.15,
+        "mode": "sheet"
+      },
+      "spec_hash": "867a7e97a71e67e6",
+      "n_orig": 64,
+      "feature_method": "load-path bottleneck on a 128^3 grid",
+      "feature_size_legacy": 0.07410376073623882,
+      "feature_size_corrected": 0.058478760736238825,
+      "voxels_legacy": 4.742640687119285,
+      "voxels_corrected": 3.7426406871192848,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": false,
+      "ref_independence": "strictly_finer_voxel",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ]
+    },
+    {
+      "dataset": "static_50_cells",
+      "block": "static",
+      "row_id": "9fe1d5c78b597e77",
+      "family": "tpms",
+      "kind": "diamond",
+      "params": {
+        "density": 0.25,
+        "mode": "sheet"
+      },
+      "spec_hash": "9fe1d5c78b597e77",
+      "n_orig": 64,
+      "feature_method": "load-path bottleneck on a 128^3 grid",
+      "feature_size_legacy": 0.07410376073623882,
+      "feature_size_corrected": 0.058478760736238825,
+      "voxels_legacy": 4.742640687119285,
+      "voxels_corrected": 3.7426406871192848,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": false,
+      "ref_independence": "strictly_finer_voxel",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ]
+    },
+    {
+      "dataset": "static_50_cells",
+      "block": "static",
+      "row_id": "ac6ca26b6b068b6c",
+      "family": "tpms",
+      "kind": "gyroid",
+      "params": {
+        "density": 0.15,
+        "mode": "sheet"
+      },
+      "spec_hash": "ac6ca26b6b068b6c",
+      "n_orig": 80,
+      "feature_method": "load-path bottleneck on a 128^3 grid",
+      "feature_size_legacy": 0.0546875,
+      "feature_size_corrected": 0.0390625,
+      "voxels_legacy": 4.375,
+      "voxels_corrected": 3.125,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": false,
+      "ref_independence": "shared_finest_voxel",
+      "stored_rung": [
+        48,
+        64,
+        80
+      ]
+    },
+    {
+      "dataset": "static_50_cells",
+      "block": "static",
+      "row_id": "e150510ea221d968",
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.25,
+        "mode": "sheet"
+      },
+      "spec_hash": "e150510ea221d968",
+      "n_orig": 64,
+      "feature_method": "load-path bottleneck on a 128^3 grid",
+      "feature_size_legacy": 0.07410376073623882,
+      "feature_size_corrected": 0.058478760736238825,
+      "voxels_legacy": 4.742640687119285,
+      "voxels_corrected": 3.7426406871192848,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": false,
+      "ref_independence": "strictly_finer_voxel",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ]
+    },
+    {
+      "dataset": "static_50_cells",
+      "block": "static",
+      "row_id": "fba69fcc6c2dab85",
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.15,
+        "mode": "sheet"
+      },
+      "spec_hash": "fba69fcc6c2dab85",
+      "n_orig": 96,
+      "feature_method": "load-path bottleneck on a 128^3 grid",
+      "feature_size_legacy": 0.05200667382415922,
+      "feature_size_corrected": 0.03638167382415922,
+      "voxels_legacy": 4.992640687119286,
+      "voxels_corrected": 3.4926406871192857,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": false,
+      "ref_independence": "shared_finest_voxel",
+      "stored_rung": [
+        64,
+        80,
+        96
+      ]
+    },
+    {
+      "dataset": "gap_near_threshold_5_cells",
+      "block": "gap",
+      "row_id": "a3563354ff4b5bcb",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.3,
+        "w": 0.1
+      },
+      "spec_hash": "a3563354ff4b5bcb",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.1,
+      "feature_size_corrected": 0.1,
+      "voxels_legacy": 4.0,
+      "voxels_corrected": 4.0,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "same_solver_finer_voxel"
+    },
+    {
+      "dataset": "dolfinx_8_gap",
+      "block": "gap",
+      "row_id": "thin_sl_c0.402_w0.061_nu0.3",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.402036,
+        "w": 0.060598
+      },
+      "spec_hash": "40d98d0c519c50a5",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.060598,
+      "feature_size_corrected": 0.060598,
+      "voxels_legacy": 2.42392,
+      "voxels_corrected": 2.42392,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "shared_voxel_independent_fe",
+      "model": "fcm"
+    },
+    {
+      "dataset": "finite_cell_v1b_static",
+      "block": "static",
+      "row_id": "thin_sl_c0.402_w0.061_nu0.3",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.402036,
+        "w": 0.060598
+      },
+      "spec_hash": "40d98d0c519c50a5",
+      "n_orig": 64,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.060598,
+      "feature_size_corrected": 0.060598,
+      "voxels_legacy": 3.878272,
+      "voxels_corrected": 3.878272,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "shared_geometry_independent_q2",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": true
+    },
+    {
+      "dataset": "finite_cell_v1b_gap",
+      "block": "gap",
+      "row_id": "thin_sl_c0.402_w0.061_nu0.3",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.402036,
+        "w": 0.060598
+      },
+      "spec_hash": "40d98d0c519c50a5",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.060598,
+      "feature_size_corrected": 0.060598,
+      "voxels_legacy": 2.42392,
+      "voxels_corrected": 2.42392,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "shared_geometry_independent_q2"
+    },
+    {
+      "dataset": "heldout_10_static",
+      "block": "static",
+      "row_id": "ho_cb_c0.4759_w0.0613_nu0.3_A",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.4759,
+        "w": 0.0613
+      },
+      "spec_hash": "ec7eb9d60304d73e",
+      "n_orig": 64,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.0613,
+      "feature_size_corrected": 0.0613,
+      "voxels_legacy": 3.9232,
+      "voxels_corrected": 3.9232,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "stratum": "T",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ]
+    },
+    {
+      "dataset": "heldout_10_gap",
+      "block": "gap",
+      "row_id": "ho_cb_c0.4759_w0.0613_nu0.3_A",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.4759,
+        "w": 0.0613
+      },
+      "spec_hash": "ec7eb9d60304d73e",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.0613,
+      "feature_size_corrected": 0.0613,
+      "voxels_legacy": 2.452,
+      "voxels_corrected": 2.452,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "independent_exact_fe",
+      "stratum": "T",
+      "has_edges": false,
+      "claim_truth": "false"
+    },
+    {
+      "dataset": "heldout_10_static",
+      "block": "static",
+      "row_id": "ho_cb_c0.4759_w0.0613_nu0.3_B",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.4759,
+        "w": 0.0613
+      },
+      "spec_hash": "ec7eb9d60304d73e",
+      "n_orig": 64,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.0613,
+      "feature_size_corrected": 0.0613,
+      "voxels_legacy": 3.9232,
+      "voxels_corrected": 3.9232,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "stratum": "T",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ]
+    },
+    {
+      "dataset": "heldout_10_gap",
+      "block": "gap",
+      "row_id": "ho_cb_c0.4759_w0.0613_nu0.3_B",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.4759,
+        "w": 0.0613
+      },
+      "spec_hash": "ec7eb9d60304d73e",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.0613,
+      "feature_size_corrected": 0.0613,
+      "voxels_legacy": 2.452,
+      "voxels_corrected": 2.452,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "independent_exact_fe",
+      "stratum": "T",
+      "has_edges": false,
+      "claim_truth": "false"
+    },
+    {
+      "dataset": "heldout_10_gap",
+      "block": "gap",
+      "row_id": "ho_cb_c0.6191_w0.0657_nu0.3_A",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.6191,
+        "w": 0.0657
+      },
+      "spec_hash": "94b0cfa37393f26a",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.0657,
+      "feature_size_corrected": 0.0657,
+      "voxels_legacy": 2.6279999999999997,
+      "voxels_corrected": 2.6279999999999997,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "independent_exact_fe",
+      "stratum": "T",
+      "has_edges": true,
+      "claim_truth": "false"
+    },
+    {
+      "dataset": "heldout_10_gap",
+      "block": "gap",
+      "row_id": "ho_cb_c0.6191_w0.0657_nu0.3_B",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.6191,
+        "w": 0.0657
+      },
+      "spec_hash": "94b0cfa37393f26a",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.0657,
+      "feature_size_corrected": 0.0657,
+      "voxels_legacy": 2.6279999999999997,
+      "voxels_corrected": 2.6279999999999997,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "independent_exact_fe",
+      "stratum": "T",
+      "has_edges": false,
+      "claim_truth": "false"
+    },
+    {
+      "dataset": "heldout_10_gap",
+      "block": "gap",
+      "row_id": "ho_cb_c0.639_w0.0667_nu0.3_A",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.639,
+        "w": 0.0667
+      },
+      "spec_hash": "199c8cf4e4b59d98",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.0667,
+      "feature_size_corrected": 0.0667,
+      "voxels_legacy": 2.6679999999999997,
+      "voxels_corrected": 2.6679999999999997,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "independent_exact_fe",
+      "stratum": "T",
+      "has_edges": true,
+      "claim_truth": "indeterminate"
+    },
+    {
+      "dataset": "heldout_10_gap",
+      "block": "gap",
+      "row_id": "ho_cb_c0.639_w0.0667_nu0.3_B",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.639,
+        "w": 0.0667
+      },
+      "spec_hash": "199c8cf4e4b59d98",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.0667,
+      "feature_size_corrected": 0.0667,
+      "voxels_legacy": 2.6679999999999997,
+      "voxels_corrected": 2.6679999999999997,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "independent_exact_fe",
+      "stratum": "T",
+      "has_edges": false,
+      "claim_truth": "false"
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G06_061e4ce4d8792ba6",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.342472,
+        "w": 0.067114
+      },
+      "spec_hash": "061e4ce4d8792ba6",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.067114,
+      "feature_size_corrected": 0.067114,
+      "voxels_legacy": 2.68456,
+      "voxels_corrected": 2.68456,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "G06_0e77d51c82807ffc",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.326957,
+        "w": 0.06
+      },
+      "spec_hash": "0e77d51c82807ffc",
+      "n_orig": 64,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 3.84,
+      "voxels_corrected": 3.84,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G06_0e77d51c82807ffc",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.326957,
+        "w": 0.06
+      },
+      "spec_hash": "0e77d51c82807ffc",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 2.4,
+      "voxels_corrected": 2.4,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G06_4aaff06410fe7c7b",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.439527,
+        "w": 0.06788
+      },
+      "spec_hash": "4aaff06410fe7c7b",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06788,
+      "feature_size_corrected": 0.06788,
+      "voxels_legacy": 2.7152,
+      "voxels_corrected": 2.7152,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "G06_565ab7ca784548fc",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.371304,
+        "w": 0.06
+      },
+      "spec_hash": "565ab7ca784548fc",
+      "n_orig": 64,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 3.84,
+      "voxels_corrected": 3.84,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G06_565ab7ca784548fc",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.371304,
+        "w": 0.06
+      },
+      "spec_hash": "565ab7ca784548fc",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 2.4,
+      "voxels_corrected": 2.4,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G06_c7769356c22ef7be",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.400931,
+        "w": 0.069501
+      },
+      "spec_hash": "c7769356c22ef7be",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.069501,
+      "feature_size_corrected": 0.069501,
+      "voxels_legacy": 2.7800399999999996,
+      "voxels_corrected": 2.7800399999999996,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "G07_0e77d51c82807ffc",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.326957,
+        "w": 0.06
+      },
+      "spec_hash": "0e77d51c82807ffc",
+      "n_orig": 64,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 3.84,
+      "voxels_corrected": 3.84,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G07_0e77d51c82807ffc",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.326957,
+        "w": 0.06
+      },
+      "spec_hash": "0e77d51c82807ffc",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 2.4,
+      "voxels_corrected": 2.4,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "G07_40d98d0c519c50a5",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.402036,
+        "w": 0.060598
+      },
+      "spec_hash": "40d98d0c519c50a5",
+      "n_orig": 64,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.060598,
+      "feature_size_corrected": 0.060598,
+      "voxels_legacy": 3.878272,
+      "voxels_corrected": 3.878272,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G07_40d98d0c519c50a5",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.402036,
+        "w": 0.060598
+      },
+      "spec_hash": "40d98d0c519c50a5",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.060598,
+      "feature_size_corrected": 0.060598,
+      "voxels_legacy": 2.42392,
+      "voxels_corrected": 2.42392,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G07_4aaff06410fe7c7b",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.439527,
+        "w": 0.06788
+      },
+      "spec_hash": "4aaff06410fe7c7b",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06788,
+      "feature_size_corrected": 0.06788,
+      "voxels_legacy": 2.7152,
+      "voxels_corrected": 2.7152,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G07_d32d92daa44f1dc6",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.35479,
+        "w": 0.083455
+      },
+      "spec_hash": "d32d92daa44f1dc6",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.083455,
+      "feature_size_corrected": 0.083455,
+      "voxels_legacy": 3.3382,
+      "voxels_corrected": 3.3382,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G09_4a217ffea6134da2",
+      "family": "struts",
+      "kind": "sc",
+      "params": {
+        "r": 0.044729,
+        "R": 0.287388
+      },
+      "spec_hash": "4a217ffea6134da2",
+      "n_orig": 40,
+      "feature_method": "parameter 2r (strut diameter)",
+      "feature_size_legacy": 0.089458,
+      "feature_size_corrected": 0.089458,
+      "voxels_legacy": 3.5783199999999997,
+      "voxels_corrected": 3.5783199999999997,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "G09_685e01f75e4df00d",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.549975,
+        "w": 0.060681
+      },
+      "spec_hash": "685e01f75e4df00d",
+      "n_orig": 64,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.060681,
+      "feature_size_corrected": 0.060681,
+      "voxels_legacy": 3.883584,
+      "voxels_corrected": 3.883584,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G09_685e01f75e4df00d",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.549975,
+        "w": 0.060681
+      },
+      "spec_hash": "685e01f75e4df00d",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.060681,
+      "feature_size_corrected": 0.060681,
+      "voxels_legacy": 2.42724,
+      "voxels_corrected": 2.42724,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "G09_95bad3524f09ea02",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.592174,
+        "w": 0.06
+      },
+      "spec_hash": "95bad3524f09ea02",
+      "n_orig": 64,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 3.84,
+      "voxels_corrected": 3.84,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G09_95bad3524f09ea02",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.592174,
+        "w": 0.06
+      },
+      "spec_hash": "95bad3524f09ea02",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 2.4,
+      "voxels_corrected": 2.4,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "G10_40d98d0c519c50a5",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.402036,
+        "w": 0.060598
+      },
+      "spec_hash": "40d98d0c519c50a5",
+      "n_orig": 64,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.060598,
+      "feature_size_corrected": 0.060598,
+      "voxels_legacy": 3.878272,
+      "voxels_corrected": 3.878272,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G10_40d98d0c519c50a5",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.402036,
+        "w": 0.060598
+      },
+      "spec_hash": "40d98d0c519c50a5",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.060598,
+      "feature_size_corrected": 0.060598,
+      "voxels_legacy": 2.42392,
+      "voxels_corrected": 2.42392,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G10_4a217ffea6134da2",
+      "family": "struts",
+      "kind": "sc",
+      "params": {
+        "r": 0.044729,
+        "R": 0.287388
+      },
+      "spec_hash": "4a217ffea6134da2",
+      "n_orig": 30,
+      "feature_method": "parameter 2r (strut diameter)",
+      "feature_size_legacy": 0.089458,
+      "feature_size_corrected": 0.089458,
+      "voxels_legacy": 2.68374,
+      "voxels_corrected": 2.68374,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": false
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G10_581732aa073c885f",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.372384,
+        "w": 0.064241
+      },
+      "spec_hash": "581732aa073c885f",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.064241,
+      "feature_size_corrected": 0.064241,
+      "voxels_legacy": 2.56964,
+      "voxels_corrected": 2.56964,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "G10_95bad3524f09ea02",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.592174,
+        "w": 0.06
+      },
+      "spec_hash": "95bad3524f09ea02",
+      "n_orig": 64,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 3.84,
+      "voxels_corrected": 3.84,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G10_ddedff8bf12ab0fb",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.597257,
+        "w": 0.071975
+      },
+      "spec_hash": "ddedff8bf12ab0fb",
+      "n_orig": 30,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.071975,
+      "feature_size_corrected": 0.071975,
+      "voxels_legacy": 2.15925,
+      "voxels_corrected": 2.15925,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": false
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "G10_de8d1d26815b79bc",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.40087,
+        "w": 0.06
+      },
+      "spec_hash": "de8d1d26815b79bc",
+      "n_orig": 64,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 3.84,
+      "voxels_corrected": 3.84,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G10_de8d1d26815b79bc",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.40087,
+        "w": 0.06
+      },
+      "spec_hash": "de8d1d26815b79bc",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 2.4,
+      "voxels_corrected": 2.4,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "G12_b11528fb78a208d2",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.590723,
+        "w": 0.060528
+      },
+      "spec_hash": "b11528fb78a208d2",
+      "n_orig": 64,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.060528,
+      "feature_size_corrected": 0.060528,
+      "voxels_legacy": 3.873792,
+      "voxels_corrected": 3.873792,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G12_b11528fb78a208d2",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.590723,
+        "w": 0.060528
+      },
+      "spec_hash": "b11528fb78a208d2",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.060528,
+      "feature_size_corrected": 0.060528,
+      "voxels_legacy": 2.42112,
+      "voxels_corrected": 2.42112,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "G12_de8d1d26815b79bc",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.40087,
+        "w": 0.06
+      },
+      "spec_hash": "de8d1d26815b79bc",
+      "n_orig": 64,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 3.84,
+      "voxels_corrected": 3.84,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G12_de8d1d26815b79bc",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.40087,
+        "w": 0.06
+      },
+      "spec_hash": "de8d1d26815b79bc",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 2.4,
+      "voxels_corrected": 2.4,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "G14_0e77d51c82807ffc",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.326957,
+        "w": 0.06
+      },
+      "spec_hash": "0e77d51c82807ffc",
+      "n_orig": 64,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 3.84,
+      "voxels_corrected": 3.84,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G14_0e77d51c82807ffc",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.326957,
+        "w": 0.06
+      },
+      "spec_hash": "0e77d51c82807ffc",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 2.4,
+      "voxels_corrected": 2.4,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "G14_6060dbca780679c9",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.364542,
+        "w": 0.061264
+      },
+      "spec_hash": "6060dbca780679c9",
+      "n_orig": 64,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.061264,
+      "feature_size_corrected": 0.061264,
+      "voxels_legacy": 3.920896,
+      "voxels_corrected": 3.920896,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G14_6060dbca780679c9",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.364542,
+        "w": 0.061264
+      },
+      "spec_hash": "6060dbca780679c9",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.061264,
+      "feature_size_corrected": 0.061264,
+      "voxels_legacy": 2.45056,
+      "voxels_corrected": 2.45056,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G15_00f03a71387fee8a",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.35276,
+        "w": 0.087704
+      },
+      "spec_hash": "00f03a71387fee8a",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.087704,
+      "feature_size_corrected": 0.087704,
+      "voxels_legacy": 3.50816,
+      "voxels_corrected": 3.50816,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "G15_0e77d51c82807ffc",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.326957,
+        "w": 0.06
+      },
+      "spec_hash": "0e77d51c82807ffc",
+      "n_orig": 64,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 3.84,
+      "voxels_corrected": 3.84,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G15_0e77d51c82807ffc",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.326957,
+        "w": 0.06
+      },
+      "spec_hash": "0e77d51c82807ffc",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 2.4,
+      "voxels_corrected": 2.4,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G15_4aaff06410fe7c7b",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.439527,
+        "w": 0.06788
+      },
+      "spec_hash": "4aaff06410fe7c7b",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06788,
+      "feature_size_corrected": 0.06788,
+      "voxels_legacy": 2.7152,
+      "voxels_corrected": 2.7152,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "G15_f20b0b6de0d3aebc",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.386087,
+        "w": 0.06
+      },
+      "spec_hash": "f20b0b6de0d3aebc",
+      "n_orig": 64,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 3.84,
+      "voxels_corrected": 3.84,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "G15_f20b0b6de0d3aebc",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.386087,
+        "w": 0.06
+      },
+      "spec_hash": "f20b0b6de0d3aebc",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 2.4,
+      "voxels_corrected": 2.4,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "M04_d4c914cd75f0f89c",
+      "family": "struts",
+      "kind": "bcc",
+      "params": {
+        "r": 0.04,
+        "R": 0.243636
+      },
+      "spec_hash": "d4c914cd75f0f89c",
+      "n_orig": 40,
+      "feature_method": "parameter 2r (strut diameter)",
+      "feature_size_legacy": 0.08,
+      "feature_size_corrected": 0.08,
+      "voxels_legacy": 3.2,
+      "voxels_corrected": 3.2,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "M11_2effc48ef52bbe43",
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.221072,
+        "mode": "network"
+      },
+      "spec_hash": "2effc48ef52bbe43",
+      "n_orig": 64,
+      "feature_method": "load-path bottleneck on a 128^3 grid",
+      "feature_size_legacy": 0.07223602540027595,
+      "feature_size_corrected": 0.05661102540027595,
+      "voxels_legacy": 4.623105625617661,
+      "voxels_corrected": 3.6231056256176606,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": false,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "M11_2effc48ef52bbe43",
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.221072,
+        "mode": "network"
+      },
+      "spec_hash": "2effc48ef52bbe43",
+      "n_orig": 40,
+      "feature_method": "load-path bottleneck on a 128^3 grid",
+      "feature_size_legacy": 0.07223602540027595,
+      "feature_size_corrected": 0.05661102540027595,
+      "voxels_legacy": 2.889441016011038,
+      "voxels_corrected": 2.264441016011038,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "gap",
+      "row_id": "M11_6037c07ce0cb00ba",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.451193,
+        "w": 0.107155
+      },
+      "spec_hash": "6037c07ce0cb00ba",
+      "n_orig": 30,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.107155,
+      "feature_size_corrected": 0.107155,
+      "voxels_legacy": 3.21465,
+      "voxels_corrected": 3.21465,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": false
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "S07_479f8845fb767607",
+      "family": "tpms",
+      "kind": "gyroid",
+      "params": {
+        "density": 0.215133,
+        "mode": "sheet"
+      },
+      "spec_hash": "479f8845fb767607",
+      "n_orig": 64,
+      "feature_method": "load-path bottleneck on a 128^3 grid",
+      "feature_size_legacy": 0.07592029599282303,
+      "feature_size_corrected": 0.06029529599282303,
+      "voxels_legacy": 4.858898943540674,
+      "voxels_corrected": 3.858898943540674,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": false,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": false
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "S07_aa3e84b2f34c32a1",
+      "family": "tpms",
+      "kind": "diamond",
+      "params": {
+        "density": 0.207638,
+        "mode": "sheet"
+      },
+      "spec_hash": "aa3e84b2f34c32a1",
+      "n_orig": 64,
+      "feature_method": "load-path bottleneck on a 128^3 grid",
+      "feature_size_legacy": 0.06414923867912484,
+      "feature_size_corrected": 0.04852423867912483,
+      "voxels_legacy": 4.10555127546399,
+      "voxels_corrected": 3.105551275463989,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": false,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": false
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "S07_b3c8328d9c6ebe6a",
+      "family": "tpms",
+      "kind": "diamond",
+      "params": {
+        "density": 0.213436,
+        "mode": "sheet"
+      },
+      "spec_hash": "b3c8328d9c6ebe6a",
+      "n_orig": 64,
+      "feature_method": "load-path bottleneck on a 128^3 grid",
+      "feature_size_legacy": 0.06414923867912484,
+      "feature_size_corrected": 0.04852423867912483,
+      "voxels_legacy": 4.10555127546399,
+      "voxels_corrected": 3.105551275463989,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": false,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": false
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "S07_eb0de96776423885",
+      "family": "tpms",
+      "kind": "gyroid",
+      "params": {
+        "density": 0.18561,
+        "mode": "sheet"
+      },
+      "spec_hash": "eb0de96776423885",
+      "n_orig": 64,
+      "feature_method": "load-path bottleneck on a 128^3 grid",
+      "feature_size_legacy": 0.06627589666834283,
+      "feature_size_corrected": 0.05065089666834283,
+      "voxels_legacy": 4.241657386773941,
+      "voxels_corrected": 3.2416573867739413,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": false,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": false
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "S19_681bb6c1a463fc79",
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.14,
+        "mode": "sheet"
+      },
+      "spec_hash": "681bb6c1a463fc79",
+      "n_orig": 64,
+      "feature_method": "load-path bottleneck on a 128^3 grid",
+      "feature_size_legacy": 0.06627589666834283,
+      "feature_size_corrected": 0.05065089666834283,
+      "voxels_legacy": 4.241657386773941,
+      "voxels_corrected": 3.2416573867739413,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": false,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": false
+    },
+    {
+      "dataset": "benchmark_85",
+      "block": "static",
+      "row_id": "S19_f1cfe9bebedf0d20",
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.139276,
+        "mode": "sheet"
+      },
+      "spec_hash": "f1cfe9bebedf0d20",
+      "n_orig": 64,
+      "feature_method": "load-path bottleneck on a 128^3 grid",
+      "feature_size_legacy": 0.06627589666834283,
+      "feature_size_corrected": 0.05065089666834283,
+      "voxels_legacy": 4.241657386773941,
+      "voxels_corrected": 3.2416573867739413,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": false,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ],
+      "has_gap": false
+    },
+    {
+      "dataset": "witnesses_94",
+      "block": "gap",
+      "row_id": "G15_078cdd9bfade4c17",
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.267826,
+        "w": 0.12087
+      },
+      "spec_hash": "b26c57f0ab6032df",
+      "n_orig": 30,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.12087,
+      "feature_size_corrected": 0.12087,
+      "voxels_legacy": 3.6261,
+      "voxels_corrected": 3.6261,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": false
+    },
+    {
+      "dataset": "witnesses_94",
+      "block": "gap",
+      "row_id": "M15_31accd6f4211bef1",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.373043,
+        "w": 0.125217
+      },
+      "spec_hash": "7b3d8a6abcec2b1e",
+      "n_orig": 30,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.125217,
+      "feature_size_corrected": 0.125217,
+      "voxels_legacy": 3.75651,
+      "voxels_corrected": 3.75651,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": false
+    },
+    {
+      "dataset": "engineering_nominal_11",
+      "block": "static",
+      "row_id": "v6/case2/session_316L/certificates/f1d00ed043a926f1_0dc7c12bea6f73f4.json",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.786957,
+        "w": 0.06
+      },
+      "spec_hash": "f1d00ed043a926f1",
+      "n_orig": 64,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 3.84,
+      "voxels_corrected": 3.84,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "stored_rung": [
+        32,
+        48,
+        64
+      ]
+    },
+    {
+      "dataset": "engineering_nominal_11",
+      "block": "gap",
+      "row_id": "v6/case2/session_316L/certificates/f1d00ed043a926f1_0dc7c12bea6f73f4.json",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.786957,
+        "w": 0.06
+      },
+      "spec_hash": "f1d00ed043a926f1",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 2.4,
+      "voxels_corrected": 2.4,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true
+    },
+    {
+      "dataset": "engineering_finer_2",
+      "block": "gap",
+      "row_id": "finer_316L",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.786957,
+        "w": 0.06
+      },
+      "spec_hash": "f1d00ed043a926f1",
+      "n_orig": 60,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 3.5999999999999996,
+      "voxels_corrected": 3.5999999999999996,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "independent_exact_fe",
+      "has_edges": true
+    },
+    {
+      "dataset": "engineering_recheck_default_3",
+      "block": "gap",
+      "row_id": "recheck_case2_316L",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.786957,
+        "w": 0.06
+      },
+      "spec_hash": "f1d00ed043a926f1",
+      "n_orig": 40,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 2.4,
+      "voxels_corrected": 2.4,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true,
+      "stl_recheck": true
+    },
+    {
+      "dataset": "engineering_recheck_finer_2",
+      "block": "gap",
+      "row_id": "recheck_finer_316L",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.786957,
+        "w": 0.06
+      },
+      "spec_hash": "f1d00ed043a926f1",
+      "n_orig": 60,
+      "feature_method": "parameter w (bar width)",
+      "feature_size_legacy": 0.06,
+      "feature_size_corrected": 0.06,
+      "voxels_legacy": 3.5999999999999996,
+      "voxels_corrected": 3.5999999999999996,
+      "borderline_corrected_2_to_4": true,
+      "borderline_legacy_2_to_4": true,
+      "ref_independence": "no_external_reference",
+      "has_edges": true,
+      "stl_recheck": true
+    }
+  ]
+}

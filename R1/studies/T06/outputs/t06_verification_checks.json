@@ -1,0 +1,39 @@
+{
+  "baselines_reproduced_exact": true,
+  "feature_only_group_matches_T05": true,
+  "frozen_borderline_valid": true,
+  "core_matrices_consistent_and_complete": true,
+  "cap_phase_sweeps_verified": true,
+  "gap_phase0_tasks_sampled": 6,
+  "gap_phase0_tasks_total": 131,
+  "gap_phase0_max_abs_diff": 3.4416913763379853e-15,
+  "adaptive_stratum_reclassification_verified": true,
+  "live_reruns_verified": true,
+  "live_reruns_total_outcomes": 18,
+  "live_reruns_verdict_changed_count": 14,
+  "static_parity_cases_sampled": 2,
+  "static_parity_cases_total": 12,
+  "static_parity_max_abs_diff": 1.6653345369377348e-15,
+  "row_level_431_invariants_verified": true,
+  "row_level_setting_audit_exact_reconciliation": {
+    "core_static_12x27": true,
+    "core_gap_12x31": true,
+    "static_cap_phase_6x21": true,
+    "gap_cap_phase_12x25_incl_mv2": true,
+    "coverage_by_ref_independence": true,
+    "live_adaptive_18_rows_metadata_abstentions_reclassification": true
+  },
+  "g2_live_adaptive_3cells_abstentions": [
+    5,
+    5,
+    8
+  ],
+  "g2_live_adaptive_3cells_refutations": [
+    13,
+    13,
+    12
+  ],
+  "row_level_csv_rows": 431,
+  "row_level_setting_audit_rows": 8766,
+  "all_passed": true
+}

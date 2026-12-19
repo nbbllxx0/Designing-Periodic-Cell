@@ -1,0 +1,42 @@
+{
+  "task_id": "X0_3",
+  "serves": ["R3.6", "N0.7"],
+  "outcome": "supports",
+  "summary": "Implemented central read-time legacy manufacturing screening projection and UI fixes in tasks/X0_3/code, preserving original historical records separately while preventing any legacy record with missing or unresolved required checks from presenting a current complete pass, and resolving the compact two-surface watertightness display contradiction.",
+  "modified_files_in_task_code": [
+    "tasks/X0_3/code/amm/screening_projection.py",
+    "tasks/X0_3/code/amm/export.py",
+    "tasks/X0_3/code/app/outcomes.py",
+    "tasks/X0_3/code/app/backend.py",
+    "tasks/X0_3/code/web/src/components/ExportPanel.tsx",
+    "tasks/X0_3/code/web/dist/index.html",
+    "tasks/X0_3/code/web/dist/assets/index-BM8c29Xd.js",
+    "tasks/X0_3/code/web/dist/assets/index-D4vTY7j5.css",
+    "tasks/X0_3/code/tests/test_legacy_screening_projection.py"
+  ],
+  "checker_hash": "1eec0718a004752a",
+  "checker_files_untouched": true,
+  "parent_repo_untouched": true,
+  "pytest_passed": 125,
+  "pytest_failed": 0,
+  "pytest_skipped": 0,
+  "browser_legacy_scenarios_passed": 4,
+  "browser_legacy_scenarios_total": 4,
+  "browser_live_controls_passed": 4,
+  "browser_live_controls_total": 4,
+  "corpus_archived_reports_total": 26,
+  "corpus_archived_reports_orig_passed": 21,
+  "corpus_archived_reports_proj_passed": 0,
+  "corpus_archived_reports_proj_complete": 0,
+  "corpus_archived_log_records_total": 49,
+  "corpus_archived_log_orig_passed": 38,
+  "corpus_archived_log_proj_passed": 0,
+  "corpus_archived_log_proj_complete": 0,
+  "artifacts": [
+    "tasks/X0_3/outputs/x03_summary.json",
+    "tasks/X0_3/outputs/browser_and_api_verification.json",
+    "tasks/X0_3/outputs/corpus_legacy_screening_audit.json",
+    "tasks/X0_3/outputs/pytest_suite.log",
+    "tasks/X0_3/FOR_WRITER.md"
+  ]
+}

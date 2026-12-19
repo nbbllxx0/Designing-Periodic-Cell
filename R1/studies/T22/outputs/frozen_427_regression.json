@@ -1,0 +1,151 @@
+{
+  "passed": true,
+  "total_certificates_audited": 427,
+  "checker_hash_used": "1eec0718a004752a",
+  "leaks_in_rescore": 0,
+  "leaks_in_certificate_view_raw": 0,
+  "leaks_in_certificate_view_rescored": 0,
+  "view_raw_vs_rescore_mismatches": 0,
+  "bloch_edge_status_counts_rescored": {
+    "resolved": 73,
+    "empty": 3,
+    "partial": 45,
+    "unresolved": 102
+  },
+  "bloch_edge_status_counts_view_raw": {
+    "resolved": 73,
+    "empty": 3,
+    "partial": 45,
+    "unresolved": 102
+  },
+  "raw_diagnostics_preserved": "190/190",
+  "exact_parity_with_T05_audit": true,
+  "key_fixtures": {
+    "verification/dolfinx/amm/tpms_schwarzp_d0.25_nu0.3_bloch.json": {
+      "rescored_checker": "1eec0718a004752a",
+      "rescored_verdict": "certified",
+      "view_raw_verdict": "certified",
+      "edge_status": "resolved",
+      "safe_interval": [
+        0.4798839383592626,
+        0.8278936223387547
+      ],
+      "margins": {
+        "lower": 0.002270329205297239,
+        "upper": 0.040229883207872796
+      },
+      "edge_reason": null,
+      "feature": {
+        "size": 0.14607590315306412,
+        "method": "load-path bottleneck on a 128^3 grid",
+        "n": 40,
+        "voxels": 5.8430361261225645,
+        "min_voxels": 3.0,
+        "passed": true
+      }
+    },
+    "verification/v21_heldout/certs/ho_cb_c0.6191_w0.0657_nu0.3_A.json": {
+      "rescored_checker": "1eec0718a004752a",
+      "rescored_verdict": "undetermined",
+      "view_raw_verdict": "undetermined",
+      "edge_status": "unresolved",
+      "safe_interval": [
+        null,
+        null
+      ],
+      "margins": null,
+      "edge_reason": "load-path feature 0.0657 a spans 2.63 voxels at n = 40 (< 3): raise the resolution",
+      "feature": {
+        "size": 0.0657,
+        "method": "parameter w (bar width)",
+        "n": 40,
+        "voxels": 2.6279999999999997,
+        "min_voxels": 3.0,
+        "passed": false
+      }
+    },
+    "verification/v21_heldout/certs/ho_cb_c0.639_w0.0667_nu0.3_A.json": {
+      "rescored_checker": "1eec0718a004752a",
+      "rescored_verdict": "undetermined",
+      "view_raw_verdict": "undetermined",
+      "edge_status": "unresolved",
+      "safe_interval": [
+        null,
+        null
+      ],
+      "margins": null,
+      "edge_reason": "load-path feature 0.0667 a spans 2.67 voxels at n = 40 (< 3): raise the resolution",
+      "feature": {
+        "size": 0.0667,
+        "method": "parameter w (bar width)",
+        "n": 40,
+        "voxels": 2.6679999999999997,
+        "min_voxels": 3.0,
+        "passed": false
+      }
+    },
+    "verification/v21_heldout/certs/ho_cb_c0.6875_w0.2229_nu0.3_A.json": {
+      "rescored_checker": "1eec0718a004752a",
+      "rescored_verdict": "certified",
+      "view_raw_verdict": "certified",
+      "edge_status": "resolved",
+      "safe_interval": [
+        0.34868834051520625,
+        0.6830589896687653
+      ],
+      "margins": {
+        "lower": 0.14304016096071148,
+        "upper": 0.035407605840571676
+      },
+      "edge_reason": null,
+      "feature": {
+        "size": 0.2229,
+        "method": "parameter w (bar width)",
+        "n": 40,
+        "voxels": 8.916,
+        "min_voxels": 3.0,
+        "passed": true
+      }
+    },
+    "verification/v3/certs/M11_2effc48ef52bbe43.json": {
+      "rescored_checker": "1eec0718a004752a",
+      "rescored_verdict": "undetermined",
+      "view_raw_verdict": "undetermined",
+      "edge_status": "unresolved",
+      "safe_interval": [
+        null,
+        null
+      ],
+      "margins": null,
+      "edge_reason": "load-path feature 0.05661 a spans 2.26 voxels at n = 40 (< 3): raise the resolution",
+      "feature": {
+        "size": 0.05661102540027595,
+        "method": "load-path bottleneck on a 128^3 grid",
+        "n": 40,
+        "voxels": 2.264441016011038,
+        "min_voxels": 3.0,
+        "passed": false
+      }
+    },
+    "verification/v6/case2/session_316L/certificates/f1d00ed043a926f1_0dc7c12bea6f73f4.json": {
+      "rescored_checker": "1eec0718a004752a",
+      "rescored_verdict": "undetermined",
+      "view_raw_verdict": "undetermined",
+      "edge_status": "unresolved",
+      "safe_interval": [
+        null,
+        null
+      ],
+      "margins": null,
+      "edge_reason": "load-path feature 0.06 a spans 2.40 voxels at n = 40 (< 3): raise the resolution",
+      "feature": {
+        "size": 0.06,
+        "method": "parameter w (bar width)",
+        "n": 40,
+        "voxels": 2.4,
+        "min_voxels": 3.0,
+        "passed": false
+      }
+    }
+  }
+}

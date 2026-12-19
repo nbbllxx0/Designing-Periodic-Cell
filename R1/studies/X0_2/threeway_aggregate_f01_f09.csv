@@ -1,0 +1,4 @@
+cohort,rule_version,n_cells,n_claims,claim_truths_T_F_I_U,false_acceptances,accepted_unresolved,feature_failed_exposed_runs,feature_failed_exposed_endpoints,exposed_endpoints_total,sound_endpoints_total,continuum_marginal_endpoints,continuum_unsound_endpoints,continuum_ungraded_endpoints,m4_unsound_for_certain_hi,lo_S_M_U_G_W,hi_S_M_U_G_W,resolved_both_sound_nonempty_cells,resolved_true_certified_both_sound_all,resolved_true_certified_both_sound_S2,resolved_true_certified_both_sound_S3
+F01-F09_prospective_independent,released_v020,9,18,9/9/0/0,2,0,0,0,18,14,0,4,0,4,10/0/0/0/8,4/0/4/0/10,2,2,0,2
+F01-F09_prospective_independent,revised_T22,9,18,9/9/0/0,2,0,0,0,18,14,0,4,0,4,10/0/0/0/8,4/0/4/0/10,2,2,0,2
+F01-F09_prospective_independent,revised_X0_1,9,18,9/9/0/0,0,0,0,0,14,14,0,0,0,0,8/0/0/0/10,6/0/0/0/12,3,2,0,2

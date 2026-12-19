@@ -1,0 +1,1991 @@
+{
+  "exercise_label": "Stored-rung static comparison (not a full live checker replay; stored convergence bounds from each cell's original certificate rung are re-evaluated against shifted thresholds without climbing to finer rungs).",
+  "reconciliation_status": "CLEAN",
+  "n_discrepancies": 0,
+  "discrepancies": [],
+  "unmatched_rerun_files": [],
+  "cells": {
+    "total": 50,
+    "shared_finest": 29,
+    "strictly_finer": 21,
+    "by_family": {
+      "resonator": 18,
+      "tpms": 21,
+      "struts": 11
+    },
+    "by_kind": {
+      "sphere_ligaments": 10,
+      "gyroid": 7,
+      "cube_bars": 8,
+      "diamond": 3,
+      "octet": 4,
+      "schwarz_p": 4,
+      "iwp": 7,
+      "bcc": 4,
+      "sc": 3
+    },
+    "stratum_by_family": {
+      "resonator/shared_finest": 15,
+      "resonator/strictly_finer": 3,
+      "struts/shared_finest": 10,
+      "struts/strictly_finer": 1,
+      "tpms/shared_finest": 4,
+      "tpms/strictly_finer": 17
+    },
+    "checker_used_counts": {
+      "64,80,96": 21,
+      "32,48,64": 18,
+      "48,64,80": 11
+    },
+    "could_climb_ladder": 29,
+    "all_numerics_ok": true,
+    "all_has_conv": true,
+    "all_conv_recomp_exact": true,
+    "max_conv_recomp_diff": 0.0,
+    "rung_vs_ref": {
+      "checker=[64,80,96] | ref=[48,64,80,96] | shared_finest | fin_ph=5 (checker_rows_overwriting_prior)": 10,
+      "checker=[32,48,64] | ref=[48,64,80] | strictly_finer | fin_ph=5 (checker_rows_only)": 1,
+      "checker=[48,64,80] | ref=[48,64,80] | shared_finest | fin_ph=5 (checker_rows_overwriting_prior)": 8,
+      "checker=[32,48,64] | ref=[48,64,80] | strictly_finer | fin_ph=3 (prior_only)": 1,
+      "checker=[32,48,64] | ref=[48,64,80] | strictly_finer | fin_ph=1 (prior_only)": 16,
+      "checker=[48,64,80] | ref=[48,64,80,96] | strictly_finer | fin_ph=1 (prior_only)": 3,
+      "checker=[64,80,96] | ref=[48,64,80,96] | shared_finest | fin_ph=5 (checker_rows_only)": 11
+    }
+  },
+  "original_50cell_classification": {
+    "n_cells": 50,
+    "total_claims": 263,
+    "false_gap_claims": 4,
+    "claim_truth_counts": {
+      "true": 41,
+      "undetermined": 5,
+      "false": 4
+    },
+    "cls_counts": {
+      "false alarm (static)": 6,
+      "accepted": 35,
+      "undetermined (reference not converged at this margin)": 5,
+      "correct refusal (claim false)": 4
+    }
+  },
+  "feature_filter_scope": {
+    "v13_v20_invoked_feature_check": false,
+    "note": "v13_near_threshold.py and v20_gci_baseline.py called amm.certify.static_verdict directly on stored convergence blocks without calling feature_check, because all 50 cells passed the submitted 3-voxel rule at their stored checker finest resolution.",
+    "submitted_min_voxels_observed": 4.375,
+    "submitted_fail_count": 0,
+    "submitted_fail_cells": [],
+    "corrected_tpms_min_voxels_observed": 3.125,
+    "corrected_tpms_fail_count": 0,
+    "corrected_tpms_fail_cells": []
+  },
+  "static_all_1500": {
+    "n_claims": 1500,
+    "n_cells": 50,
+    "n_true": 750,
+    "n_false": 750,
+    "gci125_fallback_total": 140,
+    "gci125_fallback_true": 70,
+    "gci125_fallback_false": 70,
+    "gci125_observed_total": 1360,
+    "checker": {
+      "false_accepted": 0,
+      "true_accepted": 454,
+      "by_d": {
+        "0.005": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 57
+        },
+        "0.01": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 69
+        },
+        "0.02": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 97
+        },
+        "0.03": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 105
+        },
+        "0.05": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 126
+        }
+      },
+      "by_property": {
+        "E100_min": {
+          "false_n": 250,
+          "false_accepted": 0,
+          "true_n": 250,
+          "true_accepted": 126
+        },
+        "G_min": {
+          "false_n": 250,
+          "false_accepted": 0,
+          "true_n": 250,
+          "true_accepted": 78
+        },
+        "density_max": {
+          "false_n": 250,
+          "false_accepted": 0,
+          "true_n": 250,
+          "true_accepted": 250
+        }
+      },
+      "by_family": {
+        "resonator": {
+          "n_cells": 18,
+          "false_n": 270,
+          "false_accepted": 0,
+          "true_n": 270,
+          "true_accepted": 144
+        },
+        "struts": {
+          "n_cells": 11,
+          "false_n": 165,
+          "false_accepted": 0,
+          "true_n": 165,
+          "true_accepted": 82
+        },
+        "tpms": {
+          "n_cells": 21,
+          "false_n": 315,
+          "false_accepted": 0,
+          "true_n": 315,
+          "true_accepted": 228
+        }
+      }
+    },
+    "naive": {
+      "false_accepted": 42,
+      "true_accepted": 750,
+      "by_d": {
+        "0.005": {
+          "false_n": 150,
+          "false_accepted": 24,
+          "true_n": 150,
+          "true_accepted": 150
+        },
+        "0.01": {
+          "false_n": 150,
+          "false_accepted": 12,
+          "true_n": 150,
+          "true_accepted": 150
+        },
+        "0.02": {
+          "false_n": 150,
+          "false_accepted": 5,
+          "true_n": 150,
+          "true_accepted": 150
+        },
+        "0.03": {
+          "false_n": 150,
+          "false_accepted": 1,
+          "true_n": 150,
+          "true_accepted": 150
+        },
+        "0.05": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 150
+        }
+      },
+      "by_property": {
+        "E100_min": {
+          "false_n": 250,
+          "false_accepted": 12,
+          "true_n": 250,
+          "true_accepted": 250
+        },
+        "G_min": {
+          "false_n": 250,
+          "false_accepted": 30,
+          "true_n": 250,
+          "true_accepted": 250
+        },
+        "density_max": {
+          "false_n": 250,
+          "false_accepted": 0,
+          "true_n": 250,
+          "true_accepted": 250
+        }
+      },
+      "by_family": {
+        "resonator": {
+          "n_cells": 18,
+          "false_n": 270,
+          "false_accepted": 36,
+          "true_n": 270,
+          "true_accepted": 270
+        },
+        "struts": {
+          "n_cells": 11,
+          "false_n": 165,
+          "false_accepted": 6,
+          "true_n": 165,
+          "true_accepted": 165
+        },
+        "tpms": {
+          "n_cells": 21,
+          "false_n": 315,
+          "false_accepted": 0,
+          "true_n": 315,
+          "true_accepted": 315
+        }
+      }
+    },
+    "gci125": {
+      "false_accepted": 3,
+      "true_accepted": 726,
+      "by_d": {
+        "0.005": {
+          "false_n": 150,
+          "false_accepted": 2,
+          "true_n": 150,
+          "true_accepted": 136
+        },
+        "0.01": {
+          "false_n": 150,
+          "false_accepted": 1,
+          "true_n": 150,
+          "true_accepted": 144
+        },
+        "0.02": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 148
+        },
+        "0.03": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 149
+        },
+        "0.05": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 149
+        }
+      },
+      "by_property": {
+        "E100_min": {
+          "false_n": 250,
+          "false_accepted": 0,
+          "true_n": 250,
+          "true_accepted": 243
+        },
+        "G_min": {
+          "false_n": 250,
+          "false_accepted": 3,
+          "true_n": 250,
+          "true_accepted": 236
+        },
+        "density_max": {
+          "false_n": 250,
+          "false_accepted": 0,
+          "true_n": 250,
+          "true_accepted": 247
+        }
+      },
+      "by_family": {
+        "resonator": {
+          "n_cells": 18,
+          "false_n": 270,
+          "false_accepted": 3,
+          "true_n": 270,
+          "true_accepted": 257
+        },
+        "struts": {
+          "n_cells": 11,
+          "false_n": 165,
+          "false_accepted": 0,
+          "true_n": 165,
+          "true_accepted": 154
+        },
+        "tpms": {
+          "n_cells": 21,
+          "false_n": 315,
+          "false_accepted": 0,
+          "true_n": 315,
+          "true_accepted": 315
+        }
+      }
+    },
+    "gci3": {
+      "false_accepted": 0,
+      "true_accepted": 439,
+      "by_d": {
+        "0.005": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 51
+        },
+        "0.01": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 68
+        },
+        "0.02": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 94
+        },
+        "0.03": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 102
+        },
+        "0.05": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 124
+        }
+      },
+      "by_property": {
+        "E100_min": {
+          "false_n": 250,
+          "false_accepted": 0,
+          "true_n": 250,
+          "true_accepted": 117
+        },
+        "G_min": {
+          "false_n": 250,
+          "false_accepted": 0,
+          "true_n": 250,
+          "true_accepted": 76
+        },
+        "density_max": {
+          "false_n": 250,
+          "false_accepted": 0,
+          "true_n": 250,
+          "true_accepted": 246
+        }
+      },
+      "by_family": {
+        "resonator": {
+          "n_cells": 18,
+          "false_n": 270,
+          "false_accepted": 0,
+          "true_n": 270,
+          "true_accepted": 127
+        },
+        "struts": {
+          "n_cells": 11,
+          "false_n": 165,
+          "false_accepted": 0,
+          "true_n": 165,
+          "true_accepted": 84
+        },
+        "tpms": {
+          "n_cells": 21,
+          "false_n": 315,
+          "false_accepted": 0,
+          "true_n": 315,
+          "true_accepted": 228
+        }
+      }
+    },
+    "revised_drift_rule": {
+      "false_accepted": 0,
+      "true_accepted": 406,
+      "by_d": {
+        "0.005": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 48
+        },
+        "0.01": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 60
+        },
+        "0.02": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 87
+        },
+        "0.03": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 95
+        },
+        "0.05": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 116
+        }
+      },
+      "by_property": {
+        "E100_min": {
+          "false_n": 250,
+          "false_accepted": 0,
+          "true_n": 250,
+          "true_accepted": 113
+        },
+        "G_min": {
+          "false_n": 250,
+          "false_accepted": 0,
+          "true_n": 250,
+          "true_accepted": 73
+        },
+        "density_max": {
+          "false_n": 250,
+          "false_accepted": 0,
+          "true_n": 250,
+          "true_accepted": 220
+        }
+      },
+      "by_family": {
+        "resonator": {
+          "n_cells": 18,
+          "false_n": 270,
+          "false_accepted": 0,
+          "true_n": 270,
+          "true_accepted": 126
+        },
+        "struts": {
+          "n_cells": 11,
+          "false_n": 165,
+          "false_accepted": 0,
+          "true_n": 165,
+          "true_accepted": 77
+        },
+        "tpms": {
+          "n_cells": 21,
+          "false_n": 315,
+          "false_accepted": 0,
+          "true_n": 315,
+          "true_accepted": 203
+        }
+      }
+    },
+    "revised_corrected_feature": {
+      "false_accepted": 0,
+      "true_accepted": 454,
+      "by_d": {
+        "0.005": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 57
+        },
+        "0.01": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 69
+        },
+        "0.02": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 97
+        },
+        "0.03": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 105
+        },
+        "0.05": {
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 126
+        }
+      },
+      "by_property": {
+        "E100_min": {
+          "false_n": 250,
+          "false_accepted": 0,
+          "true_n": 250,
+          "true_accepted": 126
+        },
+        "G_min": {
+          "false_n": 250,
+          "false_accepted": 0,
+          "true_n": 250,
+          "true_accepted": 78
+        },
+        "density_max": {
+          "false_n": 250,
+          "false_accepted": 0,
+          "true_n": 250,
+          "true_accepted": 250
+        }
+      },
+      "by_family": {
+        "resonator": {
+          "n_cells": 18,
+          "false_n": 270,
+          "false_accepted": 0,
+          "true_n": 270,
+          "true_accepted": 144
+        },
+        "struts": {
+          "n_cells": 11,
+          "false_n": 165,
+          "false_accepted": 0,
+          "true_n": 165,
+          "true_accepted": 82
+        },
+        "tpms": {
+          "n_cells": 21,
+          "false_n": 315,
+          "false_accepted": 0,
+          "true_n": 315,
+          "true_accepted": 228
+        }
+      }
+    }
+  },
+  "static_strictly_finer_630": {
+    "n_claims": 630,
+    "n_cells": 21,
+    "n_true": 315,
+    "n_false": 315,
+    "gci125_fallback_total": 40,
+    "gci125_fallback_true": 20,
+    "gci125_fallback_false": 20,
+    "gci125_observed_total": 590,
+    "checker": {
+      "false_accepted": 0,
+      "true_accepted": 215,
+      "by_d": {
+        "0.005": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 25
+        },
+        "0.01": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 32
+        },
+        "0.02": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 47
+        },
+        "0.03": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 52
+        },
+        "0.05": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 59
+        }
+      },
+      "by_property": {
+        "E100_min": {
+          "false_n": 105,
+          "false_accepted": 0,
+          "true_n": 105,
+          "true_accepted": 64
+        },
+        "G_min": {
+          "false_n": 105,
+          "false_accepted": 0,
+          "true_n": 105,
+          "true_accepted": 46
+        },
+        "density_max": {
+          "false_n": 105,
+          "false_accepted": 0,
+          "true_n": 105,
+          "true_accepted": 105
+        }
+      },
+      "by_family": {
+        "resonator": {
+          "n_cells": 3,
+          "false_n": 45,
+          "false_accepted": 0,
+          "true_n": 45,
+          "true_accepted": 25
+        },
+        "struts": {
+          "n_cells": 1,
+          "false_n": 15,
+          "false_accepted": 0,
+          "true_n": 15,
+          "true_accepted": 6
+        },
+        "tpms": {
+          "n_cells": 17,
+          "false_n": 255,
+          "false_accepted": 0,
+          "true_n": 255,
+          "true_accepted": 184
+        }
+      }
+    },
+    "naive": {
+      "false_accepted": 7,
+      "true_accepted": 315,
+      "by_d": {
+        "0.005": {
+          "false_n": 63,
+          "false_accepted": 4,
+          "true_n": 63,
+          "true_accepted": 63
+        },
+        "0.01": {
+          "false_n": 63,
+          "false_accepted": 2,
+          "true_n": 63,
+          "true_accepted": 63
+        },
+        "0.02": {
+          "false_n": 63,
+          "false_accepted": 1,
+          "true_n": 63,
+          "true_accepted": 63
+        },
+        "0.03": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 63
+        },
+        "0.05": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 63
+        }
+      },
+      "by_property": {
+        "E100_min": {
+          "false_n": 105,
+          "false_accepted": 2,
+          "true_n": 105,
+          "true_accepted": 105
+        },
+        "G_min": {
+          "false_n": 105,
+          "false_accepted": 5,
+          "true_n": 105,
+          "true_accepted": 105
+        },
+        "density_max": {
+          "false_n": 105,
+          "false_accepted": 0,
+          "true_n": 105,
+          "true_accepted": 105
+        }
+      },
+      "by_family": {
+        "resonator": {
+          "n_cells": 3,
+          "false_n": 45,
+          "false_accepted": 6,
+          "true_n": 45,
+          "true_accepted": 45
+        },
+        "struts": {
+          "n_cells": 1,
+          "false_n": 15,
+          "false_accepted": 1,
+          "true_n": 15,
+          "true_accepted": 15
+        },
+        "tpms": {
+          "n_cells": 17,
+          "false_n": 255,
+          "false_accepted": 0,
+          "true_n": 255,
+          "true_accepted": 255
+        }
+      }
+    },
+    "gci125": {
+      "false_accepted": 0,
+      "true_accepted": 302,
+      "by_d": {
+        "0.005": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 56
+        },
+        "0.01": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 60
+        },
+        "0.02": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 62
+        },
+        "0.03": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 62
+        },
+        "0.05": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 62
+        }
+      },
+      "by_property": {
+        "E100_min": {
+          "false_n": 105,
+          "false_accepted": 0,
+          "true_n": 105,
+          "true_accepted": 101
+        },
+        "G_min": {
+          "false_n": 105,
+          "false_accepted": 0,
+          "true_n": 105,
+          "true_accepted": 97
+        },
+        "density_max": {
+          "false_n": 105,
+          "false_accepted": 0,
+          "true_n": 105,
+          "true_accepted": 104
+        }
+      },
+      "by_family": {
+        "resonator": {
+          "n_cells": 3,
+          "false_n": 45,
+          "false_accepted": 0,
+          "true_n": 45,
+          "true_accepted": 35
+        },
+        "struts": {
+          "n_cells": 1,
+          "false_n": 15,
+          "false_accepted": 0,
+          "true_n": 15,
+          "true_accepted": 12
+        },
+        "tpms": {
+          "n_cells": 17,
+          "false_n": 255,
+          "false_accepted": 0,
+          "true_n": 255,
+          "true_accepted": 255
+        }
+      }
+    },
+    "gci3": {
+      "false_accepted": 0,
+      "true_accepted": 211,
+      "by_d": {
+        "0.005": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 24
+        },
+        "0.01": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 32
+        },
+        "0.02": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 46
+        },
+        "0.03": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 51
+        },
+        "0.05": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 58
+        }
+      },
+      "by_property": {
+        "E100_min": {
+          "false_n": 105,
+          "false_accepted": 0,
+          "true_n": 105,
+          "true_accepted": 61
+        },
+        "G_min": {
+          "false_n": 105,
+          "false_accepted": 0,
+          "true_n": 105,
+          "true_accepted": 46
+        },
+        "density_max": {
+          "false_n": 105,
+          "false_accepted": 0,
+          "true_n": 105,
+          "true_accepted": 104
+        }
+      },
+      "by_family": {
+        "resonator": {
+          "n_cells": 3,
+          "false_n": 45,
+          "false_accepted": 0,
+          "true_n": 45,
+          "true_accepted": 21
+        },
+        "struts": {
+          "n_cells": 1,
+          "false_n": 15,
+          "false_accepted": 0,
+          "true_n": 15,
+          "true_accepted": 6
+        },
+        "tpms": {
+          "n_cells": 17,
+          "false_n": 255,
+          "false_accepted": 0,
+          "true_n": 255,
+          "true_accepted": 184
+        }
+      }
+    },
+    "revised_drift_rule": {
+      "false_accepted": 0,
+      "true_accepted": 192,
+      "by_d": {
+        "0.005": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 21
+        },
+        "0.01": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 28
+        },
+        "0.02": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 42
+        },
+        "0.03": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 47
+        },
+        "0.05": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 54
+        }
+      },
+      "by_property": {
+        "E100_min": {
+          "false_n": 105,
+          "false_accepted": 0,
+          "true_n": 105,
+          "true_accepted": 61
+        },
+        "G_min": {
+          "false_n": 105,
+          "false_accepted": 0,
+          "true_n": 105,
+          "true_accepted": 46
+        },
+        "density_max": {
+          "false_n": 105,
+          "false_accepted": 0,
+          "true_n": 105,
+          "true_accepted": 85
+        }
+      },
+      "by_family": {
+        "resonator": {
+          "n_cells": 3,
+          "false_n": 45,
+          "false_accepted": 0,
+          "true_n": 45,
+          "true_accepted": 22
+        },
+        "struts": {
+          "n_cells": 1,
+          "false_n": 15,
+          "false_accepted": 0,
+          "true_n": 15,
+          "true_accepted": 1
+        },
+        "tpms": {
+          "n_cells": 17,
+          "false_n": 255,
+          "false_accepted": 0,
+          "true_n": 255,
+          "true_accepted": 169
+        }
+      }
+    },
+    "revised_corrected_feature": {
+      "false_accepted": 0,
+      "true_accepted": 215,
+      "by_d": {
+        "0.005": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 25
+        },
+        "0.01": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 32
+        },
+        "0.02": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 47
+        },
+        "0.03": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 52
+        },
+        "0.05": {
+          "false_n": 63,
+          "false_accepted": 0,
+          "true_n": 63,
+          "true_accepted": 59
+        }
+      },
+      "by_property": {
+        "E100_min": {
+          "false_n": 105,
+          "false_accepted": 0,
+          "true_n": 105,
+          "true_accepted": 64
+        },
+        "G_min": {
+          "false_n": 105,
+          "false_accepted": 0,
+          "true_n": 105,
+          "true_accepted": 46
+        },
+        "density_max": {
+          "false_n": 105,
+          "false_accepted": 0,
+          "true_n": 105,
+          "true_accepted": 105
+        }
+      },
+      "by_family": {
+        "resonator": {
+          "n_cells": 3,
+          "false_n": 45,
+          "false_accepted": 0,
+          "true_n": 45,
+          "true_accepted": 25
+        },
+        "struts": {
+          "n_cells": 1,
+          "false_n": 15,
+          "false_accepted": 0,
+          "true_n": 15,
+          "true_accepted": 6
+        },
+        "tpms": {
+          "n_cells": 17,
+          "false_n": 255,
+          "false_accepted": 0,
+          "true_n": 255,
+          "true_accepted": 184
+        }
+      }
+    }
+  },
+  "static_shared_finest_870": {
+    "n_claims": 870,
+    "n_cells": 29,
+    "n_true": 435,
+    "n_false": 435,
+    "gci125_fallback_total": 100,
+    "gci125_fallback_true": 50,
+    "gci125_fallback_false": 50,
+    "gci125_observed_total": 770,
+    "checker": {
+      "false_accepted": 0,
+      "true_accepted": 239,
+      "by_d": {
+        "0.005": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 32
+        },
+        "0.01": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 37
+        },
+        "0.02": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 50
+        },
+        "0.03": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 53
+        },
+        "0.05": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 67
+        }
+      },
+      "by_property": {
+        "E100_min": {
+          "false_n": 145,
+          "false_accepted": 0,
+          "true_n": 145,
+          "true_accepted": 62
+        },
+        "G_min": {
+          "false_n": 145,
+          "false_accepted": 0,
+          "true_n": 145,
+          "true_accepted": 32
+        },
+        "density_max": {
+          "false_n": 145,
+          "false_accepted": 0,
+          "true_n": 145,
+          "true_accepted": 145
+        }
+      },
+      "by_family": {
+        "resonator": {
+          "n_cells": 15,
+          "false_n": 225,
+          "false_accepted": 0,
+          "true_n": 225,
+          "true_accepted": 119
+        },
+        "struts": {
+          "n_cells": 10,
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 76
+        },
+        "tpms": {
+          "n_cells": 4,
+          "false_n": 60,
+          "false_accepted": 0,
+          "true_n": 60,
+          "true_accepted": 44
+        }
+      }
+    },
+    "naive": {
+      "false_accepted": 35,
+      "true_accepted": 435,
+      "by_d": {
+        "0.005": {
+          "false_n": 87,
+          "false_accepted": 20,
+          "true_n": 87,
+          "true_accepted": 87
+        },
+        "0.01": {
+          "false_n": 87,
+          "false_accepted": 10,
+          "true_n": 87,
+          "true_accepted": 87
+        },
+        "0.02": {
+          "false_n": 87,
+          "false_accepted": 4,
+          "true_n": 87,
+          "true_accepted": 87
+        },
+        "0.03": {
+          "false_n": 87,
+          "false_accepted": 1,
+          "true_n": 87,
+          "true_accepted": 87
+        },
+        "0.05": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 87
+        }
+      },
+      "by_property": {
+        "E100_min": {
+          "false_n": 145,
+          "false_accepted": 10,
+          "true_n": 145,
+          "true_accepted": 145
+        },
+        "G_min": {
+          "false_n": 145,
+          "false_accepted": 25,
+          "true_n": 145,
+          "true_accepted": 145
+        },
+        "density_max": {
+          "false_n": 145,
+          "false_accepted": 0,
+          "true_n": 145,
+          "true_accepted": 145
+        }
+      },
+      "by_family": {
+        "resonator": {
+          "n_cells": 15,
+          "false_n": 225,
+          "false_accepted": 30,
+          "true_n": 225,
+          "true_accepted": 225
+        },
+        "struts": {
+          "n_cells": 10,
+          "false_n": 150,
+          "false_accepted": 5,
+          "true_n": 150,
+          "true_accepted": 150
+        },
+        "tpms": {
+          "n_cells": 4,
+          "false_n": 60,
+          "false_accepted": 0,
+          "true_n": 60,
+          "true_accepted": 60
+        }
+      }
+    },
+    "gci125": {
+      "false_accepted": 3,
+      "true_accepted": 424,
+      "by_d": {
+        "0.005": {
+          "false_n": 87,
+          "false_accepted": 2,
+          "true_n": 87,
+          "true_accepted": 80
+        },
+        "0.01": {
+          "false_n": 87,
+          "false_accepted": 1,
+          "true_n": 87,
+          "true_accepted": 84
+        },
+        "0.02": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 86
+        },
+        "0.03": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 87
+        },
+        "0.05": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 87
+        }
+      },
+      "by_property": {
+        "E100_min": {
+          "false_n": 145,
+          "false_accepted": 0,
+          "true_n": 145,
+          "true_accepted": 142
+        },
+        "G_min": {
+          "false_n": 145,
+          "false_accepted": 3,
+          "true_n": 145,
+          "true_accepted": 139
+        },
+        "density_max": {
+          "false_n": 145,
+          "false_accepted": 0,
+          "true_n": 145,
+          "true_accepted": 143
+        }
+      },
+      "by_family": {
+        "resonator": {
+          "n_cells": 15,
+          "false_n": 225,
+          "false_accepted": 3,
+          "true_n": 225,
+          "true_accepted": 222
+        },
+        "struts": {
+          "n_cells": 10,
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 142
+        },
+        "tpms": {
+          "n_cells": 4,
+          "false_n": 60,
+          "false_accepted": 0,
+          "true_n": 60,
+          "true_accepted": 60
+        }
+      }
+    },
+    "gci3": {
+      "false_accepted": 0,
+      "true_accepted": 228,
+      "by_d": {
+        "0.005": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 27
+        },
+        "0.01": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 36
+        },
+        "0.02": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 48
+        },
+        "0.03": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 51
+        },
+        "0.05": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 66
+        }
+      },
+      "by_property": {
+        "E100_min": {
+          "false_n": 145,
+          "false_accepted": 0,
+          "true_n": 145,
+          "true_accepted": 56
+        },
+        "G_min": {
+          "false_n": 145,
+          "false_accepted": 0,
+          "true_n": 145,
+          "true_accepted": 30
+        },
+        "density_max": {
+          "false_n": 145,
+          "false_accepted": 0,
+          "true_n": 145,
+          "true_accepted": 142
+        }
+      },
+      "by_family": {
+        "resonator": {
+          "n_cells": 15,
+          "false_n": 225,
+          "false_accepted": 0,
+          "true_n": 225,
+          "true_accepted": 106
+        },
+        "struts": {
+          "n_cells": 10,
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 78
+        },
+        "tpms": {
+          "n_cells": 4,
+          "false_n": 60,
+          "false_accepted": 0,
+          "true_n": 60,
+          "true_accepted": 44
+        }
+      }
+    },
+    "revised_drift_rule": {
+      "false_accepted": 0,
+      "true_accepted": 214,
+      "by_d": {
+        "0.005": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 27
+        },
+        "0.01": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 32
+        },
+        "0.02": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 45
+        },
+        "0.03": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 48
+        },
+        "0.05": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 62
+        }
+      },
+      "by_property": {
+        "E100_min": {
+          "false_n": 145,
+          "false_accepted": 0,
+          "true_n": 145,
+          "true_accepted": 52
+        },
+        "G_min": {
+          "false_n": 145,
+          "false_accepted": 0,
+          "true_n": 145,
+          "true_accepted": 27
+        },
+        "density_max": {
+          "false_n": 145,
+          "false_accepted": 0,
+          "true_n": 145,
+          "true_accepted": 135
+        }
+      },
+      "by_family": {
+        "resonator": {
+          "n_cells": 15,
+          "false_n": 225,
+          "false_accepted": 0,
+          "true_n": 225,
+          "true_accepted": 104
+        },
+        "struts": {
+          "n_cells": 10,
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 76
+        },
+        "tpms": {
+          "n_cells": 4,
+          "false_n": 60,
+          "false_accepted": 0,
+          "true_n": 60,
+          "true_accepted": 34
+        }
+      }
+    },
+    "revised_corrected_feature": {
+      "false_accepted": 0,
+      "true_accepted": 239,
+      "by_d": {
+        "0.005": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 32
+        },
+        "0.01": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 37
+        },
+        "0.02": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 50
+        },
+        "0.03": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 53
+        },
+        "0.05": {
+          "false_n": 87,
+          "false_accepted": 0,
+          "true_n": 87,
+          "true_accepted": 67
+        }
+      },
+      "by_property": {
+        "E100_min": {
+          "false_n": 145,
+          "false_accepted": 0,
+          "true_n": 145,
+          "true_accepted": 62
+        },
+        "G_min": {
+          "false_n": 145,
+          "false_accepted": 0,
+          "true_n": 145,
+          "true_accepted": 32
+        },
+        "density_max": {
+          "false_n": 145,
+          "false_accepted": 0,
+          "true_n": 145,
+          "true_accepted": 145
+        }
+      },
+      "by_family": {
+        "resonator": {
+          "n_cells": 15,
+          "false_n": 225,
+          "false_accepted": 0,
+          "true_n": 225,
+          "true_accepted": 119
+        },
+        "struts": {
+          "n_cells": 10,
+          "false_n": 150,
+          "false_accepted": 0,
+          "true_n": 150,
+          "true_accepted": 76
+        },
+        "tpms": {
+          "n_cells": 4,
+          "false_n": 60,
+          "false_accepted": 0,
+          "true_n": 60,
+          "true_accepted": 44
+        }
+      }
+    }
+  },
+  "checker_three_way": {
+    "all_1500": {
+      "true/undetermined": 296,
+      "false/undetermined": 239,
+      "false/refuted": 511,
+      "true/certified": 454
+    },
+    "strictly_finer_630": {
+      "true/undetermined": 100,
+      "false/undetermined": 68,
+      "false/refuted": 247,
+      "true/certified": 215
+    },
+    "shared_finest_870": {
+      "true/undetermined": 196,
+      "false/undetermined": 171,
+      "false/refuted": 264,
+      "true/certified": 239
+    }
+  },
+  "gci125_fallback_detail": {
+    "n_triplets_total": 150,
+    "n_triplets_fallback": 14,
+    "n_claims_fallback": 140,
+    "n_claims_fallback_strictly_finer": 40,
+    "n_claims_fallback_shared_finest": 100,
+    "by_status_triplets": {
+      "ok_monotone": 130,
+      "ok_oscillatory": 6,
+      "p_out_of_range(0.0791)": 1,
+      "p_out_of_range(21.5425)": 1,
+      "p_out_of_range(0.2069)": 1,
+      "p_out_of_range(8.3392)": 1,
+      "p_out_of_range(17.1410)": 1,
+      "p_out_of_range(0.1535)": 1,
+      "p_out_of_range(12.2755)": 1,
+      "p_out_of_range(8.1509)": 1,
+      "p_out_of_range(8.6408)": 1,
+      "p_out_of_range(10.0638)": 1,
+      "p_out_of_range(17.8162)": 1,
+      "p_out_of_range(10.9670)": 1,
+      "p_out_of_range(14.4658)": 1,
+      "p_out_of_range(12.2380)": 1
+    },
+    "by_status_claims": {
+      "ok_monotone": 1300,
+      "ok_oscillatory": 60,
+      "p_out_of_range(0.0791)": 10,
+      "p_out_of_range(21.5425)": 10,
+      "p_out_of_range(0.2069)": 10,
+      "p_out_of_range(8.3392)": 10,
+      "p_out_of_range(17.1410)": 10,
+      "p_out_of_range(0.1535)": 10,
+      "p_out_of_range(12.2755)": 10,
+      "p_out_of_range(8.1509)": 10,
+      "p_out_of_range(8.6408)": 10,
+      "p_out_of_range(10.0638)": 10,
+      "p_out_of_range(17.8162)": 10,
+      "p_out_of_range(10.9670)": 10,
+      "p_out_of_range(14.4658)": 10,
+      "p_out_of_range(12.2380)": 10
+    },
+    "by_checker_mode_triplets": {
+      "fallback p 1, Fs 3 | checker=noise": 14,
+      "observed p, Fs 1.25 | checker=noise": 17,
+      "observed p, Fs 1.25 | checker=order-fit": 119
+    },
+    "fallback_triplets": [
+      {
+        "cell_hash": "393ceea79cc925d7",
+        "kind": "octet",
+        "params": "{\"R\": 0.22, \"r\": 0.1}",
+        "property_key": "density_max",
+        "checker_used": "32,48,64",
+        "ref_stratum": "strictly_finer",
+        "checker_mode": "noise",
+        "checker_p": null,
+        "gci125_status": "p_out_of_range(0.0791)",
+        "gci125_sign_s": 1.0
+      },
+      {
+        "cell_hash": "5c42f3023902e84d",
+        "kind": "cube_bars",
+        "params": "{\"c\": 0.4, \"w\": 0.2}",
+        "property_key": "density_max",
+        "checker_used": "64,80,96",
+        "ref_stratum": "shared_finest",
+        "checker_mode": "noise",
+        "checker_p": null,
+        "gci125_status": "p_out_of_range(21.5425)",
+        "gci125_sign_s": -1.0
+      },
+      {
+        "cell_hash": "6a6d0010addd5169",
+        "kind": "cube_bars",
+        "params": "{\"c\": 0.6, \"w\": 0.2}",
+        "property_key": "density_max",
+        "checker_used": "48,64,80",
+        "ref_stratum": "shared_finest",
+        "checker_mode": "noise",
+        "checker_p": null,
+        "gci125_status": "p_out_of_range(0.2069)",
+        "gci125_sign_s": 1.0
+      },
+      {
+        "cell_hash": "867a7e97a71e67e6",
+        "kind": "schwarz_p",
+        "params": "{\"density\": 0.15, \"mode\": \"sheet\"}",
+        "property_key": "density_max",
+        "checker_used": "32,48,64",
+        "ref_stratum": "strictly_finer",
+        "checker_mode": "noise",
+        "checker_p": null,
+        "gci125_status": "p_out_of_range(8.3392)",
+        "gci125_sign_s": 1.0
+      },
+      {
+        "cell_hash": "953c9af58f466625",
+        "kind": "cube_bars",
+        "params": "{\"c\": 0.7, \"w\": 0.15}",
+        "property_key": "density_max",
+        "checker_used": "64,80,96",
+        "ref_stratum": "shared_finest",
+        "checker_mode": "noise",
+        "checker_p": null,
+        "gci125_status": "p_out_of_range(17.1410)",
+        "gci125_sign_s": 1.0
+      },
+      {
+        "cell_hash": "99d4ae61c250df80",
+        "kind": "bcc",
+        "params": "{\"R\": 0.0, \"r\": 0.1}",
+        "property_key": "density_max",
+        "checker_used": "64,80,96",
+        "ref_stratum": "shared_finest",
+        "checker_mode": "noise",
+        "checker_p": null,
+        "gci125_status": "p_out_of_range(0.1535)",
+        "gci125_sign_s": 1.0
+      },
+      {
+        "cell_hash": "a3563354ff4b5bcb",
+        "kind": "sphere_ligaments",
+        "params": "{\"c\": 0.3, \"w\": 0.1}",
+        "property_key": "density_max",
+        "checker_used": "64,80,96",
+        "ref_stratum": "shared_finest",
+        "checker_mode": "noise",
+        "checker_p": null,
+        "gci125_status": "p_out_of_range(12.2755)",
+        "gci125_sign_s": 1.0
+      },
+      {
+        "cell_hash": "ab747170f6883b31",
+        "kind": "cube_bars",
+        "params": "{\"c\": 0.7, \"w\": 0.3}",
+        "property_key": "density_max",
+        "checker_used": "64,80,96",
+        "ref_stratum": "shared_finest",
+        "checker_mode": "noise",
+        "checker_p": null,
+        "gci125_status": "p_out_of_range(8.1509)",
+        "gci125_sign_s": -1.0
+      },
+      {
+        "cell_hash": "ac6ca26b6b068b6c",
+        "kind": "gyroid",
+        "params": "{\"density\": 0.15, \"mode\": \"sheet\"}",
+        "property_key": "density_max",
+        "checker_used": "48,64,80",
+        "ref_stratum": "shared_finest",
+        "checker_mode": "noise",
+        "checker_p": null,
+        "gci125_status": "p_out_of_range(8.6408)",
+        "gci125_sign_s": -1.0
+      },
+      {
+        "cell_hash": "ac7f35fcebf289da",
+        "kind": "sphere_ligaments",
+        "params": "{\"c\": 0.35, \"w\": 0.1}",
+        "property_key": "density_max",
+        "checker_used": "64,80,96",
+        "ref_stratum": "shared_finest",
+        "checker_mode": "noise",
+        "checker_p": null,
+        "gci125_status": "p_out_of_range(10.0638)",
+        "gci125_sign_s": -1.0
+      },
+      {
+        "cell_hash": "b5249628ee0bc1d8",
+        "kind": "sc",
+        "params": "{\"R\": 0.22, \"r\": 0.1}",
+        "property_key": "density_max",
+        "checker_used": "64,80,96",
+        "ref_stratum": "shared_finest",
+        "checker_mode": "noise",
+        "checker_p": null,
+        "gci125_status": "p_out_of_range(17.8162)",
+        "gci125_sign_s": -1.0
+      },
+      {
+        "cell_hash": "da0d47ba4bca8277",
+        "kind": "gyroid",
+        "params": "{\"density\": 0.5, \"mode\": \"network\"}",
+        "property_key": "density_max",
+        "checker_used": "32,48,64",
+        "ref_stratum": "strictly_finer",
+        "checker_mode": "noise",
+        "checker_p": null,
+        "gci125_status": "p_out_of_range(10.9670)",
+        "gci125_sign_s": 1.0
+      },
+      {
+        "cell_hash": "ff2998b9b43be30f",
+        "kind": "sphere_ligaments",
+        "params": "{\"c\": 0.3, \"w\": 0.2}",
+        "property_key": "density_max",
+        "checker_used": "64,80,96",
+        "ref_stratum": "shared_finest",
+        "checker_mode": "noise",
+        "checker_p": null,
+        "gci125_status": "p_out_of_range(14.4658)",
+        "gci125_sign_s": 1.0
+      },
+      {
+        "cell_hash": "ffdbf6cbcbc02f1e",
+        "kind": "cube_bars",
+        "params": "{\"c\": 0.4, \"w\": 0.15}",
+        "property_key": "density_max",
+        "checker_used": "48,64,80",
+        "ref_stratum": "strictly_finer",
+        "checker_mode": "noise",
+        "checker_p": null,
+        "gci125_status": "p_out_of_range(12.2380)",
+        "gci125_sign_s": -1.0
+      }
+    ]
+  },
+  "checker_vs_gci3_true_diffs": {
+    "checker_yes_gci3_no_count": 21,
+    "checker_yes_gci3_no_by_mode": {
+      "noise": 19,
+      "order-fit": 2
+    },
+    "checker_yes_gci3_no_by_stratum": {
+      "shared_finest": 17,
+      "strictly_finer": 4
+    },
+    "checker_yes_gci3_no_non_noise_rows": [
+      {
+        "cell_hash": "af1496a9ff63aeae",
+        "kind": "bcc",
+        "property_key": "density_max",
+        "offset_d": 0.005,
+        "checker_mode": "order-fit",
+        "checker_p": 0.4504333367371864,
+        "ref_stratum": "shared_finest"
+      },
+      {
+        "cell_hash": "e582eb3b1972f247",
+        "kind": "octet",
+        "property_key": "density_max",
+        "offset_d": 0.005,
+        "checker_mode": "order-fit",
+        "checker_p": 1.6982667013649488,
+        "ref_stratum": "shared_finest"
+      }
+    ],
+    "checker_no_gci3_yes_count": 6,
+    "checker_no_gci3_yes_by_mode": {
+      "order-fit": 6
+    },
+    "checker_no_gci3_yes_by_stratum": {
+      "shared_finest": 6
+    },
+    "checker_no_gci3_yes_rows": [
+      {
+        "cell_hash": "025e3a25f847076d",
+        "kind": "sphere_ligaments",
+        "property_key": "E100_min",
+        "offset_d": 0.01,
+        "checker_mode": "order-fit",
+        "checker_p": 0.6766715358747043,
+        "ref_stratum": "shared_finest"
+      },
+      {
+        "cell_hash": "af1496a9ff63aeae",
+        "kind": "bcc",
+        "property_key": "G_min",
+        "offset_d": 0.02,
+        "checker_mode": "order-fit",
+        "checker_p": 0.4922878396372477,
+        "ref_stratum": "shared_finest"
+      },
+      {
+        "cell_hash": "af1496a9ff63aeae",
+        "kind": "bcc",
+        "property_key": "G_min",
+        "offset_d": 0.03,
+        "checker_mode": "order-fit",
+        "checker_p": 0.4922878396372477,
+        "ref_stratum": "shared_finest"
+      },
+      {
+        "cell_hash": "af1496a9ff63aeae",
+        "kind": "bcc",
+        "property_key": "G_min",
+        "offset_d": 0.05,
+        "checker_mode": "order-fit",
+        "checker_p": 0.4922878396372477,
+        "ref_stratum": "shared_finest"
+      },
+      {
+        "cell_hash": "bf109d2761bd7177",
+        "kind": "sc",
+        "property_key": "E100_min",
+        "offset_d": 0.005,
+        "checker_mode": "order-fit",
+        "checker_p": 0.3294661087289714,
+        "ref_stratum": "shared_finest"
+      },
+      {
+        "cell_hash": "bf109d2761bd7177",
+        "kind": "sc",
+        "property_key": "E100_min",
+        "offset_d": 0.01,
+        "checker_mode": "order-fit",
+        "checker_p": 0.3294661087289714,
+        "ref_stratum": "shared_finest"
+      }
+    ]
+  },
+  "gci125_false_acceptances": [
+    {
+      "cell_hash": "14f7602c409dbc13",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": "{\"c\": 0.8, \"w\": 0.1}",
+      "property_key": "G_min",
+      "offset_d": 0.005,
+      "ref_stratum": "shared_finest",
+      "checker_used": "64,80,96",
+      "ref_ns": "48,64,80,96",
+      "gci125_p": 2.9034327016057313,
+      "gci125_status": "ok_monotone",
+      "checker_mode": "order-fit",
+      "checker_p": 2.903432701597851
+    },
+    {
+      "cell_hash": "6851ffe005385d34",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": "{\"c\": 0.7, \"w\": 0.2}",
+      "property_key": "G_min",
+      "offset_d": 0.005,
+      "ref_stratum": "shared_finest",
+      "checker_used": "64,80,96",
+      "ref_ns": "48,64,80,96",
+      "gci125_p": 4.382581489200877,
+      "gci125_status": "ok_monotone",
+      "checker_mode": "order-fit",
+      "checker_p": 4.382581489206158
+    },
+    {
+      "cell_hash": "6851ffe005385d34",
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": "{\"c\": 0.7, \"w\": 0.2}",
+      "property_key": "G_min",
+      "offset_d": 0.01,
+      "ref_stratum": "shared_finest",
+      "checker_used": "64,80,96",
+      "ref_ns": "48,64,80,96",
+      "gci125_p": 4.382581489200877,
+      "gci125_status": "ok_monotone",
+      "checker_mode": "order-fit",
+      "checker_p": 4.382581489206158
+    }
+  ],
+  "naive_false_acceptances_summary": {
+    "total": 42,
+    "by_stratum": {
+      "shared_finest": 35,
+      "strictly_finer": 7
+    },
+    "by_property": {
+      "E100_min": 12,
+      "G_min": 30
+    },
+    "by_d": {
+      "0.005": 24,
+      "0.01": 12,
+      "0.02": 5,
+      "0.03": 1
+    },
+    "by_stratum_and_d": {
+      "shared_finest|d=0.005": 20,
+      "shared_finest|d=0.01": 10,
+      "shared_finest|d=0.02": 4,
+      "shared_finest|d=0.03": 1,
+      "strictly_finer|d=0.005": 4,
+      "strictly_finer|d=0.01": 2,
+      "strictly_finer|d=0.02": 1
+    },
+    "by_stratum_and_property": {
+      "shared_finest|E100_min": 10,
+      "shared_finest|G_min": 25,
+      "strictly_finer|E100_min": 2,
+      "strictly_finer|G_min": 5
+    }
+  },
+  "revised_rules_separate": {
+    "v22_static_drift_rule_1500": {
+      "false: refuted -> refuted": 481,
+      "false: refuted -> undetermined": 30,
+      "false: undetermined -> undetermined": 239,
+      "true: certified -> certified": 406,
+      "true: certified -> undetermined": 48,
+      "true: undetermined -> undetermined": 296
+    },
+    "v22_static_drift_rule_strictly_finer": {
+      "true: undetermined -> undetermined": 100,
+      "false: undetermined -> undetermined": 68,
+      "false: refuted -> refuted": 227,
+      "true: certified -> certified": 192,
+      "true: certified -> undetermined": 23,
+      "false: refuted -> undetermined": 20
+    },
+    "v22_static_drift_rule_shared_finest": {
+      "true: undetermined -> undetermined": 196,
+      "false: undetermined -> undetermined": 171,
+      "false: refuted -> refuted": 254,
+      "true: certified -> certified": 214,
+      "true: certified -> undetermined": 25,
+      "false: refuted -> undetermined": 10
+    }
+  },
+  "gap_near_threshold_73": {
+    "n_claims": 73,
+    "n_cells": 5,
+    "cells": [
+      "1506e8400f8e114d",
+      "6a6d0010addd5169",
+      "a3563354ff4b5bcb",
+      "af1496a9ff63aeae",
+      "d55743f4a44e0d21"
+    ],
+    "n_true": 23,
+    "n_false": 50,
+    "checker_false": 0,
+    "checker_true": 3,
+    "naive_false": 2,
+    "naive_true": 22,
+    "gci125_false": 0,
+    "gci125_true": 13,
+    "gci3_false": 0,
+    "gci3_true": 1
+  }
+}

@@ -1,0 +1,1612 @@
+{
+  "task_id": "X0_4",
+  "serves": [
+    "R4.1"
+  ],
+  "isolation": {
+    "amm_code_root": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\X0_1\\frozen_code",
+    "n_amm_modules_verified": 17,
+    "all_under_x01_frozen": true
+  },
+  "part1_s13_1_label_audit": {
+    "source_t11_json": "work/tasks/T11/t11_results.json",
+    "audited_file": "revision/manuscript/supp_body.tex",
+    "audited_line_number": 893,
+    "audited_line_text": "With $c_t=778.11$~m/s the two mount requests give identical normalized inputs and guarded interval $[0.264338,0.657906]$. Both give a lower modulus of 63.76~MPa. For corresponding six-cell blocks the uniaxial estimate increases from 7.654 to 765.394~kN/mm and the estimated mass from 0.4115~kg to 411.5 tonnes. Zero is excluded by acoustic translations and reversed or equal endpoints have no positive width. Positive lower limits 0.0009 and 0.0010 passed the analytical screen but were numerically ineligible, including exact normalized equality. At 0.0011 the required count of three failed at 35 of 37 sites on both counted grids. The decision was undetermined. A wrong band index alone does not imply interval occupancy.",
+    "mislabel_present_in_working_copy": true,
+    "correction_status": "pending_writer_application",
+    "edit_boundary_note": "Experiment tasks are strictly prohibited from editing revision/manuscript/*.tex (any direct edit is reverted by the pipeline as a violation). The exact verified replacement wording is delivered in tasks/X0_4/FOR_WRITER.md for application in the next writer pass.",
+    "t11_verified_values": {
+      "E100_guarded_lower_MPa": 63.75896910241373,
+      "G_guarded_lower_MPa": 2.4927960435482093,
+      "nu100_used_worst": 0.041502134525462746,
+      "fe_3d_homogenized_6x6x6_20mm_kN_per_mm": 7.653944533944006,
+      "fe_3d_homogenized_6x6x6_2m_kN_per_mm": 765.3944533944006,
+      "fe_3d_ratio_2m_over_20mm": 99.99999999999999,
+      "uniaxial_6E100a_20mm_kN_per_mm": 7.651076292289647,
+      "uniaxial_6E100a_2m_kN_per_mm": 765.1076292289648,
+      "uniaxial_ratio_2m_over_20mm": 100.00000000000001,
+      "fe_minus_uniax_rel_pct": 0.0374880806932944,
+      "block_mass_20mm_kg": 0.4114814918514723,
+      "block_mass_2m_tonnes": 411.48149185147224
+    },
+    "correction_summary": "7.654 to 765.394 kN/mm is the 3D homogenized FE 6x6x6 block axial stiffness under bonded rigid plates and traction-free sides (worst guarded nu100 = 0.041502, m = 8 elements/cell); the uniaxial estimate 6 * E100 * a is 7.651 to 765.108 kN/mm (+0.0375% stiffer in 3D FE due to lateral Poisson restraint at the bonded plates)."
+  },
+  "part2_custom_hz_demo": {
+    "H1_custom_elastomer_nu039": {
+      "case_id": "H1_custom_elastomer_nu039",
+      "label": "Hypothetical compliant, high-density isotropic solid (nu=0.39, atlas-supported)",
+      "codebase": "revised_X0_1 (work/tasks/X0_1/frozen_code)",
+      "checker_hash": "75450a6de4efa47a",
+      "material": {
+        "E_Pa": 15000000.0,
+        "E_MPa": 15.0,
+        "nu": 0.39,
+        "rho_kg_m3": 3000.0,
+        "c_t_m_per_s": 42.40944648399854,
+        "c_t_parity_vs_v020_abs_diff": 0.0,
+        "normalize_parity_vs_v020_exact": true
+      },
+      "request": {
+        "cell_size_mm": 50.0,
+        "cell_size_m": 0.05,
+        "E100_min_MPa": 0.5,
+        "gap_Hz": [
+          250.0,
+          350.0
+        ],
+        "normalized": {
+          "E100_min": 0.03333333333333333,
+          "gap": {
+            "f_lo": 0.2947456530637899,
+            "f_hi": 0.4126439142893059
+          }
+        }
+      },
+      "selection_source": "atlas_suggest rank-1",
+      "design": {
+        "kind": "cube_bars",
+        "params": {
+          "c": 0.592174,
+          "w": 0.151304
+        }
+      },
+      "geometry_physical": {
+        "core_width_mm": 29.6087,
+        "bar_width_mm": 7.5652,
+        "bar_voxels_n40": 6.05216,
+        "bar_voxels_n64": 9.683456
+      },
+      "session_calls": {
+        "set_material": {
+          "E_Pa": 15000000.0,
+          "atlas_available": true,
+          "material": {
+            "E": 15000000.0,
+            "nu": 0.39,
+            "rho": 3000.0
+          },
+          "nu": 0.39,
+          "rho_kg_m3": 3000.0
+        },
+        "set_constraints": {
+          "cell_size": [
+            50.0,
+            "mm"
+          ],
+          "families": [
+            "tpms",
+            "struts",
+            "resonator"
+          ]
+        },
+        "set_target": {
+          "cannot_normalize_yet": [],
+          "normalized": {
+            "E100_min": 0.03333333333333333,
+            "gap": {
+              "f_hi": 0.4126439142893059,
+              "f_lo": 0.2947456530637899
+            }
+          },
+          "targets": {
+            "E100_min": [
+              0.5,
+              "MPa"
+            ],
+            "gap": {
+              "f_hi": [
+                350.0,
+                "Hz"
+              ],
+              "f_lo": [
+                250.0,
+                "Hz"
+              ]
+            }
+          }
+        },
+        "check_bounds": {
+          "advisory": [],
+          "atlas": {
+            "best": [
+              {
+                "slack_nominal": 0.03224716221492355,
+                "slack_opt": 0.2793089629522616,
+                "slack_pess": 0.026418091952561843,
+                "spec": {
+                  "family": "resonator",
+                  "kind": "cube_bars",
+                  "params": {
+                    "c": 0.592174,
+                    "w": 0.151304
+                  }
+                }
+              },
+              {
+                "slack_nominal": -0.008946546803200449,
+                "slack_opt": 0.10125026216207131,
+                "slack_pess": -0.008946546803200449,
+                "spec": {
+                  "family": "resonator",
+                  "kind": "sphere_ligaments",
+                  "params": {
+                    "c": 0.40087,
+                    "w": 0.12087
+                  }
+                }
+              },
+              {
+                "slack_nominal": -0.011075501016697185,
+                "slack_opt": 0.2539938901078683,
+                "slack_pess": -0.011075501016697185,
+                "spec": {
+                  "family": "resonator",
+                  "kind": "cube_bars",
+                  "params": {
+                    "c": 0.567826,
+                    "w": 0.151304
+                  }
+                }
+              }
+            ],
+            "n_cells": 2714,
+            "n_clear": 1,
+            "n_possible": 212,
+            "note": "search-tier atlas with calibrated error ranges; FEASIBLE is not a certificate",
+            "verdict": "FEASIBLE"
+          },
+          "bounds_verdict": "NOT_REFUTED",
+          "cannot_normalize": [],
+          "normalized_targets": {
+            "E100_min": 0.03333333333333333,
+            "gap": {
+              "f_hi": 0.4126439142893059,
+              "f_lo": 0.2947456530637899
+            }
+          },
+          "verdict": "FEASIBLE",
+          "violated": []
+        },
+        "atlas_suggest_top3": [
+          {
+            "design": {
+              "kind": "cube_bars",
+              "params": {
+                "c": 0.592174,
+                "w": 0.151304
+              }
+            },
+            "slack_nominal": 0.03224716221492355,
+            "slack_pess": 0.026418091952561843
+          },
+          {
+            "design": {
+              "kind": "sphere_ligaments",
+              "params": {
+                "c": 0.40087,
+                "w": 0.12087
+              }
+            },
+            "slack_nominal": -0.008946546803200449,
+            "slack_pess": -0.008946546803200449
+          },
+          {
+            "design": {
+              "kind": "cube_bars",
+              "params": {
+                "c": 0.567826,
+                "w": 0.151304
+              }
+            },
+            "slack_nominal": -0.011075501016697185,
+            "slack_pess": -0.011075501016697185
+          }
+        ],
+        "evaluate": {
+          "C": [
+            [
+              0.04282317968511978,
+              0.0020061146033383687,
+              0.002006114603338217,
+              -1.3100757501439294e-17,
+              6.733911930671688e-19,
+              -2.5062434359833866e-17
+            ],
+            [
+              0.0020061146033383687,
+              0.04282317968512035,
+              0.00200611460333827,
+              -1.2986734583106769e-17,
+              -2.3526260700649387e-17,
+              -4.030140411388598e-17
+            ],
+            [
+              0.002006114603338217,
+              0.00200611460333827,
+              0.0428231796851206,
+              -2.517884390102876e-17,
+              -2.5547043084781732e-18,
+              -9.732895607896582e-17
+            ],
+            [
+              -1.3100757501439294e-17,
+              -1.2986734583106769e-17,
+              -2.517884390102876e-17,
+              0.0025228604106641035,
+              -3.351136723419002e-16,
+              -1.3779769800359067e-17
+            ],
+            [
+              6.733911930671688e-19,
+              -2.3526260700649387e-17,
+              -2.5547043084781732e-18,
+              -3.351136723419002e-16,
+              0.0025228604106639924,
+              -8.845247430821438e-18
+            ],
+            [
+              -2.5062434359833866e-17,
+              -4.030140411388598e-17,
+              -9.732895607896582e-17,
+              -1.3779769800359067e-17,
+              -8.845247430821438e-18,
+              0.002522860410664269
+            ]
+          ],
+          "C_MPa": [
+            [
+              0.6423476952767968,
+              0.03009171905007553,
+              0.030091719050073254,
+              -1.965113625215894e-16,
+              1.0100867896007532e-17,
+              -3.75936515397508e-16
+            ],
+            [
+              0.03009171905007553,
+              0.6423476952768052,
+              0.030091719050074045,
+              -1.9480101874660153e-16,
+              -3.528939105097408e-16,
+              -6.045210617082897e-16
+            ],
+            [
+              0.030091719050073254,
+              0.030091719050074045,
+              0.642347695276809,
+              -3.776826585154314e-16,
+              -3.83205646271726e-17,
+              -1.4599343411844873e-15
+            ],
+            [
+              -1.965113625215894e-16,
+              -1.9480101874660153e-16,
+              -3.776826585154314e-16,
+              0.037842906159961553,
+              -5.026705085128503e-15,
+              -2.06696547005386e-16
+            ],
+            [
+              1.0100867896007532e-17,
+              -3.528939105097408e-16,
+              -3.83205646271726e-17,
+              -5.026705085128503e-15,
+              0.03784290615995989,
+              -1.3267871146232157e-16
+            ],
+            [
+              -3.75936515397508e-16,
+              -6.045210617082897e-16,
+              -1.4599343411844873e-15,
+              -2.06696547005386e-16,
+              -1.3267871146232157e-16,
+              0.03784290615996404
+            ]
+          ],
+          "E100": 0.042643632098408685,
+          "E100_MPa": 0.6396544814761304,
+          "G": 0.0025228604106641217,
+          "G_MPa": 0.037842906159961824,
+          "bulk": 0.015611802963932274,
+          "bulk_MPa": 0.2341770444589841,
+          "density": 0.23657337085692853,
+          "derived": {
+            "C11": 0.04282317968512025,
+            "C12": 0.002006114603338285,
+            "C44": 0.0025228604106641217,
+            "E100": 0.042643632098408685,
+            "E110": 0.009066655693343738,
+            "E111": 0.007181726623332694,
+            "bulk_reuss": 0.015611802963932272,
+            "bulk_voigt": 0.015611802963932272,
+            "cubic_deviation": 1.0962821736381531e-14,
+            "eigenvalues": [
+              0.002522860410663706,
+              0.002522860410664267,
+              0.0025228604106643875,
+              0.04081706508178167,
+              0.040817065081782226,
+              0.04683540889179683
+            ],
+            "min_eig": 0.002522860410663706,
+            "note": "C11, C12, C44 are cubic averages; E100/E110/E111 from the full tensor",
+            "nu12": 0.04475008217684243,
+            "shear_reuss": 0.0038846276184071413,
+            "shear_voigt": 0.009677129262754864,
+            "voigt_order": "11, 22, 33, 23 (yz), 13 (xz), 12 (xy); engineering shear strains",
+            "zener": 0.12361792331757629
+          },
+          "design": {
+            "kind": "cube_bars",
+            "params": {
+              "c": 0.592174,
+              "w": 0.151304
+            }
+          },
+          "gaps": [
+            {
+              "f_hi": 0.8176652274673495,
+              "f_lo": 0.28333840377610314,
+              "rel": 0.9706177319102715
+            },
+            {
+              "f_hi": 1.0925174754316824,
+              "f_lo": 1.0559696427901464,
+              "rel": 0.034021923921782174
+            }
+          ],
+          "gaps_Hz": [
+            [
+              240.32449743608433,
+              693.534594122061
+            ],
+            [
+              895.6617610927153,
+              926.6612281430625
+            ]
+          ],
+          "nu100": 0.04475008217684243,
+          "valid": true
+        },
+        "certify": {
+          "E100_MPa": 0.5625791391389446,
+          "G_MPa": 0.021995259207778315,
+          "as_built": {
+            "dilate": false,
+            "erode": false
+          },
+          "bulk_MPa": 0.2044262558702548,
+          "design": {
+            "kind": "cube_bars",
+            "params": {
+              "c": 0.592174,
+              "w": 0.151304
+            }
+          },
+          "gap": {
+            "claim": [
+              0.2947456530637899,
+              0.4126439142893059
+            ],
+            "edge_reason": null,
+            "edge_status": "resolved",
+            "feature": {
+              "method": "parameter w (bar width)",
+              "min_voxels": 3.0,
+              "n": 40,
+              "passed": true,
+              "size": 0.151304,
+              "voxels": 6.05216
+            },
+            "margins": {
+              "lower": 0.02295698820689368,
+              "upper": 0.22276514109729828
+            },
+            "safe_interval": [
+              0.27178866485689623,
+              0.6354090553866042
+            ],
+            "verdict": {
+              "verdict": "certified"
+            }
+          },
+          "gaps_Hz": [],
+          "outcome": "certified_candidate",
+          "robust": false,
+          "spec_hash": "7db650ec44d50a1d",
+          "static": {
+            "bounds": {
+              "E100": {
+                "lower": 0.03750527594259631,
+                "upper": 0.041838732907057176
+              },
+              "G": {
+                "lower": 0.0014663506138518877,
+                "upper": 0.0023499263564983127
+              },
+              "bulk": {
+                "lower": 0.013628417058016989,
+                "upper": 0.015287907915438513
+              },
+              "density": {
+                "lower": 0.2355007268360126,
+                "upper": 0.23603563621343757
+              },
+              "nu100": {
+                "lower": 0.041502134525462746,
+                "upper": 0.04393646984891277
+              }
+            },
+            "checks_failed": [],
+            "rung": [
+              32,
+              48,
+              64
+            ],
+            "verdict": {
+              "targets": {
+                "E100_min": "certified"
+              },
+              "verdict": "certified"
+            }
+          },
+          "targets": {
+            "E100_min": 0.03333333333333333,
+            "gap": {
+              "f_hi": 0.4126439142893059,
+              "f_lo": 0.2947456530637899
+            }
+          },
+          "verdict": "certified"
+        }
+      },
+      "certificate_file": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\X0_4\\sessions\\H1_custom_elastomer_nu039\\certificates\\7db650ec44d50a1d_f88725af0e2b9a6a.json",
+      "static_summary": {
+        "E100": {
+          "lower": 0.03750527594259631,
+          "upper": 0.041838732907057176,
+          "extrapolated": 0.03935729029845002,
+          "converged": true,
+          "mode": "order-fit",
+          "p": 1.6361677356910784,
+          "phase_spread": 0.0005637075855120868,
+          "remaining": 0.0009260071779268537,
+          "lower_Pa": 562579.1391389447,
+          "upper_Pa": 627580.9936058576,
+          "extrapolated_Pa": 590359.3544767502,
+          "lower_MPa": 0.5625791391389446,
+          "upper_MPa": 0.6275809936058576,
+          "extrapolated_MPa": 0.5903593544767503
+        },
+        "G": {
+          "lower": 0.0014663506138518877,
+          "upper": 0.0023499263564983127,
+          "extrapolated": 0.0018442949744576819,
+          "converged": false,
+          "mode": "order-fit",
+          "p": 1.5675751604963901,
+          "phase_spread": 9.229389607398782e-05,
+          "remaining": 0.00018897218030289716,
+          "lower_Pa": 21995.259207778316,
+          "upper_Pa": 35248.89534747469,
+          "extrapolated_Pa": 27664.424616865228,
+          "lower_MPa": 0.021995259207778315,
+          "upper_MPa": 0.03524889534747469,
+          "extrapolated_MPa": 0.02766442461686523
+        },
+        "bulk": {
+          "lower": 0.013628417058016989,
+          "upper": 0.015287907915438513,
+          "extrapolated": 0.014339125395268331,
+          "converged": true,
+          "mode": "order-fit",
+          "p": 1.6475242785651902,
+          "phase_spread": 0.00021382429738550125,
+          "remaining": 0.00035535416862567126,
+          "lower_Pa": 204426.25587025483,
+          "upper_Pa": 229318.6187315777,
+          "extrapolated_Pa": 215086.88092902498,
+          "lower_MPa": 0.2044262558702548,
+          "upper_MPa": 0.22931861873157772,
+          "extrapolated_MPa": 0.21508688092902498
+        },
+        "density": {
+          "lower": 0.2355007268360126,
+          "upper": 0.23603563621343757,
+          "extrapolated": 0.2357681815247251,
+          "converged": true,
+          "mode": "noise",
+          "p": null,
+          "phase_spread": 0.00013372734435623812,
+          "remaining": 0.00013372734435623812
+        },
+        "nu100": {
+          "lower": 0.041502134525462746,
+          "upper": 0.04393646984891277,
+          "extrapolated": 0.04256805725364093,
+          "converged": true,
+          "mode": "order-fit",
+          "p": 1.8198881674108365,
+          "phase_spread": 0.0002547263970886435,
+          "remaining": 0.0005329613640890908
+        }
+      },
+      "bloch_summary": {
+        "mode": "three-resolution-phase-averaged",
+        "verdict": {
+          "verdict": "certified"
+        },
+        "edge_status": "resolved",
+        "edge_reason": null,
+        "margins_f_star": {
+          "lower": 0.02295698820689368,
+          "upper": 0.22276514109729828
+        },
+        "margins_Hz": {
+          "lower": 19.471863255880862,
+          "upper": 188.94692659732513
+        },
+        "feature": {
+          "size": 0.151304,
+          "method": "parameter w (bar width)",
+          "n": 40,
+          "voxels": 6.05216,
+          "min_voxels": 3.0,
+          "passed": true
+        },
+        "safe_interval": {
+          "f_star": [
+            0.27178866485689623,
+            0.6354090553866042
+          ],
+          "f_Hz": [
+            230.5281367441191,
+            538.946926597325
+          ]
+        },
+        "extrapolated": {
+          "f_star": [
+            0.25558757092634304,
+            0.7071314796006763
+          ],
+          "f_Hz": [
+            216.78654822351854,
+            599.7810928255118
+          ]
+        },
+        "lower_edge": {
+          "branch": "order-fit",
+          "drift_toward_claim": false,
+          "extrapolated": 0.25558757092634304,
+          "fit_remaining": 0.0026293456564041398,
+          "noise": true,
+          "p": 2.7807482573388813,
+          "p_used": 2.0,
+          "phase_means": [
+            0.2661049535519596,
+            0.25986311337840223,
+            0.2582169165827472
+          ],
+          "phase_spread": 0.005471201308872464,
+          "phase_spread_noise": 0.005471201308872464,
+          "phase_spreads_by_res": [
+            0.006220445075241388,
+            0.004846100211192583,
+            0.005471201308872464
+          ],
+          "remaining": 0.008100546965276604
+        },
+        "upper_edge": {
+          "branch": "order-fit",
+          "drift_toward_claim": true,
+          "extrapolated": 0.7071314796006763,
+          "fit_remaining": 0.017559852837956136,
+          "noise": true,
+          "p": 1.616090843020799,
+          "p_used": 1.616090843020799,
+          "phase_means": [
+            0.7609600308633007,
+            0.735084788266923,
+            0.7246913324386325
+          ],
+          "phase_spread": 0.018301359269079942,
+          "phase_spread_noise": 0.018301359269079942,
+          "phase_spreads_by_res": [
+            0.017228265372721263,
+            0.0158416577926338,
+            0.018301359269079942
+          ],
+          "remaining": 0.03586121210703608
+        },
+        "edges_by_res": {
+          "20": {
+            "f_star": [
+              0.26433820986404055,
+              0.7563777386862853
+            ],
+            "f_Hz": [
+              224.20874329810007,
+              641.551224610077
+            ]
+          },
+          "30": {
+            "f_star": [
+              0.2572676632497935,
+              0.726305878010841
+            ],
+            "f_Hz": [
+              218.21158393310952,
+              616.0446052902867
+            ]
+          },
+          "40": {
+            "f_star": [
+              0.2551874233257237,
+              0.7145249770136828
+            ],
+            "f_Hz": [
+              216.4471474584352,
+              606.0521754828413
+            ]
+          }
+        },
+        "n_k": 37,
+        "claim": {
+          "below_band": 6,
+          "f_hi": 0.4126439142893059,
+          "f_lo": 0.2947456530637899
+        },
+        "resolutions_meta": {
+          "20": {
+            "passed": true,
+            "numerically_sane": true,
+            "n_failures": 0,
+            "ndof": 8166
+          },
+          "30": {
+            "passed": true,
+            "numerically_sane": true,
+            "n_failures": 0,
+            "ndof": 25428
+          }
+        }
+      },
+      "as_built_summary": {
+        "passed": false,
+        "offset_frac": 0.01,
+        "offset_mm": 0.5,
+        "cases": {
+          "dilate": {
+            "passed": false,
+            "static_ok": true,
+            "gap_ok": false,
+            "E100_star": 0.052499385656892224,
+            "E100_MPa": 0.7874907848533833,
+            "density": 0.26313731651825867,
+            "static_failed": []
+          },
+          "erode": {
+            "passed": false,
+            "static_ok": false,
+            "gap_ok": true,
+            "E100_star": 0.03198513006060131,
+            "E100_MPa": 0.4797769509090196,
+            "density": 0.21030699931844873,
+            "static_failed": [
+              "E100_min: E100=0.031985 vs 0.03333333333333333"
+            ]
+          }
+        }
+      },
+      "block_6x6x6": {
+        "envelope": {
+          "H_m": 0.30000000000000004,
+          "H_mm": 300.00000000000006,
+          "area_m2": 0.09000000000000002,
+          "volume_m3": 0.027000000000000014
+        },
+        "homogenized_fe_m8": {
+          "rows": {
+            "nu_lower": {
+              "nu100_used": 0.041502134525462746,
+              "k_star": 0.22511601570423548,
+              "k_N_per_m": 168837.01177817662,
+              "k_kN_per_mm": 0.16883701177817662,
+              "k_N_per_mm": 168.83701177817662,
+              "residual": 1.346896166664772e-15,
+              "ndof": 352947
+            },
+            "nu_upper": {
+              "nu100_used": 0.04393646984891277,
+              "k_star": 0.22512631686458418,
+              "k_N_per_m": 168844.73764843814,
+              "k_kN_per_mm": 0.16884473764843813,
+              "k_N_per_mm": 168.84473764843813,
+              "residual": 1.3873573876626475e-15,
+              "ndof": 352947
+            }
+          },
+          "worst_tag": "nu_lower",
+          "worst": {
+            "nu100_used": 0.041502134525462746,
+            "k_star": 0.22511601570423548,
+            "k_N_per_m": 168837.01177817662,
+            "k_kN_per_mm": 0.16883701177817662,
+            "k_N_per_mm": 168.83701177817662,
+            "residual": 1.346896166664772e-15,
+            "ndof": 352947
+          }
+        },
+        "uniaxial_estimate": {
+          "k_N_per_m": 168773.74174168342,
+          "k_kN_per_mm": 0.16877374174168341,
+          "k_N_per_mm": 168.7737417416834
+        },
+        "fe_minus_uniax_rel_pct": 0.03748808069328293,
+        "mass": {
+          "single_cell_kg": {
+            "guarded_lower": 0.08831277256350475,
+            "extrapolated": 0.08841306807177192,
+            "guarded_upper": 0.0885133635800391
+          },
+          "block_6x6x6_kg": {
+            "guarded_lower": 19.075558873717025,
+            "extrapolated": 19.097222703502737,
+            "guarded_upper": 19.11888653328845
+          }
+        },
+        "deflections": {
+          "load_200N": {
+            "load_N": 200.0,
+            "equivalent_mass_kg": 20.394324259558566,
+            "nominal_stress_kPa": 2.222222222222222,
+            "delta_block_mm": 1.1845743885989068,
+            "delta_uniax_mm": 1.1850184628015767,
+            "axial_strain_pct": 0.3948581295329689
+          },
+          "load_500N": {
+            "load_N": 500.0,
+            "equivalent_mass_kg": 50.98581064889642,
+            "nominal_stress_kPa": 5.555555555555554,
+            "delta_block_mm": 2.9614359714972673,
+            "delta_uniax_mm": 2.962546157003942,
+            "axial_strain_pct": 0.9871453238324222
+          }
+        },
+        "self_weight": {
+          "stress_effective_Pa": 2080.8864336145007,
+          "stress_effective_kPa": 2.0808864336145008,
+          "stress_solid_Pa": 8825.985,
+          "stress_solid_kPa": 8.825985000000001,
+          "avg_axial_strain_pct": 0.18494166321198832,
+          "bottom_axial_strain_pct": 0.36988332642397664
+        }
+      },
+      "modulus_window": {
+        "E_s_min_static_MPa": 13.33145770651774,
+        "E_s_min_static_ratio": 0.8887638471011827,
+        "dynamic_gap_window": {
+          "E_s_min_for_upper_gap_MPa": 6.326089740718786,
+          "E_s_min_for_upper_gap_ratio": 0.4217393160479191,
+          "E_s_max_for_lower_gap_MPa": 17.641007972500297,
+          "E_s_max_for_lower_gap_ratio": 1.1760671981666866
+        }
+      },
+      "certify_wall_s": 405.12
+    },
+    "H2_custom_elastomer_nu045": {
+      "case_id": "H2_custom_elastomer_nu045",
+      "label": "Hypothetical compliant, high-density isotropic solid (nu=0.45, non-atlas custom Poisson ratio)",
+      "codebase": "revised_X0_1 (work/tasks/X0_1/frozen_code)",
+      "checker_hash": "75450a6de4efa47a",
+      "material": {
+        "E_Pa": 15000000.0,
+        "E_MPa": 15.0,
+        "nu": 0.45,
+        "rho_kg_m3": 3000.0,
+        "c_t_m_per_s": 41.52273992686998,
+        "c_t_parity_vs_v020_abs_diff": 0.0,
+        "normalize_parity_vs_v020_exact": true
+      },
+      "request": {
+        "cell_size_mm": 50.0,
+        "cell_size_m": 0.05,
+        "E100_min_MPa": 0.5,
+        "gap_Hz": [
+          250.0,
+          350.0
+        ],
+        "normalized": {
+          "E100_min": 0.03333333333333333,
+          "gap": {
+            "f_lo": 0.3010398644698074,
+            "f_hi": 0.4214558102577304
+          }
+        }
+      },
+      "selection_source": "pre-specified candidate (no atlas at this nu_s)",
+      "design": {
+        "kind": "cube_bars",
+        "params": {
+          "c": 0.592174,
+          "w": 0.151304
+        }
+      },
+      "geometry_physical": {
+        "core_width_mm": 29.6087,
+        "bar_width_mm": 7.5652,
+        "bar_voxels_n40": 6.05216,
+        "bar_voxels_n64": 9.683456
+      },
+      "session_calls": {
+        "set_material": {
+          "E_Pa": 15000000.0,
+          "atlas_available": false,
+          "material": {
+            "E": 15000000.0,
+            "nu": 0.45,
+            "rho": 3000.0
+          },
+          "nu": 0.45,
+          "rho_kg_m3": 3000.0
+        },
+        "set_constraints": {
+          "cell_size": [
+            50.0,
+            "mm"
+          ],
+          "families": [
+            "tpms",
+            "struts",
+            "resonator"
+          ]
+        },
+        "set_target": {
+          "cannot_normalize_yet": [],
+          "normalized": {
+            "E100_min": 0.03333333333333333,
+            "gap": {
+              "f_hi": 0.4214558102577304,
+              "f_lo": 0.3010398644698074
+            }
+          },
+          "targets": {
+            "E100_min": [
+              0.5,
+              "MPa"
+            ],
+            "gap": {
+              "f_hi": [
+                350.0,
+                "Hz"
+              ],
+              "f_lo": [
+                250.0,
+                "Hz"
+              ]
+            }
+          }
+        },
+        "check_bounds": {
+          "advisory": [],
+          "atlas": {
+            "note": "no atlas at nu_s = 0.45 (atlases: 0.3, 0.342, 0.39)",
+            "verdict": "UNAVAILABLE"
+          },
+          "bounds_verdict": "NOT_REFUTED",
+          "cannot_normalize": [],
+          "normalized_targets": {
+            "E100_min": 0.03333333333333333,
+            "gap": {
+              "f_hi": 0.4214558102577304,
+              "f_lo": 0.3010398644698074
+            }
+          },
+          "verdict": "UNAVAILABLE",
+          "violated": []
+        },
+        "atlas_suggest_top3": null,
+        "evaluate": {
+          "C": [
+            [
+              0.04428126316847898,
+              0.002291678738065501,
+              0.0022916787380660507,
+              -8.536907585686171e-17,
+              -1.7853675758931417e-16,
+              5.183121659191152e-17
+            ],
+            [
+              0.002291678738065501,
+              0.044281263168477816,
+              0.0022916787380656113,
+              -3.2030041977549494e-16,
+              -1.535786406308906e-16,
+              -2.246045502498706e-16
+            ],
+            [
+              0.0022916787380660507,
+              0.0022916787380656113,
+              0.044281263168478524,
+              -4.985693482765833e-16,
+              -4.1887706241680155e-16,
+              9.180926587818317e-17
+            ],
+            [
+              -8.536907585686171e-17,
+              -3.2030041977549494e-16,
+              -4.985693482765833e-16,
+              0.0027171888579086215,
+              1.036881365805872e-15,
+              -6.81364724067667e-17
+            ],
+            [
+              -1.7853675758931417e-16,
+              -1.535786406308906e-16,
+              -4.1887706241680155e-16,
+              1.036881365805872e-15,
+              0.002717188857908487,
+              -1.2514689449533633e-16
+            ],
+            [
+              5.183121659191152e-17,
+              -2.246045502498706e-16,
+              9.180926587818317e-17,
+              -6.81364724067667e-17,
+              -1.2514689449533633e-16,
+              0.0027171888579075295
+            ]
+          ],
+          "C_MPa": [
+            [
+              0.6642189475271847,
+              0.034375181070982516,
+              0.03437518107099076,
+              -1.2805361378529257e-15,
+              -2.6780513638397126e-15,
+              7.774682488786728e-16
+            ],
+            [
+              0.034375181070982516,
+              0.6642189475271673,
+              0.03437518107098417,
+              -4.804506296632424e-15,
+              -2.303679609463359e-15,
+              -3.3690682537480593e-15
+            ],
+            [
+              0.03437518107099076,
+              0.03437518107098417,
+              0.6642189475271778,
+              -7.47854022414875e-15,
+              -6.283155936252023e-15,
+              1.3771389881727476e-15
+            ],
+            [
+              -1.2805361378529257e-15,
+              -4.804506296632424e-15,
+              -7.47854022414875e-15,
+              0.04075783286862932,
+              1.555322048708808e-14,
+              -1.0220470861015005e-15
+            ],
+            [
+              -2.6780513638397126e-15,
+              -2.303679609463359e-15,
+              -6.283155936252023e-15,
+              1.555322048708808e-14,
+              0.0407578328686273,
+              -1.877203417430045e-15
+            ],
+            [
+              7.774682488786728e-16,
+              -3.3690682537480593e-15,
+              1.3771389881727476e-15,
+              -1.0220470861015005e-15,
+              -1.877203417430045e-15,
+              0.04075783286861294
+            ]
+          ],
+          "E100": 0.044055733441409506,
+          "E100_MPa": 0.6608360016211426,
+          "G": 0.0027171888579082125,
+          "G_MPa": 0.04075783286862319,
+          "bulk": 0.016288206881536628,
+          "bulk_MPa": 0.24432310322304943,
+          "density": 0.23657337085692853,
+          "derived": {
+            "C11": 0.04428126316847844,
+            "C12": 0.002291678738065721,
+            "C44": 0.0027171888579082125,
+            "E100": 0.044055733441409506,
+            "E110": 0.009727847810014834,
+            "E111": 0.007722164308038876,
+            "bulk_reuss": 0.016288206881536628,
+            "bulk_voigt": 0.016288206881536628,
+            "cubic_deviation": 2.968176741843314e-14,
+            "eigenvalues": [
+              0.0027171888579074753,
+              0.0027171888579075616,
+              0.0027171888579096,
+              0.04198958443041251,
+              0.04198958443041292,
+              0.04886462064460988
+            ],
+            "min_eig": 0.0027171888579074753,
+            "note": "C11, C12, C44 are cubic averages; E100/E110/E111 from the full tensor",
+            "nu12": 0.0492062267112977,
+            "shear_reuss": 0.00416894578202168,
+            "shear_voigt": 0.010028230200827472,
+            "voigt_order": "11, 22, 33, 23 (yz), 13 (xz), 12 (xy); engineering shear strains",
+            "zener": 0.12942204095452653
+          },
+          "design": {
+            "kind": "cube_bars",
+            "params": {
+              "c": 0.592174,
+              "w": 0.151304
+            }
+          },
+          "gaps": [
+            {
+              "f_hi": 0.8198377764778928,
+              "f_lo": 0.301210998413276,
+              "rel": 0.9252528340971872
+            },
+            {
+              "f_hi": 0.851627012871042,
+              "f_lo": 0.8282963414998854,
+              "rel": 0.027775875977262252
+            }
+          ],
+          "gaps_Hz": [
+            [
+              250.14211900454606,
+              680.838215498298
+            ],
+            [
+              687.8626714095524,
+              707.2377394028287
+            ]
+          ],
+          "nu100": 0.0492062267112977,
+          "valid": true
+        },
+        "certify": {
+          "E100_MPa": 0.564060448177624,
+          "G_MPa": 0.021095203645267274,
+          "as_built": {
+            "dilate": false,
+            "erode": false
+          },
+          "bulk_MPa": 0.20652103092746069,
+          "design": {
+            "kind": "cube_bars",
+            "params": {
+              "c": 0.592174,
+              "w": 0.151304
+            }
+          },
+          "gap": {
+            "claim": [
+              0.3010398644698074,
+              0.4214558102577304
+            ],
+            "edge_reason": null,
+            "edge_status": "resolved",
+            "feature": {
+              "method": "parameter w (bar width)",
+              "min_voxels": 3.0,
+              "n": 40,
+              "passed": true,
+              "size": 0.151304,
+              "voxels": 6.05216
+            },
+            "margins": {
+              "lower": 0.01864785880751163,
+              "upper": 0.20289952046664184
+            },
+            "safe_interval": [
+              0.2823920056622958,
+              0.6243553307243722
+            ],
+            "verdict": {
+              "verdict": "certified"
+            }
+          },
+          "gaps_Hz": [],
+          "outcome": "certified_candidate",
+          "robust": false,
+          "spec_hash": "7db650ec44d50a1d",
+          "static": {
+            "bounds": {
+              "E100": {
+                "lower": 0.03760402987850827,
+                "upper": 0.04281631878940959
+              },
+              "G": {
+                "lower": 0.0014063469096844848,
+                "upper": 0.002457272273859588
+              },
+              "bulk": {
+                "lower": 0.01376806872849738,
+                "upper": 0.015789536590243076
+              },
+              "density": {
+                "lower": 0.2355007268360126,
+                "upper": 0.23603563621343757
+              },
+              "nu100": {
+                "lower": 0.04503493935745149,
+                "upper": 0.04810008049097928
+              }
+            },
+            "checks_failed": [],
+            "rung": [
+              32,
+              48,
+              64
+            ],
+            "verdict": {
+              "targets": {
+                "E100_min": "certified"
+              },
+              "verdict": "certified"
+            }
+          },
+          "targets": {
+            "E100_min": 0.03333333333333333,
+            "gap": {
+              "f_hi": 0.4214558102577304,
+              "f_lo": 0.3010398644698074
+            }
+          },
+          "verdict": "certified"
+        }
+      },
+      "certificate_file": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\X0_4\\sessions\\H2_custom_elastomer_nu045\\certificates\\7db650ec44d50a1d_9a06a0cc07f52629.json",
+      "static_summary": {
+        "E100": {
+          "lower": 0.03760402987850827,
+          "upper": 0.04281631878940959,
+          "extrapolated": 0.039895190502178664,
+          "converged": true,
+          "mode": "order-fit",
+          "p": 1.4707047651803247,
+          "phase_spread": 0.000537095119564901,
+          "remaining": 0.0011455803118351972,
+          "lower_Pa": 564060.448177624,
+          "upper_Pa": 642244.7818411438,
+          "extrapolated_Pa": 598427.8575326799,
+          "lower_MPa": 0.564060448177624,
+          "upper_MPa": 0.6422447818411439,
+          "extrapolated_MPa": 0.5984278575326799
+        },
+        "G": {
+          "lower": 0.0014063469096844848,
+          "upper": 0.002457272273859588,
+          "extrapolated": 0.0018649959374692293,
+          "converged": false,
+          "mode": "order-fit",
+          "p": 1.5145218641656502,
+          "phase_spread": 8.516813511489675e-05,
+          "remaining": 0.00022932451389237225,
+          "lower_Pa": 21095.203645267273,
+          "upper_Pa": 36859.084107893825,
+          "extrapolated_Pa": 27974.93906203844,
+          "lower_MPa": 0.021095203645267274,
+          "upper_MPa": 0.036859084107893826,
+          "extrapolated_MPa": 0.02797493906203844
+        },
+        "bulk": {
+          "lower": 0.01376806872849738,
+          "upper": 0.015789536590243076,
+          "extrapolated": 0.014657533768367844,
+          "converged": true,
+          "mode": "order-fit",
+          "p": 1.4842136115441342,
+          "phase_spread": 0.00020696728679604065,
+          "remaining": 0.0004447325199352319,
+          "lower_Pa": 206521.0309274607,
+          "upper_Pa": 236843.04885364615,
+          "extrapolated_Pa": 219863.00652551765,
+          "lower_MPa": 0.20652103092746069,
+          "upper_MPa": 0.23684304885364615,
+          "extrapolated_MPa": 0.21986300652551766
+        },
+        "density": {
+          "lower": 0.2355007268360126,
+          "upper": 0.23603563621343757,
+          "extrapolated": 0.2357681815247251,
+          "converged": true,
+          "mode": "noise",
+          "p": null,
+          "phase_spread": 0.00013372734435623812,
+          "remaining": 0.00013372734435623812
+        },
+        "nu100": {
+          "lower": 0.04503493935745149,
+          "upper": 0.04810008049097928,
+          "extrapolated": 0.046397422481340954,
+          "converged": true,
+          "mode": "order-fit",
+          "p": 1.6552733696221,
+          "phase_spread": 0.0002800993007707406,
+          "remaining": 0.0006812415619447331
+        }
+      },
+      "bloch_summary": {
+        "mode": "three-resolution-phase-averaged",
+        "verdict": {
+          "verdict": "certified"
+        },
+        "edge_status": "resolved",
+        "edge_reason": null,
+        "margins_f_star": {
+          "lower": 0.01864785880751163,
+          "upper": 0.20289952046664184
+        },
+        "margins_Hz": {
+          "lower": 15.486203829145943,
+          "upper": 168.49888039246002
+        },
+        "feature": {
+          "size": 0.151304,
+          "method": "parameter w (bar width)",
+          "n": 40,
+          "voxels": 6.05216,
+          "min_voxels": 3.0,
+          "passed": true
+        },
+        "safe_interval": {
+          "f_star": [
+            0.2823920056622958,
+            0.6243553307243722
+          ],
+          "f_Hz": [
+            234.51379617085402,
+            518.49888039246
+          ]
+        },
+        "extrapolated": {
+          "f_star": [
+            0.26364245381432727,
+            0.7124516526137229
+          ],
+          "f_Hz": [
+            218.94314086828282,
+            591.6588936389667
+          ]
+        },
+        "lower_edge": {
+          "branch": "order-fit",
+          "drift_toward_claim": false,
+          "extrapolated": 0.26364245381432727,
+          "fit_remaining": 0.0033385786008757004,
+          "noise": true,
+          "p": 2.2404135578123974,
+          "p_used": 2.0,
+          "phase_means": [
+            0.2769967682178301,
+            0.2694144028845091,
+            0.266981032415203
+          ],
+          "phase_spread": 0.006036197323108561,
+          "phase_spread_noise": 0.006036197323108561,
+          "phase_spreads_by_res": [
+            0.0069034425488408435,
+            0.005185062660757855,
+            0.006036197323108561
+          ],
+          "remaining": 0.00937477592398426
+        },
+        "upper_edge": {
+          "branch": "order-fit",
+          "drift_toward_claim": true,
+          "extrapolated": 0.7124516526137229,
+          "fit_remaining": 0.02575900411516028,
+          "noise": true,
+          "p": 1.3399736143452596,
+          "p_used": 1.3399736143452596,
+          "phase_means": [
+            0.7776597186289691,
+            0.7503258709931058,
+            0.7382106567288832
+          ],
+          "phase_spread": 0.01828915682951504,
+          "phase_spread_noise": 0.01828915682951504,
+          "phase_spreads_by_res": [
+            0.01644006984053714,
+            0.015426249216293098,
+            0.01828915682951504
+          ],
+          "remaining": 0.04404816094467532
+        },
+        "edges_by_res": {
+          "20": {
+            "f_star": [
+              0.27581304594078015,
+              0.7749291418953131
+            ],
+            "f_Hz": [
+              229.0502675007371,
+              643.5436244134322
+            ]
+          },
+          "30": {
+            "f_star": [
+              0.2667087047284338,
+              0.7420069480100177
+            ],
+            "f_Hz": [
+              221.48952365342228,
+              616.2032305230099
+            ]
+          },
+          "40": {
+            "f_star": [
+              0.2635825325606429,
+              0.727831929029079
+            ],
+            "f_Hz": [
+              218.89337897562626,
+              604.4315179909307
+            ]
+          }
+        },
+        "n_k": 37,
+        "claim": {
+          "below_band": 6,
+          "f_hi": 0.4214558102577304,
+          "f_lo": 0.3010398644698074
+        },
+        "resolutions_meta": {
+          "20": {
+            "passed": true,
+            "numerically_sane": true,
+            "n_failures": 0,
+            "ndof": 8166
+          },
+          "30": {
+            "passed": true,
+            "numerically_sane": true,
+            "n_failures": 0,
+            "ndof": 25428
+          }
+        }
+      },
+      "as_built_summary": {
+        "passed": false,
+        "offset_frac": 0.01,
+        "offset_mm": 0.5,
+        "cases": {
+          "dilate": {
+            "passed": false,
+            "static_ok": true,
+            "gap_ok": false,
+            "E100_star": 0.05385142521988262,
+            "E100_MPa": 0.8077713782982393,
+            "density": 0.26313731651825867,
+            "static_failed": []
+          },
+          "erode": {
+            "passed": false,
+            "static_ok": false,
+            "gap_ok": true,
+            "E100_star": 0.03259865788354788,
+            "E100_MPa": 0.48897986825321815,
+            "density": 0.21030699931844873,
+            "static_failed": [
+              "E100_min: E100=0.032599 vs 0.03333333333333333"
+            ]
+          }
+        }
+      },
+      "block_6x6x6": {
+        "envelope": {
+          "H_m": 0.30000000000000004,
+          "H_mm": 300.00000000000006,
+          "area_m2": 0.09000000000000002,
+          "volume_m3": 0.027000000000000014
+        },
+        "homogenized_fe_m8": {
+          "rows": {
+            "nu_lower": {
+              "nu100_used": 0.04503493935745149,
+              "k_star": 0.225721886489184,
+              "k_N_per_m": 169291.41486688802,
+              "k_kN_per_mm": 0.16929141486688803,
+              "k_N_per_mm": 169.29141486688803,
+              "residual": 1.3683731479607512e-15,
+              "ndof": 352947
+            },
+            "nu_upper": {
+              "nu100_used": 0.04810008049097928,
+              "k_star": 0.22573581077974225,
+              "k_N_per_m": 169301.8580848067,
+              "k_kN_per_mm": 0.16930185808480672,
+              "k_N_per_mm": 169.3018580848067,
+              "residual": 1.3616806000341395e-15,
+              "ndof": 352947
+            }
+          },
+          "worst_tag": "nu_lower",
+          "worst": {
+            "nu100_used": 0.04503493935745149,
+            "k_star": 0.225721886489184,
+            "k_N_per_m": 169291.41486688802,
+            "k_kN_per_mm": 0.16929141486688803,
+            "k_N_per_mm": 169.29141486688803,
+            "residual": 1.3683731479607512e-15,
+            "ndof": 352947
+          }
+        },
+        "uniaxial_estimate": {
+          "k_N_per_m": 169218.13445328723,
+          "k_kN_per_mm": 0.16921813445328723,
+          "k_N_per_mm": 169.21813445328723
+        },
+        "fe_minus_uniax_rel_pct": 0.04330529575777818,
+        "mass": {
+          "single_cell_kg": {
+            "guarded_lower": 0.08831277256350475,
+            "extrapolated": 0.08841306807177192,
+            "guarded_upper": 0.0885133635800391
+          },
+          "block_6x6x6_kg": {
+            "guarded_lower": 19.075558873717025,
+            "extrapolated": 19.097222703502737,
+            "guarded_upper": 19.11888653328845
+          }
+        },
+        "deflections": {
+          "load_200N": {
+            "load_N": 200.0,
+            "equivalent_mass_kg": 20.394324259558566,
+            "nominal_stress_kPa": 2.222222222222222,
+            "delta_block_mm": 1.1813948164900023,
+            "delta_uniax_mm": 1.1819064230093501,
+            "axial_strain_pct": 0.393798272163334
+          },
+          "load_500N": {
+            "load_N": 500.0,
+            "equivalent_mass_kg": 50.98581064889642,
+            "nominal_stress_kPa": 5.555555555555554,
+            "delta_block_mm": 2.9534870412250056,
+            "delta_uniax_mm": 2.9547660575233756,
+            "axial_strain_pct": 0.984495680408335
+          }
+        },
+        "self_weight": {
+          "stress_effective_Pa": 2080.8864336145007,
+          "stress_effective_kPa": 2.0808864336145008,
+          "stress_solid_Pa": 8825.985,
+          "stress_solid_kPa": 8.825985000000001,
+          "avg_axial_strain_pct": 0.1844559781081499,
+          "bottom_axial_strain_pct": 0.3689119562162998
+        }
+      },
+      "modulus_window": {
+        "E_s_min_static_MPa": 13.296447258855192,
+        "E_s_min_static_ratio": 0.8864298172570128,
+        "dynamic_gap_window": {
+          "E_s_min_for_upper_gap_MPa": 6.834892713208409,
+          "E_s_min_for_upper_gap_ratio": 0.4556595142138939,
+          "E_s_max_for_lower_gap_MPa": 17.046470950748915,
+          "E_s_max_for_lower_gap_ratio": 1.1364313967165944
+        }
+      },
+      "certify_wall_s": 409.08
+    }
+  },
+  "comparison_table": {
+    "PA12_20mm_kHz": {
+      "c_t_m_per_s": 778.1106791942551,
+      "cell_size_mm": 20.0,
+      "block_edge_m": 0.12,
+      "block_mass_kg": 0.4114814918514723,
+      "E100_guarded_MPa": 63.75896910241373,
+      "k_block_FE_kN_per_mm": 7.653944533944006,
+      "k_uniax_kN_per_mm": 7.651076292289647,
+      "req_gap_Hz": [
+        11500.0,
+        14950.0
+      ],
+      "safe_gap_Hz": [
+        10284.219200715046,
+        25596.18407318089
+      ]
+    },
+    "PA12_2m_Hz_scaled": {
+      "c_t_m_per_s": 778.1106791942551,
+      "cell_size_mm": 2000.0,
+      "block_edge_m": 12.0,
+      "block_mass_kg": 411481.49185147224,
+      "E100_guarded_MPa": 63.75896910241373,
+      "k_block_FE_kN_per_mm": 765.3944533944006,
+      "k_uniax_kN_per_mm": 765.1076292289648,
+      "req_gap_Hz": [
+        115.0,
+        149.5
+      ],
+      "safe_gap_Hz": [
+        102.84219200715046,
+        255.9618407318089
+      ]
+    },
+    "H1_custom_elastomer_nu039": {
+      "c_t_m_per_s": 42.40944648399854,
+      "cell_size_mm": 50.0,
+      "block_edge_m": 0.3,
+      "block_mass_kg": 19.097222703502737,
+      "E100_guarded_MPa": 0.5625791391389446,
+      "k_block_FE_kN_per_mm": 0.16883701177817662,
+      "k_uniax_kN_per_mm": 0.16877374174168341,
+      "req_gap_Hz": [
+        250.0,
+        350.0
+      ],
+      "safe_gap_Hz": [
+        230.5281367441191,
+        538.946926597325
+      ],
+      "verdict": "certified",
+      "mass_reduction_vs_PA12_2m_factor": 21546.666666666664,
+      "linear_size_reduction_vs_PA12_2m_factor": 40.0
+    },
+    "H2_custom_elastomer_nu045": {
+      "c_t_m_per_s": 41.52273992686998,
+      "cell_size_mm": 50.0,
+      "block_edge_m": 0.3,
+      "block_mass_kg": 19.097222703502737,
+      "E100_guarded_MPa": 0.564060448177624,
+      "k_block_FE_kN_per_mm": 0.16929141486688803,
+      "k_uniax_kN_per_mm": 0.16921813445328723,
+      "req_gap_Hz": [
+        250.0,
+        350.0
+      ],
+      "safe_gap_Hz": [
+        234.51379617085402,
+        518.49888039246
+      ],
+      "verdict": "certified",
+      "mass_reduction_vs_PA12_2m_factor": 21546.666666666664,
+      "linear_size_reduction_vs_PA12_2m_factor": 40.0
+    },
+    "scaling_ratios_H1_vs_PA12": {
+      "note": "PA12 scaled targets 115.0-149.5 Hz whereas H1/H2 target 250-350 Hz (different target frequency intervals). At fixed dimensionless geometry and Poisson ratio, c_t scales as sqrt(E_s / rho_s), frequency scales as c_t / a, effective modulus E100 scales linearly with E_s, and six-cell block axial stiffness k_block scales with E_s * a.",
+      "E_s_ratio_PA12_over_custom": 113.33333333333333,
+      "rho_s_ratio_custom_over_PA12": 2.9702970297029703,
+      "c_t_ratio_PA12_over_H1": 18.34757922360159,
+      "cell_size_ratio_H1_over_PA12_20mm": 2.5,
+      "cell_size_ratio_PA12_2m_over_H1": 40.0,
+      "E100_guarded_ratio_PA12_over_H1": 113.33333333333334,
+      "k_block_FE_ratio_PA12_20mm_over_H1": 45.333333333333336,
+      "k_block_FE_ratio_PA12_2m_over_H1": 4533.333333333333,
+      "different_target_frequency_intervals": true
+    }
+  },
+  "total_wall_s": 0.01
+}

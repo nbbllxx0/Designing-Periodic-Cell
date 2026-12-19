@@ -1,0 +1,22 @@
+{
+  "C:\\AI\\AgenticMetamaterials\\results\\software\\b7\\T14_b7.csv": {
+    "bytes": 723,
+    "sha256": "0b91fd04c0573777b9ea28dbdf4fc6cfdd4d4c80e240f766bad4905985bce1f0",
+    "unchanged": true
+  },
+  "C:\\AI\\AgenticMetamaterials\\results\\verification\\v10\\T15_v10.csv": {
+    "bytes": 4236,
+    "sha256": "eb54b606e16b5269a1683779262d64a2cde612eca67394a2bc29772eb56f0d2f",
+    "unchanged": true
+  },
+  "C:\\AI\\AgenticMetamaterials\\results\\verification\\v2\\replays.csv": {
+    "bytes": 28641,
+    "sha256": "554c212f53932c68c9e5f7a2249d41f2e4b8b97e01cc96a10c09bc9d9464dcbe",
+    "unchanged": true
+  },
+  "C:\\AI\\AgenticMetamaterials\\release\\dist\\amm-0.2.0-py3-none-any.whl": {
+    "bytes": 114328,
+    "sha256": "4a300c5e3a2ffc78586d29d78b261a771e420be27056ff3a8140f0827078b31a",
+    "unchanged": true
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "task_id": "X0_6",
+  "serves": [
+    "N0.7"
+  ],
+  "cross_referenced_task": "X0_3",
+  "outcome": "supports",
+  "browser": "msedge.exe",
+  "checker_hash": "1eec0718a004752a",
+  "checker_hash_unchanged": true,
+  "parent_repo_untouched": true,
+  "targeted_pytest_passed": 6,
+  "targeted_pytest_failed": 0,
+  "independent_api_endpoints_verified": [
+    "GET /api/session",
+    "POST /api/tools/get_session",
+    "GET /api/session/record/12",
+    "GET /api/session/record/13",
+    "GET /api/session-files/exports/cube_bars_f1d00ed0_0dc7c1/report.json",
+    "GET /api/export-zip/cube_bars_f1d00ed0_0dc7c1 (report.json + session.jsonl)"
+  ],
+  "independent_browser_scenarios_verified": 2,
+  "archived_316L_dom": {
+    "status": "unresolved",
+    "passed": "false",
+    "complete": "false",
+    "historical": "true",
+    "verdict": {
+      "text": "historical record: unassessed under current screen (connector missing)",
+      "cls": "warnc"
+    },
+    "flags": {
+      "text": "(passed: false, complete: false)",
+      "cls": "muted small"
+    },
+    "historical_badge": {
+      "text": "historical record (unassessed)",
+      "cls": "chip"
+    },
+    "historical_record": {
+      "text": "original legacy: screen passed (passed: true, complete: true) \u2014 preserved separately; not a current complete pass",
+      "cls": "muted small"
+    },
+    "connector_row": {
+      "status_attr": "unresolved",
+      "cells": [
+        "connector span",
+        "missing (not recorded in historical screen)",
+        "unresolved"
+      ]
+    },
+    "watertight_row": {
+      "status_attr": "pass",
+      "cells": [
+        "watertight surface",
+        "cell pass, tiled pass",
+        "pass"
+      ]
+    },
+    "connector_reason": {
+      "text": "not assessed in historical screening record (connector-span check not recorded; re-run screening under the five-check contract)",
+      "cls": "muted small"
+    },
+    "watertight_reason": null,
+    "outcome_card_class": "outcomecard oc-numerically_undetermined",
+    "outcome_card_text": "Numerically undetermined historical release (downgraded) submit #11; evidence checked: true a claim lies inside the guard band: neither proven nor disproven at the certificate resolutions design: cube_bars c=0.786957, w=0.06 cites #10 certify: certificate_undetermined - certificate undetermined: cube_bars {'c': 0.786957, 'w': 0.06}",
+    "edge_status": "unresolved",
+    "n_gap_safe_rects": 0
+  },
+  "missing_tiled_dom": {
+    "status": "unresolved",
+    "passed": "false",
+    "complete": "false",
+    "historical": "true",
+    "verdict": {
+      "text": "historical record: unassessed under current screen (connector, watertight unresolved)",
+      "cls": "warnc"
+    },
+    "flags": {
+      "text": "(passed: false, complete: false)",
+      "cls": "muted small"
+    },
+    "historical_badge": {
+      "text": "historical record (unassessed)",
+      "cls": "chip"
+    },
+    "historical_record": {
+      "text": "original legacy: screen passed (passed: true, complete: true) \u2014 preserved separately; not a current complete pass",
+      "cls": "muted small"
+    },
+    "connector_row": {
+      "status_attr": "unresolved",
+      "cells": [
+        "connector span",
+        "missing (not recorded in historical screen)",
+        "unresolved"
+      ]
+    },
+    "watertight_row": {
+      "status_attr": "unresolved",
+      "cells": [
+        "watertight surface",
+        "cell pass, tiled unresolved",
+        "unresolved"
+      ]
+    },
+    "connector_reason": {
+      "text": "not assessed in historical screening record (connector-span check not recorded; re-run screening under the five-check contract)",
+      "cls": "muted small"
+    },
+    "watertight_reason": {
+      "text": "watertight surface incomplete (tiled surface missing/unresolved)",
+      "cls": "muted small"
+    },
+    "outcome_card_class": "outcomecard oc-numerically_undetermined",
+    "outcome_card_text": "Numerically undetermined historical release (downgraded) submit #11; evidence checked: true a claim lies inside the guard band: neither proven nor disproven at the certificate resolutions design: cube_bars c=0.786957, w=0.06 cites #10 certify: certificate_undetermined - certificate undetermined: cube_bars {'c': 0.786957, 'w': 0.06}",
+    "edge_status": null,
+    "n_gap_safe_rects": 0
+  },
+  "missing_cell_projection": {
+    "status": "unresolved",
+    "passed": false,
+    "complete": false,
+    "watertight_status": "unresolved",
+    "missing_surfaces": [
+      "cell"
+    ],
+    "unresolved_checks": [
+      "connector",
+      "watertight"
+    ]
+  },
+  "null_tiled_projection": {
+    "status": "unresolved",
+    "passed": false,
+    "complete": false,
+    "watertight_status": "unresolved",
+    "missing_surfaces": [
+      "tiled"
+    ],
+    "unresolved_checks": [
+      "connector",
+      "watertight"
+    ]
+  },
+  "x03_cross_reference": {
+    "x03_artifacts_consistent": true,
+    "x03_counts": {
+      "pytest_passed": 125,
+      "pytest_failed": 0,
+      "browser_legacy_passed": 4,
+      "browser_live_passed": 4,
+      "corpus_reports_total": 26,
+      "corpus_reports_orig_passed": 21,
+      "corpus_reports_proj_passed": 0,
+      "corpus_logs_total": 49,
+      "corpus_logs_orig_passed": 38,
+      "corpus_logs_proj_passed": 0
+    },
+    "t23_before_vs_x03_after": {
+      "before_t23_browser": {
+        "status": "pass",
+        "passed": "true",
+        "complete": "true",
+        "verdict_row": "verdict screen passed (passed: true, complete: true)",
+        "connector_row": "connector span missing unresolved",
+        "watertight_row": "watertight surface cell pass, tiled pass unresolved"
+      },
+      "before_t23_api": {
+        "schema_version": null,
+        "verdict": "screen passed",
+        "status": null,
+        "passed": true,
+        "complete": true,
+        "failed_checks": null,
+        "unresolved_checks": null
+      },
+      "after_x03_archived_316L_browser": {
+        "status": "unresolved",
+        "passed": "false",
+        "complete": "false",
+        "historical": "true",
+        "verdict": "historical record: unassessed under current screen (connector missing)",
+        "historical_badge": "historical record (unassessed)",
+        "historical_record": "original legacy: screen passed (passed: true, complete: true) \u2014 preserved separately; not a current complete pass",
+        "connector_row": {
+          "status_attr": "unresolved",
+          "cells": [
+            "connector span",
+            "missing (not recorded in historical screen)",
+            "unresolved"
+          ]
+        },
+        "watertight_row": {
+          "status_attr": "pass",
+          "cells": [
+            "watertight surface",
+            "cell pass, tiled pass",
+            "pass"
+          ]
+        }
+      },
+      "after_x03_missing_tiled_browser": {
+        "status": "unresolved",
+        "passed": "false",
+        "complete": "false",
+        "watertight_row": {
+          "status_attr": "unresolved",
+          "cells": [
+            "watertight surface",
+            "cell pass, tiled unresolved",
+            "unresolved"
+          ]
+        },
+        "watertight_reason": "watertight surface incomplete (tiled surface missing/unresolved)"
+      }
+    }
+  }
+}

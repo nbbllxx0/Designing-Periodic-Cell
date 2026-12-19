@@ -1,0 +1,5 @@
+{
+  "finding": "Unpinned Linux CPU install resolved torch==2.16.0+cpu from https://download.pytorch.org/whl/cpu, which removed torch.jit.script and broke upstream linear_operator==0.6.1 (required by optional [search] extra gpytorch==1.15.2 / botorch==0.18.1) during pytest collection of tests/test_search.py.",
+  "core_contract_status_on_torch216": "import_isolation=True, identity=True, python_api=True, cli=True, mcp=True on BOTH v020 and cand wheels.",
+  "remediation_tested_separately": "Clean Linux WSL2 installs re-executed with torch==2.15.0 (from https://download.pytorch.org/whl/cpu, matching Windows torch==2.15.0 and historical B6/B7 torch==2.15.0+cpu) without modifying either wheel."
+}

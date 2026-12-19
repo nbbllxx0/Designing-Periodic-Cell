@@ -1,0 +1,127 @@
+{
+  "candidate_src": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\candidate_src",
+  "candidate_identity": {
+    "version": "0.2.0",
+    "code_hash": "0830f186b1a0cd9d",
+    "checker_hash": "1eec0718a004752a",
+    "amm_file": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\candidate_src\\amm\\__init__.py"
+  },
+  "checker_files_count": 11,
+  "checker_files_exact_match_t22": true,
+  "checker_files_sha256": {
+    "__init__.py": "d6679e38c33e12c06c6c4f6f48091afd86fa75683acfbfa8545db5a4e6a4d893",
+    "_runtime.py": "b0033df286e8e72a3488c19909baa5b264e9ea6fe01677fd39735b251974e7f2",
+    "bloch.py": "11ddf0c6e95b72f9efdd3e0f1d3e5f7c9936d5402f01afb63ab82471dd543e82",
+    "certify.py": "704e3ab846c44fbc7ed3c57d9f44c4e8520f5805bf85b6fbe38c05095383545f",
+    "edge_projection.py": "3afeddbd7d8f213765c7fb99eba280a57523d069c8e25151b4aa6727d8facb49",
+    "fem.py": "0303f7af6bd28c373995e9f0e8fda47ea8c64bdb545f0afda89746b52651f6a2",
+    "geometry.py": "72a1406d147d3a75aa297a4c629b23c87e8165b88aef68c946b4d42b05dfb02c",
+    "homog.py": "4743aebaf3876a504ba179722ad1e930f3784e77b8dbaae5600d08e84f0a58bf",
+    "pardiso.py": "466776413f39df40104d8f74e18cd374bba58f887e88508779fb8abecaf0e7c3",
+    "progress.py": "0edafec29c5d5d63c36f487764c068bf9f20c1f2babdc2f51e231859bfaf57d1",
+    "units.py": "a1aa86877025c01020c5c2740db8bce06111ab2e4577a2ffdb70657ca593c4e4"
+  },
+  "t22_overlay_files": [
+    "amm/certify.py",
+    "amm/edge_projection.py",
+    "amm/geometry.py",
+    "amm/tools.py",
+    "app/backend.py",
+    "app/mockdata.py",
+    "app/outcomes.py",
+    "app/server.py",
+    "tests/conftest.py",
+    "tests/test_bottleneck_fix.py",
+    "tests/test_edge_projection_fullstack.py",
+    "tests/test_v3_rules.py",
+    "web/src/components/BandDiagram.tsx",
+    "web/src/components/EvidencePanel.tsx",
+    "web/src/types.ts",
+    "web/vite.config.ts"
+  ],
+  "t09_overlay_files": [
+    "amm/connector.py",
+    "amm/export.py",
+    "tests/test_export.py",
+    "tests/test_t09_screening.py",
+    "web/src/components/ExportPanel.tsx"
+  ],
+  "t12_edits": {
+    "app/server.py": "Replaced author-machine path in docstring and --lock help text",
+    "app/live.py": "Replaced author-machine path in docstring while keeping runtime WS_ROOT/LOCK_PATH unchanged",
+    "docs/install.md": "Removed author-machine path in Section 6 example and labeled Sections 6-7 (90 passed) as historical B6 earlier-build records",
+    "docs/limitations.md": "Labeled historical B6 90-pass vs B7 114-pass earlier-build records separately from archived v0.2.0 and candidate wheel checks"
+  },
+  "web_dist_files": [
+    "dist/assets/index-D4vTY7j5.css",
+    "dist/assets/index-DKRIzd85.js",
+    "dist/index.html"
+  ],
+  "vite_build_log": "\u001b[36mvite v5.4.10 \u001b[32mbuilding for production...\u001b[36m\u001b[39m\ntransforming...\n\u001b[32m\u2713\u001b[39m 645 modules transformed.\nrendering chunks...\ncomputing gzip size...\n\u001b[2mdist/\u001b[22m\u001b[32mindex.html                 \u001b[39m\u001b[1m\u001b[2m    0.42 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m \u2502 gzip:   0.28 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[35massets/index-D4vTY7j5.css  \u001b[39m\u001b[1m\u001b[2m   10.07 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m \u2502 gzip:   3.02 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[36massets/index-DKRIzd85.js   \u001b[39m\u001b[1m\u001b[33m1,047.40 kB\u001b[39m\u001b[22m\u001b[2m \u2502 gzip: 292.54 kB\u001b[22m\n\u001b[32m\u2713 built in 4.13s\u001b[39m\n\n\u001b[33m\n(!) Some chunks are larger than 500 kB after minification. Consider:\n- Using dynamic import() to code-split the application\n- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks\n- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.\u001b[39m",
+  "wheel": {
+    "path": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\dist\\amm-0.2.0-py3-none-any.whl",
+    "filename": "amm-0.2.0-py3-none-any.whl",
+    "bytes": 138268,
+    "sha256": "fbf7d0fb06743dab53639ed43487e4a67b1aa7c257bba0df4c29c8960ee53617",
+    "member_count": 32,
+    "members": [
+      "amm-0.2.0.dist-info/METADATA",
+      "amm-0.2.0.dist-info/RECORD",
+      "amm-0.2.0.dist-info/WHEEL",
+      "amm-0.2.0.dist-info/entry_points.txt",
+      "amm-0.2.0.dist-info/licenses/LICENSE",
+      "amm-0.2.0.dist-info/top_level.txt",
+      "amm/__init__.py",
+      "amm/_runtime.py",
+      "amm/atlas.py",
+      "amm/bench.py",
+      "amm/bloch.py",
+      "amm/bounds.py",
+      "amm/certify.py",
+      "amm/cli.py",
+      "amm/connector.py",
+      "amm/data.py",
+      "amm/data_manifest.json",
+      "amm/edge_projection.py",
+      "amm/evaluate.py",
+      "amm/export.py",
+      "amm/fem.py",
+      "amm/geometry.py",
+      "amm/homog.py",
+      "amm/llm.py",
+      "amm/mcp_server.py",
+      "amm/outcomes.py",
+      "amm/pardiso.py",
+      "amm/progress.py",
+      "amm/search.py",
+      "amm/tensor.py",
+      "amm/tools.py",
+      "amm/units.py"
+    ],
+    "forbidden_hits": []
+  },
+  "pip_wheel_stdout": "Processing .\\.\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nBuilding wheels for collected packages: amm\n  Building wheel for amm (pyproject.toml): started\n  Building wheel for amm (pyproject.toml): finished with status 'done'\n  Created wheel for amm: filename=amm-0.2.0-py3-none-any.whl size=138268 sha256=fbf7d0fb06743dab53639ed43487e4a67b1aa7c257bba0df4c29c8960ee53617\n  Stored in directory: C:\\Users\\nbbll\\AppData\\Local\\Temp\\pip-ephem-wheel-cache-d8ordlg4\\wheels\\a8\\3e\\ff\\fd2992c0d0ef992938bebc4f2d6881422a4bb0059fdb504139\nSuccessfully built amm",
+  "app_server_help_stdout": "usage: server.py [-h] [--mock | --live] [--host HOST] [--port PORT]\n                 [--root ROOT] [--load LOAD] [--delay DELAY] [--lock LOCK]\n\nGUI server: REST and server-sent events over the amm tool contract (plain\nStarlette; no FastAPI needed).\n\noptions:\n  -h, --help     show this help message and exit\n  --mock         recorded results only, no solver (default)\n  --live         wrap amm.tools.Session (imports amm; solves)\n  --host HOST\n  --port PORT\n  --root ROOT    where session logs and exports are written\n  --load LOAD    mock: recorded session to open, e.g. pilot/C/G01\n  --delay DELAY  mock: replay solver jobs at this fraction of their recorded\n                 duration (capped at 3 s)\n  --lock LOCK    live: the shared solver lock file (default\n                 ../AgenticMetamaterials_workspaces/gpu.lock relative to\n                 checkout root, or AMM_GPU_LOCK)\n",
+  "author_machine_path_scan": {
+    "app/server.py": {
+      "C:/AI": 0,
+      "C:\\AI": 0,
+      "nbbll": 0
+    },
+    "app/live.py": {
+      "C:/AI": 0,
+      "C:\\AI": 0,
+      "nbbll": 0
+    },
+    "docs/install.md": {
+      "C:/AI": 0,
+      "C:\\AI": 0,
+      "nbbll": 0
+    },
+    "docs/limitations.md": {
+      "C:/AI": 0,
+      "C:\\AI": 0,
+      "nbbll": 0
+    }
+  }
+}

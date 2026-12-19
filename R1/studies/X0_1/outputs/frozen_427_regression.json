@@ -1,0 +1,14 @@
+{
+  "n_certificates": 427,
+  "leaks_rescore": 0,
+  "leaks_view": 0,
+  "view_vs_rescore_mismatches": 0,
+  "edge_status_counts": {
+    "resolved": 73,
+    "empty": 3,
+    "unresolved": 102,
+    "partial": 45
+  },
+  "diag_preserved": 190,
+  "diag_total": 190
+}

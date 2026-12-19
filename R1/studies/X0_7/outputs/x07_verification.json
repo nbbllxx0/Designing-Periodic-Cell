@@ -1,0 +1,547 @@
+{
+  "task": "X0_7",
+  "serves": "N0.8",
+  "checker_hash_pre_fix": "1eec0718a004752a",
+  "checker_hash_post_fix": "1eec0718a004752a",
+  "checker_hash_unchanged": true,
+  "pre_fix_matrix": {
+    "two_surface_default_none": {
+      "passed": true,
+      "complete": true,
+      "status": "pass",
+      "verdict": "screen passed",
+      "failed_checks": [],
+      "unresolved_checks": [],
+      "wt_passed": true,
+      "wt_resolved": true,
+      "wt_status": "pass",
+      "wt_surfaces": [
+        "cell",
+        "tiled"
+      ],
+      "wt_missing_surfaces": null,
+      "wt_reason": null
+    },
+    "two_surface_both_pass": {
+      "passed": true,
+      "complete": true,
+      "status": "pass",
+      "verdict": "screen passed",
+      "failed_checks": [],
+      "unresolved_checks": [],
+      "wt_passed": true,
+      "wt_resolved": true,
+      "wt_status": "pass",
+      "wt_surfaces": [
+        "cell",
+        "tiled"
+      ],
+      "wt_missing_surfaces": null,
+      "wt_reason": null
+    },
+    "missing_cell_tiled_pass": {
+      "passed": true,
+      "complete": true,
+      "status": "pass",
+      "verdict": "screen passed",
+      "failed_checks": [],
+      "unresolved_checks": [],
+      "wt_passed": true,
+      "wt_resolved": true,
+      "wt_status": "pass",
+      "wt_surfaces": [
+        "tiled"
+      ],
+      "wt_missing_surfaces": null,
+      "wt_reason": null
+    },
+    "missing_tiled_cell_pass": {
+      "passed": true,
+      "complete": true,
+      "status": "pass",
+      "verdict": "screen passed",
+      "failed_checks": [],
+      "unresolved_checks": [],
+      "wt_passed": true,
+      "wt_resolved": true,
+      "wt_status": "pass",
+      "wt_surfaces": [
+        "cell"
+      ],
+      "wt_missing_surfaces": null,
+      "wt_reason": null
+    },
+    "empty_mesh_dict": {
+      "passed": true,
+      "complete": true,
+      "status": "pass",
+      "verdict": "screen passed",
+      "failed_checks": [],
+      "unresolved_checks": [],
+      "wt_passed": true,
+      "wt_resolved": true,
+      "wt_status": "pass",
+      "wt_surfaces": [
+        "cell",
+        "tiled"
+      ],
+      "wt_missing_surfaces": null,
+      "wt_reason": null
+    },
+    "missing_tiled_cell_fail": {
+      "passed": false,
+      "complete": true,
+      "status": "fail",
+      "verdict": "screen failed",
+      "failed_checks": [
+        "watertight"
+      ],
+      "unresolved_checks": [],
+      "wt_passed": false,
+      "wt_resolved": true,
+      "wt_status": "fail",
+      "wt_surfaces": [
+        "cell"
+      ],
+      "wt_missing_surfaces": null,
+      "wt_reason": null
+    },
+    "missing_cell_tiled_fail": {
+      "passed": false,
+      "complete": true,
+      "status": "fail",
+      "verdict": "screen failed",
+      "failed_checks": [
+        "watertight"
+      ],
+      "unresolved_checks": [],
+      "wt_passed": false,
+      "wt_resolved": true,
+      "wt_status": "fail",
+      "wt_surfaces": [
+        "tiled"
+      ],
+      "wt_missing_surfaces": null,
+      "wt_reason": null
+    },
+    "two_surface_cell_fail": {
+      "passed": false,
+      "complete": true,
+      "status": "fail",
+      "verdict": "screen failed",
+      "failed_checks": [
+        "watertight"
+      ],
+      "unresolved_checks": [],
+      "wt_passed": false,
+      "wt_resolved": true,
+      "wt_status": "fail",
+      "wt_surfaces": [
+        "cell",
+        "tiled"
+      ],
+      "wt_missing_surfaces": null,
+      "wt_reason": null
+    },
+    "two_surface_tiled_fail": {
+      "passed": false,
+      "complete": true,
+      "status": "fail",
+      "verdict": "screen failed",
+      "failed_checks": [
+        "watertight"
+      ],
+      "unresolved_checks": [],
+      "wt_passed": false,
+      "wt_resolved": true,
+      "wt_status": "fail",
+      "wt_surfaces": [
+        "cell",
+        "tiled"
+      ],
+      "wt_missing_surfaces": null,
+      "wt_reason": null
+    }
+  },
+  "post_fix_matrix": {
+    "two_surface_default_none": {
+      "passed": true,
+      "complete": true,
+      "status": "pass",
+      "verdict": "screen passed",
+      "failed_checks": [],
+      "unresolved_checks": [],
+      "wt_passed": true,
+      "wt_resolved": true,
+      "wt_status": "pass",
+      "wt_surfaces": [
+        "cell",
+        "tiled"
+      ],
+      "wt_missing_surfaces": null,
+      "wt_reason": null
+    },
+    "two_surface_both_pass": {
+      "passed": true,
+      "complete": true,
+      "status": "pass",
+      "verdict": "screen passed",
+      "failed_checks": [],
+      "unresolved_checks": [],
+      "wt_passed": true,
+      "wt_resolved": true,
+      "wt_status": "pass",
+      "wt_surfaces": [
+        "cell",
+        "tiled"
+      ],
+      "wt_missing_surfaces": null,
+      "wt_reason": null
+    },
+    "missing_cell_tiled_pass": {
+      "passed": false,
+      "complete": false,
+      "status": "unresolved",
+      "verdict": "screen incomplete (watertight unresolved)",
+      "failed_checks": [],
+      "unresolved_checks": [
+        "watertight"
+      ],
+      "wt_passed": null,
+      "wt_resolved": false,
+      "wt_status": "unresolved",
+      "wt_surfaces": [
+        "tiled"
+      ],
+      "wt_missing_surfaces": [
+        "cell"
+      ],
+      "wt_reason": "watertight surface incomplete (cell surface missing)"
+    },
+    "missing_tiled_cell_pass": {
+      "passed": false,
+      "complete": false,
+      "status": "unresolved",
+      "verdict": "screen incomplete (watertight unresolved)",
+      "failed_checks": [],
+      "unresolved_checks": [
+        "watertight"
+      ],
+      "wt_passed": null,
+      "wt_resolved": false,
+      "wt_status": "unresolved",
+      "wt_surfaces": [
+        "cell"
+      ],
+      "wt_missing_surfaces": [
+        "tiled"
+      ],
+      "wt_reason": "watertight surface incomplete (tiled surface missing)"
+    },
+    "empty_mesh_dict": {
+      "passed": false,
+      "complete": false,
+      "status": "unresolved",
+      "verdict": "screen incomplete (watertight unresolved)",
+      "failed_checks": [],
+      "unresolved_checks": [
+        "watertight"
+      ],
+      "wt_passed": null,
+      "wt_resolved": false,
+      "wt_status": "unresolved",
+      "wt_surfaces": [],
+      "wt_missing_surfaces": [
+        "cell",
+        "tiled"
+      ],
+      "wt_reason": "watertight surface incomplete (cell, tiled surface missing)"
+    },
+    "missing_tiled_cell_fail": {
+      "passed": false,
+      "complete": false,
+      "status": "fail",
+      "verdict": "screen failed (incomplete: watertight unresolved)",
+      "failed_checks": [
+        "watertight"
+      ],
+      "unresolved_checks": [
+        "watertight"
+      ],
+      "wt_passed": false,
+      "wt_resolved": false,
+      "wt_status": "fail",
+      "wt_surfaces": [
+        "cell"
+      ],
+      "wt_missing_surfaces": [
+        "tiled"
+      ],
+      "wt_reason": "watertight surface failed (tiled surface missing)"
+    },
+    "missing_cell_tiled_fail": {
+      "passed": false,
+      "complete": false,
+      "status": "fail",
+      "verdict": "screen failed (incomplete: watertight unresolved)",
+      "failed_checks": [
+        "watertight"
+      ],
+      "unresolved_checks": [
+        "watertight"
+      ],
+      "wt_passed": false,
+      "wt_resolved": false,
+      "wt_status": "fail",
+      "wt_surfaces": [
+        "tiled"
+      ],
+      "wt_missing_surfaces": [
+        "cell"
+      ],
+      "wt_reason": "watertight surface failed (cell surface missing)"
+    },
+    "two_surface_cell_fail": {
+      "passed": false,
+      "complete": true,
+      "status": "fail",
+      "verdict": "screen failed",
+      "failed_checks": [
+        "watertight"
+      ],
+      "unresolved_checks": [],
+      "wt_passed": false,
+      "wt_resolved": true,
+      "wt_status": "fail",
+      "wt_surfaces": [
+        "cell",
+        "tiled"
+      ],
+      "wt_missing_surfaces": null,
+      "wt_reason": null
+    },
+    "two_surface_tiled_fail": {
+      "passed": false,
+      "complete": true,
+      "status": "fail",
+      "verdict": "screen failed",
+      "failed_checks": [
+        "watertight"
+      ],
+      "unresolved_checks": [],
+      "wt_passed": false,
+      "wt_resolved": true,
+      "wt_status": "fail",
+      "wt_surfaces": [
+        "cell",
+        "tiled"
+      ],
+      "wt_missing_surfaces": null,
+      "wt_reason": null
+    }
+  },
+  "ordinary_engineering_exports": [
+    {
+      "label": "PA12_mount_n64",
+      "resolution": 64,
+      "tile_resolution": 32,
+      "tiles": 3,
+      "files": [
+        "cell",
+        "report",
+        "tiled"
+      ],
+      "cell_triangles": 23564,
+      "tiled_triangles": 137916,
+      "passed": true,
+      "complete": true,
+      "status": "pass",
+      "failed_checks": [],
+      "unresolved_checks": [],
+      "watertight": {
+        "cell": true,
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": true
+      },
+      "solid_est_mm": 2.1875,
+      "void_est_mm": 5.3125,
+      "connector_envelope_mm": [
+        2.604167,
+        3.645833
+      ],
+      "matches_expected": true
+    },
+    {
+      "label": "PA12_mount_ref_octet_n64",
+      "resolution": 64,
+      "tile_resolution": 32,
+      "tiles": 3,
+      "files": [
+        "cell",
+        "report",
+        "tiled"
+      ],
+      "cell_triangles": 75640,
+      "tiled_triangles": 402368,
+      "passed": true,
+      "complete": true,
+      "status": "pass",
+      "failed_checks": [],
+      "unresolved_checks": [],
+      "watertight": {
+        "cell": true,
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": true
+      },
+      "solid_est_mm": 2.03125,
+      "void_est_mm": 5.15625,
+      "connector_envelope_mm": [
+        1.152402,
+        2.672958
+      ],
+      "matches_expected": true
+    },
+    {
+      "label": "PA12_filter_n128",
+      "resolution": 128,
+      "tile_resolution": 32,
+      "tiles": 3,
+      "files": [
+        "cell",
+        "report",
+        "tiled"
+      ],
+      "cell_triangles": 91004,
+      "tiled_triangles": 153036,
+      "passed": true,
+      "complete": true,
+      "status": "pass",
+      "failed_checks": [],
+      "unresolved_checks": [],
+      "watertight": {
+        "cell": true,
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": true
+      },
+      "solid_est_mm": 0.917969,
+      "void_est_mm": 4.101562,
+      "connector_envelope_mm": [
+        0.825382,
+        1.158732
+      ],
+      "matches_expected": true
+    },
+    {
+      "label": "316L_filter_n64_0p3mm",
+      "resolution": 64,
+      "tile_resolution": 32,
+      "tiles": 3,
+      "files": [
+        "cell",
+        "report",
+        "tiled"
+      ],
+      "cell_triangles": 31340,
+      "tiled_triangles": 226044,
+      "passed": false,
+      "complete": false,
+      "status": "unresolved",
+      "failed_checks": [],
+      "unresolved_checks": [
+        "connector"
+      ],
+      "watertight": {
+        "cell": true,
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": true
+      },
+      "solid_est_mm": 1.40625,
+      "void_est_mm": 2.03125,
+      "connector_envelope_mm": [
+        0.260417,
+        0.989583
+      ],
+      "matches_expected": true
+    },
+    {
+      "label": "316L_filter_n96_0p3mm",
+      "resolution": 96,
+      "tile_resolution": 32,
+      "tiles": 3,
+      "files": [
+        "cell",
+        "report",
+        "tiled"
+      ],
+      "cell_triangles": 72188,
+      "tiled_triangles": 226044,
+      "passed": true,
+      "complete": true,
+      "status": "pass",
+      "failed_checks": [],
+      "unresolved_checks": [],
+      "watertight": {
+        "cell": true,
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": true
+      },
+      "solid_est_mm": 0.9375,
+      "void_est_mm": 1.992188,
+      "connector_envelope_mm": [
+        0.520833,
+        0.729167
+      ],
+      "matches_expected": true
+    },
+    {
+      "label": "316L_filter_n96_0p5mm",
+      "resolution": 96,
+      "tile_resolution": 32,
+      "tiles": 3,
+      "files": [
+        "cell",
+        "report",
+        "tiled"
+      ],
+      "cell_triangles": 72188,
+      "tiled_triangles": 226044,
+      "passed": true,
+      "complete": true,
+      "status": "pass",
+      "failed_checks": [],
+      "unresolved_checks": [],
+      "watertight": {
+        "cell": true,
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": true
+      },
+      "solid_est_mm": 0.9375,
+      "void_est_mm": 1.992188,
+      "connector_envelope_mm": [
+        0.520833,
+        0.729167
+      ],
+      "matches_expected": true
+    }
+  ],
+  "summary": {
+    "matrix_cases_verified": 9,
+    "pre_fix_bypass_cases": 3,
+    "post_fix_bypass_cases": 0,
+    "post_fix_missing_surface_resolved_count": 0,
+    "ordinary_engineering_exports_verified": 6,
+    "ordinary_engineering_exports_matching_expected": 6
+  }
+}

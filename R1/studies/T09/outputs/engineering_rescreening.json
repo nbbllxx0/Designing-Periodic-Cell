@@ -1,0 +1,3642 @@
+[
+  {
+    "case": "mount_PA12",
+    "material": "PA12",
+    "cell_mm": 20.0,
+    "design": {
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.592174,
+        "w": 0.151304
+      }
+    },
+    "resolution": 64,
+    "limit_mm": 0.8,
+    "limit_label": "default",
+    "screening": {
+      "cell_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "note": "one cell cut at its walls, as a single printed cell",
+        "spans": [
+          true,
+          true,
+          true
+        ]
+      },
+      "cell_size_mm": 20.0,
+      "checks": {
+        "connector": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "complete": true,
+      "connector": {
+        "connector_class": "square_axis_aligned",
+        "control_error_voxels": 1.0,
+        "envelope_cell_units": [
+          0.13020833333333331,
+          0.18229166666666669
+        ],
+        "envelope_mm": [
+          2.604166666666666,
+          3.645833333333334
+        ],
+        "grids": [
+          48,
+          64
+        ],
+        "junction": {
+          "checked": true,
+          "connected": true,
+          "min_cell_units": 0.15625,
+          "min_mm": 3.125,
+          "no_necking": true
+        },
+        "measured_cell_units": {
+          "n48_p0": 0.16666666666666666,
+          "n48_p0.25": 0.14583333333333331,
+          "n64_p0": 0.15625,
+          "n64_p0.25": 0.15625
+        },
+        "measured_mm": {
+          "n48_p0": 3.333333333333333,
+          "n48_p0.25": 2.916666666666666,
+          "n64_p0": 3.125,
+          "n64_p0.25": 3.125
+        },
+        "midpoint_cell_units": 0.15625,
+        "midpoint_mm": 3.125,
+        "nominal_cell_units": 0.151304,
+        "nominal_mm": 3.02608,
+        "passed": true,
+        "phases": [
+          0.0,
+          0.25
+        ],
+        "printer_limit_mm": 0.8,
+        "reason": "envelope lower bound 2.6042 mm clears limit 0.8000 mm (junction connected, no necking=True)",
+        "resolved": true,
+        "span_connected": true,
+        "span_definition": "straight square bars along x,y,z from core face u=0.296087 to 0.703913 a",
+        "span_length_cell_units": 0.407826,
+        "span_min_cell_units": 0.15625,
+        "span_min_mm": 3.125,
+        "status": "pass",
+        "uncertainty_cell_units": {
+          "control": 0.015625,
+          "grid": 0.010416666666666685,
+          "phase": 0.0,
+          "total": 0.026041666666666685
+        },
+        "uncertainty_mm": {
+          "control": 0.3125,
+          "grid": 0.2083333333333337,
+          "phase": 0.0,
+          "total": 0.5208333333333337
+        }
+      },
+      "design": {
+        "kind": "cube_bars",
+        "params": {
+          "c": 0.592174,
+          "w": 0.151304
+        }
+      },
+      "disclaimer": "manufacturing screening only, NOT a printability claim: five independent checks (bulk solid opening, connector-span thickness with junction check, bulk void/channel opening, tiled connectivity and watertight surfaces) are required for a complete pass; missing or unresolved checks are not a pass; support, powder removal, residual stress, roughness and process parameters are not checked",
+      "exported_contour_connector": {
+        "connector_class": "square_axis_aligned",
+        "n_stations_total": 144,
+        "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid.",
+        "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+        "resolved": true,
+        "span_definition": "straight square bars along x,y,z from core face u=0.296087 to 0.703913 a (excluding single-cell wall caps within 1.25 h of walls)",
+        "span_max_a": 0.1554583202315734,
+        "span_max_mm": 3.109166404631468,
+        "span_min_a": 0.15331193799999993,
+        "span_min_mm": 3.0662387599999983,
+        "surface_method": "marching_cubes"
+      },
+      "failed_checks": [],
+      "min_feature": {
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 2.56,
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "solid_est_cell_units": 0.109375,
+        "solid_est_mm": 2.1875,
+        "solid_thinner_than_limit": 0.0,
+        "tolerance": 0.01,
+        "void_est_cell_units": 0.265625,
+        "void_est_mm": 5.3125,
+        "void_narrower_than_limit": 0.0,
+        "void_passed": true
+      },
+      "passed": true,
+      "removed_islands_fraction": -2.3503484287629815e-16,
+      "resolution": 64,
+      "schema_version": "amm-screen/2",
+      "solid": {
+        "est_cell_units": 0.109375,
+        "est_mm": 2.1875,
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 2.56,
+        "metric": "bulk morphological opening (1% volume tolerance)",
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "resolved": true,
+        "status": "pass",
+        "thinner_than_limit": 0.0,
+        "tolerance": 0.01
+      },
+      "status": "pass",
+      "tiled_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "passed": true,
+        "resolved": true,
+        "spans": [
+          true,
+          true,
+          true
+        ],
+        "status": "pass",
+        "tiles": 3
+      },
+      "unresolved_checks": [],
+      "verdict": "screen passed",
+      "void": {
+        "est_cell_units": 0.265625,
+        "est_mm": 5.3125,
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 2.56,
+        "metric": "bulk void/channel morphological opening (1% volume tolerance)",
+        "narrower_than_limit": 0.0,
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "resolved": true,
+        "status": "pass",
+        "tolerance": 0.01
+      },
+      "voxel": {
+        "cell_units": 0.015625,
+        "mm": 0.3125
+      },
+      "watertight": {
+        "cell": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 23564,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 0.23707654821311216,
+          "volume_rel_diff": -0.008357884625062623,
+          "voxel_volume_cell_units": 0.23907470703125,
+          "watertight": true
+        },
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 137916,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 6.156610263082935,
+          "volume_rel_diff": -0.04622866564215999,
+          "voxel_volume_cell_units": 6.45501708984375,
+          "watertight": true
+        }
+      }
+    },
+    "export_parity": {
+      "checked": true,
+      "parity_ok": true,
+      "mismatches": [],
+      "report_path": "exports/cube_bars_7db650ec_762004/report.json",
+      "exported_contour_min_mm": 3.0662387599999983
+    },
+    "elapsed_s": 16.8
+  },
+  {
+    "case": "mount_PA12",
+    "material": "PA12",
+    "cell_mm": 20.0,
+    "design": {
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.592174,
+        "w": 0.151304
+      }
+    },
+    "resolution": 96,
+    "limit_mm": 0.8,
+    "limit_label": "default",
+    "screening": {
+      "cell_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "note": "one cell cut at its walls, as a single printed cell",
+        "spans": [
+          true,
+          true,
+          true
+        ]
+      },
+      "cell_size_mm": 20.0,
+      "checks": {
+        "connector": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "complete": true,
+      "connector": {
+        "connector_class": "square_axis_aligned",
+        "control_error_voxels": 1.0,
+        "envelope_cell_units": [
+          0.12499999999999997,
+          0.17708333333333334
+        ],
+        "envelope_mm": [
+          2.4999999999999996,
+          3.541666666666667
+        ],
+        "grids": [
+          64,
+          96
+        ],
+        "junction": {
+          "checked": true,
+          "connected": true,
+          "min_cell_units": 0.14583333333333331,
+          "min_mm": 2.916666666666666,
+          "no_necking": true
+        },
+        "measured_cell_units": {
+          "n64_p0": 0.15625,
+          "n64_p0.25": 0.15625,
+          "n96_p0": 0.14583333333333331,
+          "n96_p0.25": 0.15625
+        },
+        "measured_mm": {
+          "n64_p0": 3.125,
+          "n64_p0.25": 3.125,
+          "n96_p0": 2.916666666666666,
+          "n96_p0.25": 3.125
+        },
+        "midpoint_cell_units": 0.15104166666666666,
+        "midpoint_mm": 3.020833333333333,
+        "nominal_cell_units": 0.151304,
+        "nominal_mm": 3.02608,
+        "passed": true,
+        "phases": [
+          0.0,
+          0.25
+        ],
+        "printer_limit_mm": 0.8,
+        "reason": "envelope lower bound 2.5000 mm clears limit 0.8000 mm (junction connected, no necking=True)",
+        "resolved": true,
+        "span_connected": true,
+        "span_definition": "straight square bars along x,y,z from core face u=0.296087 to 0.703913 a",
+        "span_length_cell_units": 0.407826,
+        "span_min_cell_units": 0.14583333333333331,
+        "span_min_mm": 2.916666666666666,
+        "status": "pass",
+        "uncertainty_cell_units": {
+          "control": 0.010416666666666666,
+          "grid": 0.010416666666666685,
+          "phase": 0.005208333333333343,
+          "total": 0.026041666666666692
+        },
+        "uncertainty_mm": {
+          "control": 0.20833333333333331,
+          "grid": 0.2083333333333337,
+          "phase": 0.10416666666666685,
+          "total": 0.5208333333333338
+        }
+      },
+      "design": {
+        "kind": "cube_bars",
+        "params": {
+          "c": 0.592174,
+          "w": 0.151304
+        }
+      },
+      "disclaimer": "manufacturing screening only, NOT a printability claim: five independent checks (bulk solid opening, connector-span thickness with junction check, bulk void/channel opening, tiled connectivity and watertight surfaces) are required for a complete pass; missing or unresolved checks are not a pass; support, powder removal, residual stress, roughness and process parameters are not checked",
+      "exported_contour_connector": {
+        "connector_class": "square_axis_aligned",
+        "n_stations_total": 222,
+        "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid.",
+        "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+        "resolved": true,
+        "span_definition": "straight square bars along x,y,z from core face u=0.296087 to 0.703913 a (excluding single-cell wall caps within 1.25 h of walls)",
+        "span_max_a": 0.1511549235653542,
+        "span_max_mm": 3.023098471307084,
+        "span_min_a": 0.14932550795049104,
+        "span_min_mm": 2.986510159009821,
+        "surface_method": "marching_cubes"
+      },
+      "failed_checks": [],
+      "min_feature": {
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 3.8400000000000007,
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "solid_est_cell_units": 0.09375,
+        "solid_est_mm": 1.875,
+        "solid_thinner_than_limit": 4.017354973484544e-05,
+        "tolerance": 0.01,
+        "void_est_cell_units": 0.21875,
+        "void_est_mm": 4.375,
+        "void_narrower_than_limit": 0.0,
+        "void_passed": true
+      },
+      "passed": true,
+      "removed_islands_fraction": 1.395059328847652e-16,
+      "resolution": 96,
+      "schema_version": "amm-screen/2",
+      "solid": {
+        "est_cell_units": 0.09375,
+        "est_mm": 1.875,
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 3.8400000000000007,
+        "metric": "bulk morphological opening (1% volume tolerance)",
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "resolved": true,
+        "status": "pass",
+        "thinner_than_limit": 4.017354973484544e-05,
+        "tolerance": 0.01
+      },
+      "status": "pass",
+      "tiled_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "passed": true,
+        "resolved": true,
+        "spans": [
+          true,
+          true,
+          true
+        ],
+        "status": "pass",
+        "tiles": 3
+      },
+      "unresolved_checks": [],
+      "verdict": "screen passed",
+      "void": {
+        "est_cell_units": 0.21875,
+        "est_mm": 4.375,
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 3.8400000000000007,
+        "metric": "bulk void/channel morphological opening (1% volume tolerance)",
+        "narrower_than_limit": 0.0,
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "resolved": true,
+        "status": "pass",
+        "tolerance": 0.01
+      },
+      "voxel": {
+        "cell_units": 0.010416666666666666,
+        "mm": 0.20833333333333331
+      },
+      "watertight": {
+        "cell": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 51068,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 0.2334264548846546,
+          "volume_rel_diff": 0.03708414344382615,
+          "voxel_volume_cell_units": 0.22507957175925927,
+          "watertight": true
+        },
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 137916,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 6.156610263082935,
+          "volume_rel_diff": 0.013075511714112987,
+          "voxel_volume_cell_units": 6.0771484375,
+          "watertight": true
+        }
+      }
+    },
+    "export_parity": null,
+    "elapsed_s": 26.8
+  },
+  {
+    "case": "mount_PA12",
+    "material": "PA12",
+    "cell_mm": 20.0,
+    "design": {
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.592174,
+        "w": 0.151304
+      }
+    },
+    "resolution": 128,
+    "limit_mm": 0.8,
+    "limit_label": "default",
+    "screening": {
+      "cell_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "note": "one cell cut at its walls, as a single printed cell",
+        "spans": [
+          true,
+          true,
+          true
+        ]
+      },
+      "cell_size_mm": 20.0,
+      "checks": {
+        "connector": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "complete": true,
+      "connector": {
+        "connector_class": "square_axis_aligned",
+        "control_error_voxels": 1.0,
+        "envelope_cell_units": [
+          0.13020833333333331,
+          0.17447916666666669
+        ],
+        "envelope_mm": [
+          2.604166666666666,
+          3.489583333333334
+        ],
+        "grids": [
+          96,
+          128
+        ],
+        "junction": {
+          "checked": true,
+          "connected": true,
+          "min_cell_units": 0.1484375,
+          "min_mm": 2.96875,
+          "no_necking": true
+        },
+        "measured_cell_units": {
+          "n128_p0": 0.15625,
+          "n128_p0.25": 0.1484375,
+          "n96_p0": 0.14583333333333331,
+          "n96_p0.25": 0.15625
+        },
+        "measured_mm": {
+          "n128_p0": 3.125,
+          "n128_p0.25": 2.96875,
+          "n96_p0": 2.916666666666666,
+          "n96_p0.25": 3.125
+        },
+        "midpoint_cell_units": 0.15234375,
+        "midpoint_mm": 3.046875,
+        "nominal_cell_units": 0.151304,
+        "nominal_mm": 3.02608,
+        "passed": true,
+        "phases": [
+          0.0,
+          0.25
+        ],
+        "printer_limit_mm": 0.8,
+        "reason": "envelope lower bound 2.6042 mm clears limit 0.8000 mm (junction connected, no necking=True)",
+        "resolved": true,
+        "span_connected": true,
+        "span_definition": "straight square bars along x,y,z from core face u=0.296087 to 0.703913 a",
+        "span_length_cell_units": 0.407826,
+        "span_min_cell_units": 0.1484375,
+        "span_min_mm": 2.96875,
+        "status": "pass",
+        "uncertainty_cell_units": {
+          "control": 0.0078125,
+          "grid": 0.010416666666666685,
+          "phase": 0.00390625,
+          "total": 0.022135416666666685
+        },
+        "uncertainty_mm": {
+          "control": 0.15625,
+          "grid": 0.2083333333333337,
+          "phase": 0.078125,
+          "total": 0.4427083333333337
+        }
+      },
+      "design": {
+        "kind": "cube_bars",
+        "params": {
+          "c": 0.592174,
+          "w": 0.151304
+        }
+      },
+      "disclaimer": "manufacturing screening only, NOT a printability claim: five independent checks (bulk solid opening, connector-span thickness with junction check, bulk void/channel opening, tiled connectivity and watertight surfaces) are required for a complete pass; missing or unresolved checks are not a pass; support, powder removal, residual stress, roughness and process parameters are not checked",
+      "exported_contour_connector": {
+        "connector_class": "square_axis_aligned",
+        "n_stations_total": 300,
+        "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid.",
+        "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+        "resolved": true,
+        "span_definition": "straight square bars along x,y,z from core face u=0.296087 to 0.703913 a (excluding single-cell wall caps within 1.25 h of walls)",
+        "span_max_a": 0.15497990663576505,
+        "span_max_mm": 3.0995981327153013,
+        "span_min_a": 0.15263161000000003,
+        "span_min_mm": 3.0526322000000006,
+        "surface_method": "marching_cubes"
+      },
+      "failed_checks": [],
+      "min_feature": {
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 5.12,
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "solid_est_cell_units": 0.1015625,
+        "solid_est_mm": 2.03125,
+        "solid_thinner_than_limit": 0.00298378861373505,
+        "tolerance": 0.01,
+        "void_est_cell_units": 0.2109375,
+        "void_est_mm": 4.21875,
+        "void_narrower_than_limit": 0.0002707146867730881,
+        "void_passed": true
+      },
+      "passed": true,
+      "removed_islands_fraction": -5.060422855518516e-15,
+      "resolution": 128,
+      "schema_version": "amm-screen/2",
+      "solid": {
+        "est_cell_units": 0.1015625,
+        "est_mm": 2.03125,
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 5.12,
+        "metric": "bulk morphological opening (1% volume tolerance)",
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "resolved": true,
+        "status": "pass",
+        "thinner_than_limit": 0.00298378861373505,
+        "tolerance": 0.01
+      },
+      "status": "pass",
+      "tiled_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "passed": true,
+        "resolved": true,
+        "spans": [
+          true,
+          true,
+          true
+        ],
+        "status": "pass",
+        "tiles": 3
+      },
+      "unresolved_checks": [],
+      "verdict": "screen passed",
+      "void": {
+        "est_cell_units": 0.2109375,
+        "est_mm": 4.21875,
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 5.12,
+        "metric": "bulk void/channel morphological opening (1% volume tolerance)",
+        "narrower_than_limit": 0.0002707146867730881,
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "resolved": true,
+        "status": "pass",
+        "tolerance": 0.01
+      },
+      "voxel": {
+        "cell_units": 0.0078125,
+        "mm": 0.15625
+      },
+      "watertight": {
+        "cell": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 94268,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 0.23686183872715783,
+          "volume_rel_diff": -0.009255969950024558,
+          "voxel_volume_cell_units": 0.23907470703125,
+          "watertight": true
+        },
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 137916,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 6.156610263082935,
+          "volume_rel_diff": -0.04622866564215999,
+          "voxel_volume_cell_units": 6.45501708984375,
+          "watertight": true
+        }
+      }
+    },
+    "export_parity": {
+      "checked": true,
+      "parity_ok": true,
+      "mismatches": [],
+      "report_path": "exports/cube_bars_7db650ec_762004/report.json",
+      "exported_contour_min_mm": 3.0526322000000006
+    },
+    "elapsed_s": 126.2
+  },
+  {
+    "case": "mount_ref_PA12",
+    "material": "PA12",
+    "cell_mm": 20.0,
+    "design": {
+      "kind": "octet",
+      "params": {
+        "r": 0.05913,
+        "R": 0.2
+      }
+    },
+    "resolution": 64,
+    "limit_mm": 0.8,
+    "limit_label": "default",
+    "screening": {
+      "cell_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "note": "one cell cut at its walls, as a single printed cell",
+        "spans": [
+          true,
+          true,
+          true
+        ]
+      },
+      "cell_size_mm": 20.0,
+      "checks": {
+        "connector": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "complete": true,
+      "connector": {
+        "connector_class": "round_oblique",
+        "control_error_voxels": 1.9,
+        "envelope_cell_units": [
+          0.057620076115834425,
+          0.1336478770732808
+        ],
+        "envelope_mm": [
+          1.1524015223166886,
+          2.6729575414656157
+        ],
+        "grids": [
+          48,
+          64
+        ],
+        "junction": {
+          "checked": true,
+          "connected": true,
+          "min_cell_units": 0.09512340360848376,
+          "min_mm": 1.9024680721696752,
+          "no_necking": true
+        },
+        "measured_cell_units": {
+          "n48_p0": 0.08730757611583442,
+          "n48_p0.25": 0.08854166666666666,
+          "n64_p0": 0.09512340360848376,
+          "n64_p0.25": 0.09614454958063146
+        },
+        "measured_mm": {
+          "n48_p0": 1.7461515223166884,
+          "n48_p0.25": 1.770833333333333,
+          "n64_p0": 1.9024680721696752,
+          "n64_p0.25": 1.922890991612629
+        },
+        "midpoint_cell_units": 0.09563397659455761,
+        "midpoint_mm": 1.9126795318911523,
+        "nominal_cell_units": 0.11826,
+        "nominal_mm": 2.3652,
+        "passed": true,
+        "phases": [
+          0.0,
+          0.25
+        ],
+        "printer_limit_mm": 0.8,
+        "reason": "envelope lower bound 1.1524 mm clears limit 0.8000 mm (junction connected, no necking=True)",
+        "resolved": true,
+        "span_connected": true,
+        "span_definition": "24 unique periodic octet struts (L=0.707107 a), free span [0.191059, 0.516048] a between junctions",
+        "span_length_cell_units": 0.3249882493145641,
+        "span_min_cell_units": 0.09512340360848376,
+        "span_min_mm": 1.9024680721696752,
+        "status": "pass",
+        "uncertainty_cell_units": {
+          "control": 0.0296875,
+          "grid": 0.007815827492649335,
+          "phase": 0.0005105729860738484,
+          "total": 0.03801390047872318
+        },
+        "uncertainty_mm": {
+          "control": 0.59375,
+          "grid": 0.1563165498529867,
+          "phase": 0.010211459721476968,
+          "total": 0.7602780095744637
+        }
+      },
+      "design": {
+        "kind": "octet",
+        "params": {
+          "R": 0.2,
+          "r": 0.05913
+        }
+      },
+      "disclaimer": "manufacturing screening only, NOT a printability claim: five independent checks (bulk solid opening, connector-span thickness with junction check, bulk void/channel opening, tiled connectivity and watertight surfaces) are required for a complete pass; missing or unresolved checks are not a pass; support, powder removal, residual stress, roughness and process parameters are not checked",
+      "exported_contour_connector": {
+        "connector_class": "round_oblique",
+        "n_stations_total": 492,
+        "note": "Measured directly on interior struts of the exported triangle surface (excluding struts clipped by single-cell walls); distinct from the binary voxel solid.",
+        "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+        "resolved": true,
+        "span_max_a": 0.1166701271002343,
+        "span_max_mm": 2.333402542004686,
+        "span_min_a": 0.11650137947261119,
+        "span_min_mm": 2.3300275894522238,
+        "surface_method": "marching_cubes"
+      },
+      "failed_checks": [],
+      "min_feature": {
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 2.56,
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "solid_est_cell_units": 0.1015625,
+        "solid_est_mm": 2.03125,
+        "solid_thinner_than_limit": 0.0,
+        "tolerance": 0.01,
+        "void_est_cell_units": 0.2578125,
+        "void_est_mm": 5.15625,
+        "void_narrower_than_limit": 0.0,
+        "void_passed": true
+      },
+      "passed": true,
+      "removed_islands_fraction": -2.5498692685884377e-16,
+      "resolution": 64,
+      "schema_version": "amm-screen/2",
+      "solid": {
+        "est_cell_units": 0.1015625,
+        "est_mm": 2.03125,
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 2.56,
+        "metric": "bulk morphological opening (1% volume tolerance)",
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "resolved": true,
+        "status": "pass",
+        "thinner_than_limit": 0.0,
+        "tolerance": 0.01
+      },
+      "status": "pass",
+      "tiled_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "passed": true,
+        "resolved": true,
+        "spans": [
+          true,
+          true,
+          true
+        ],
+        "status": "pass",
+        "tiles": 3
+      },
+      "unresolved_checks": [],
+      "verdict": "screen passed",
+      "void": {
+        "est_cell_units": 0.2578125,
+        "est_mm": 5.15625,
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 2.56,
+        "metric": "bulk void/channel morphological opening (1% volume tolerance)",
+        "narrower_than_limit": 0.0,
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "resolved": true,
+        "status": "pass",
+        "tolerance": 0.01
+      },
+      "voxel": {
+        "cell_units": 0.015625,
+        "mm": 0.3125
+      },
+      "watertight": {
+        "cell": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 75640,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 0.21617304075603502,
+          "volume_rel_diff": -0.02964956171318416,
+          "voxel_volume_cell_units": 0.2227783203125,
+          "watertight": true
+        },
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 402368,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 5.8139561142732,
+          "volume_rel_diff": -0.03342610881530079,
+          "voxel_volume_cell_units": 6.0150146484375,
+          "watertight": true
+        }
+      }
+    },
+    "export_parity": {
+      "checked": true,
+      "parity_ok": true,
+      "mismatches": [],
+      "report_path": "exports/octet_688ee126_9adfd8/report.json",
+      "exported_contour_min_mm": 2.3300275894522238
+    },
+    "elapsed_s": 45.0
+  },
+  {
+    "case": "mount_ref_PA12",
+    "material": "PA12",
+    "cell_mm": 20.0,
+    "design": {
+      "kind": "octet",
+      "params": {
+        "r": 0.05913,
+        "R": 0.2
+      }
+    },
+    "resolution": 96,
+    "limit_mm": 0.8,
+    "limit_label": "default",
+    "screening": {
+      "cell_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "note": "one cell cut at its walls, as a single printed cell",
+        "spans": [
+          true,
+          true,
+          true
+        ]
+      },
+      "cell_size_mm": 20.0,
+      "checks": {
+        "connector": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "complete": true,
+      "connector": {
+        "connector_class": "round_oblique",
+        "control_error_voxels": 1.9,
+        "envelope_cell_units": [
+          0.07533173694181708,
+          0.12832605359939467
+        ],
+        "envelope_mm": [
+          1.5066347388363415,
+          2.5665210719878933
+        ],
+        "grids": [
+          64,
+          96
+        ],
+        "junction": {
+          "checked": true,
+          "connected": true,
+          "min_cell_units": 0.10262531507936475,
+          "min_mm": 2.052506301587295,
+          "no_necking": true
+        },
+        "measured_cell_units": {
+          "n64_p0": 0.09512340360848376,
+          "n64_p0.25": 0.09614454958063146,
+          "n96_p0": 0.1015625,
+          "n96_p0.25": 0.10209529054121176
+        },
+        "measured_mm": {
+          "n64_p0": 1.9024680721696752,
+          "n64_p0.25": 1.922890991612629,
+          "n96_p0": 2.03125,
+          "n96_p0.25": 2.041905810824235
+        },
+        "midpoint_cell_units": 0.10182889527060587,
+        "midpoint_mm": 2.0365779054121176,
+        "nominal_cell_units": 0.11826,
+        "nominal_mm": 2.3652,
+        "passed": true,
+        "phases": [
+          0.0,
+          0.25
+        ],
+        "printer_limit_mm": 0.8,
+        "reason": "envelope lower bound 1.5066 mm clears limit 0.8000 mm (junction connected, no necking=True)",
+        "resolved": true,
+        "span_connected": true,
+        "span_definition": "24 unique periodic octet struts (L=0.707107 a), free span [0.191059, 0.516048] a between junctions",
+        "span_length_cell_units": 0.3249882493145641,
+        "span_min_cell_units": 0.1015625,
+        "span_min_mm": 2.03125,
+        "status": "pass",
+        "uncertainty_cell_units": {
+          "control": 0.019791666666666666,
+          "grid": 0.006439096391516241,
+          "phase": 0.0002663952706058806,
+          "total": 0.026497158328788788
+        },
+        "uncertainty_mm": {
+          "control": 0.3958333333333333,
+          "grid": 0.12878192783032483,
+          "phase": 0.005327905412117612,
+          "total": 0.5299431665757758
+        }
+      },
+      "design": {
+        "kind": "octet",
+        "params": {
+          "R": 0.2,
+          "r": 0.05913
+        }
+      },
+      "disclaimer": "manufacturing screening only, NOT a printability claim: five independent checks (bulk solid opening, connector-span thickness with junction check, bulk void/channel opening, tiled connectivity and watertight surfaces) are required for a complete pass; missing or unresolved checks are not a pass; support, powder removal, residual stress, roughness and process parameters are not checked",
+      "exported_contour_connector": {
+        "connector_class": "round_oblique",
+        "n_stations_total": 744,
+        "note": "Measured directly on interior struts of the exported triangle surface (excluding struts clipped by single-cell walls); distinct from the binary voxel solid.",
+        "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+        "resolved": true,
+        "span_max_a": 0.1174731309387095,
+        "span_max_mm": 2.34946261877419,
+        "span_min_a": 0.11691302720168929,
+        "span_min_mm": 2.338260544033786,
+        "surface_method": "marching_cubes"
+      },
+      "failed_checks": [],
+      "min_feature": {
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 3.8400000000000007,
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "solid_est_cell_units": 0.099609375,
+        "solid_est_mm": 1.9921875,
+        "solid_thinner_than_limit": 0.0,
+        "tolerance": 0.01,
+        "void_est_cell_units": 0.21875,
+        "void_est_mm": 4.375,
+        "void_narrower_than_limit": 0.0,
+        "void_passed": true
+      },
+      "passed": true,
+      "removed_islands_fraction": -6.055107839598962e-16,
+      "resolution": 96,
+      "schema_version": "amm-screen/2",
+      "solid": {
+        "est_cell_units": 0.099609375,
+        "est_mm": 1.9921875,
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 3.8400000000000007,
+        "metric": "bulk morphological opening (1% volume tolerance)",
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "resolved": true,
+        "status": "pass",
+        "thinner_than_limit": 0.0,
+        "tolerance": 0.01
+      },
+      "status": "pass",
+      "tiled_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "passed": true,
+        "resolved": true,
+        "spans": [
+          true,
+          true,
+          true
+        ],
+        "status": "pass",
+        "tiles": 3
+      },
+      "unresolved_checks": [],
+      "verdict": "screen passed",
+      "void": {
+        "est_cell_units": 0.21875,
+        "est_mm": 4.375,
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 3.8400000000000007,
+        "metric": "bulk void/channel morphological opening (1% volume tolerance)",
+        "narrower_than_limit": 0.0,
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "resolved": true,
+        "status": "pass",
+        "tolerance": 0.01
+      },
+      "voxel": {
+        "cell_units": 0.010416666666666666,
+        "mm": 0.20833333333333331
+      },
+      "watertight": {
+        "cell": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 165976,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 0.216545255688292,
+          "volume_rel_diff": 0.0080894475955375,
+          "voxel_volume_cell_units": 0.21480758101851852,
+          "watertight": true
+        },
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 402368,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 5.8139561142732,
+          "volume_rel_diff": 0.002439983333180117,
+          "voxel_volume_cell_units": 5.7998046875,
+          "watertight": true
+        }
+      }
+    },
+    "export_parity": null,
+    "elapsed_s": 63.6
+  },
+  {
+    "case": "mount_ref_PA12",
+    "material": "PA12",
+    "cell_mm": 20.0,
+    "design": {
+      "kind": "octet",
+      "params": {
+        "r": 0.05913,
+        "R": 0.2
+      }
+    },
+    "resolution": 128,
+    "limit_mm": 0.8,
+    "limit_label": "default",
+    "screening": {
+      "cell_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "note": "one cell cut at its walls, as a single printed cell",
+        "spans": [
+          true,
+          true,
+          true
+        ]
+      },
+      "cell_size_mm": 20.0,
+      "checks": {
+        "connector": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "complete": true,
+      "connector": {
+        "connector_class": "round_oblique",
+        "control_error_voxels": 1.9,
+        "envelope_cell_units": [
+          0.08385745429981643,
+          0.12897558894185193
+        ],
+        "envelope_mm": [
+          1.6771490859963287,
+          2.5795117788370385
+        ],
+        "grids": [
+          96,
+          128
+        ],
+        "junction": {
+          "checked": true,
+          "connected": true,
+          "min_cell_units": 0.10798573604626271,
+          "min_mm": 2.1597147209252543,
+          "no_necking": true
+        },
+        "measured_cell_units": {
+          "n128_p0": 0.10784716947092596,
+          "n128_p0.25": 0.10498587377074238,
+          "n96_p0": 0.1015625,
+          "n96_p0.25": 0.10209529054121176
+        },
+        "measured_mm": {
+          "n128_p0": 2.1569433894185193,
+          "n128_p0.25": 2.0997174754148475,
+          "n96_p0": 2.03125,
+          "n96_p0.25": 2.041905810824235
+        },
+        "midpoint_cell_units": 0.10641652162083418,
+        "midpoint_mm": 2.1283304324166834,
+        "nominal_cell_units": 0.11826,
+        "nominal_mm": 2.3652,
+        "passed": true,
+        "phases": [
+          0.0,
+          0.25
+        ],
+        "printer_limit_mm": 0.8,
+        "reason": "envelope lower bound 1.6771 mm clears limit 0.8000 mm (junction connected, no necking=True)",
+        "resolved": true,
+        "span_connected": true,
+        "span_definition": "24 unique periodic octet struts (L=0.707107 a), free span [0.191059, 0.516048] a between junctions",
+        "span_length_cell_units": 0.3249882493145641,
+        "span_min_cell_units": 0.10498587377074238,
+        "span_min_mm": 2.0997174754148475,
+        "status": "pass",
+        "uncertainty_cell_units": {
+          "control": 0.01484375,
+          "grid": 0.006284669470925958,
+          "phase": 0.0014306478500917888,
+          "total": 0.022559067321017746
+        },
+        "uncertainty_mm": {
+          "control": 0.296875,
+          "grid": 0.12569338941851915,
+          "phase": 0.028612957001835776,
+          "total": 0.4511813464203549
+        }
+      },
+      "design": {
+        "kind": "octet",
+        "params": {
+          "R": 0.2,
+          "r": 0.05913
+        }
+      },
+      "disclaimer": "manufacturing screening only, NOT a printability claim: five independent checks (bulk solid opening, connector-span thickness with junction check, bulk void/channel opening, tiled connectivity and watertight surfaces) are required for a complete pass; missing or unresolved checks are not a pass; support, powder removal, residual stress, roughness and process parameters are not checked",
+      "exported_contour_connector": {
+        "connector_class": "round_oblique",
+        "n_stations_total": 996,
+        "note": "Measured directly on interior struts of the exported triangle surface (excluding struts clipped by single-cell walls); distinct from the binary voxel solid.",
+        "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+        "resolved": true,
+        "span_max_a": 0.11726320795431627,
+        "span_max_mm": 2.3452641590863257,
+        "span_min_a": 0.11697814595519229,
+        "span_min_mm": 2.339562919103846,
+        "surface_method": "marching_cubes"
+      },
+      "failed_checks": [],
+      "min_feature": {
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 5.12,
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "solid_est_cell_units": 0.10546875,
+        "solid_est_mm": 2.109375,
+        "solid_thinner_than_limit": 0.0,
+        "tolerance": 0.01,
+        "void_est_cell_units": 0.203125,
+        "void_est_mm": 4.0625,
+        "void_narrower_than_limit": 0.0,
+        "void_passed": true
+      },
+      "passed": true,
+      "removed_islands_fraction": 1.020693858765877e-15,
+      "resolution": 128,
+      "schema_version": "amm-screen/2",
+      "solid": {
+        "est_cell_units": 0.10546875,
+        "est_mm": 2.109375,
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 5.12,
+        "metric": "bulk morphological opening (1% volume tolerance)",
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "resolved": true,
+        "status": "pass",
+        "thinner_than_limit": 0.0,
+        "tolerance": 0.01
+      },
+      "status": "pass",
+      "tiled_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "passed": true,
+        "resolved": true,
+        "spans": [
+          true,
+          true,
+          true
+        ],
+        "status": "pass",
+        "tiles": 3
+      },
+      "unresolved_checks": [],
+      "verdict": "screen passed",
+      "void": {
+        "est_cell_units": 0.203125,
+        "est_mm": 4.0625,
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 5.12,
+        "metric": "bulk void/channel morphological opening (1% volume tolerance)",
+        "narrower_than_limit": 0.0,
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "resolved": true,
+        "status": "pass",
+        "tolerance": 0.01
+      },
+      "voxel": {
+        "cell_units": 0.0078125,
+        "mm": 0.15625
+      },
+      "watertight": {
+        "cell": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 298168,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 0.21685790088258797,
+          "volume_rel_diff": -0.004970987030645871,
+          "voxel_volume_cell_units": 0.2179412841796875,
+          "watertight": true
+        },
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 402368,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 5.8139561142732,
+          "volume_rel_diff": -0.011973758223299831,
+          "voxel_volume_cell_units": 5.8844146728515625,
+          "watertight": true
+        }
+      }
+    },
+    "export_parity": {
+      "checked": true,
+      "parity_ok": true,
+      "mismatches": [],
+      "report_path": "exports/octet_688ee126_9adfd8/report.json",
+      "exported_contour_min_mm": 2.339562919103846
+    },
+    "elapsed_s": 282.3
+  },
+  {
+    "case": "filter_PA12",
+    "material": "PA12",
+    "cell_mm": 10.0,
+    "design": {
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.356522,
+        "w": 0.108696
+      }
+    },
+    "resolution": 64,
+    "limit_mm": 0.8,
+    "limit_label": "default",
+    "screening": {
+      "cell_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "note": "one cell cut at its walls, as a single printed cell",
+        "spans": [
+          true,
+          true,
+          true
+        ]
+      },
+      "cell_size_mm": 10.0,
+      "checks": {
+        "connector": {
+          "passed": null,
+          "resolved": false,
+          "status": "unresolved"
+        },
+        "solid": {
+          "passed": false,
+          "resolved": true,
+          "status": "fail"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "complete": false,
+      "connector": {
+        "connector_class": "round_axis_aligned",
+        "control_error_voxels": 1.4,
+        "envelope_cell_units": [
+          0.06173219623414566,
+          0.11573235650004293
+        ],
+        "envelope_mm": [
+          0.6173219623414565,
+          1.1573235650004294
+        ],
+        "grids": [
+          48,
+          64
+        ],
+        "junction": {
+          "checked": true,
+          "connected": true,
+          "min_cell_units": 0.08838834764831845,
+          "min_mm": 0.8838834764831844,
+          "no_necking": true
+        },
+        "measured_cell_units": {
+          "n48_p0": 0.09316949906249124,
+          "n48_p0.25": 0.09047053406895651,
+          "n64_p0": 0.08838834764831845,
+          "n64_p0.25": 0.08907620508587015
+        },
+        "measured_mm": {
+          "n48_p0": 0.9316949906249123,
+          "n48_p0.25": 0.9047053406895651,
+          "n64_p0": 0.8838834764831844,
+          "n64_p0.25": 0.8907620508587015
+        },
+        "midpoint_cell_units": 0.0887322763670943,
+        "midpoint_mm": 0.887322763670943,
+        "nominal_cell_units": 0.108696,
+        "nominal_mm": 1.08696,
+        "passed": null,
+        "phases": [
+          0.0,
+          0.25
+        ],
+        "printer_limit_mm": 0.8,
+        "reason": "envelope [0.6173, 1.1573] mm straddles limit 0.8000 mm at grids (48, 64); raise resolution for a sharper check",
+        "resolved": false,
+        "span_connected": true,
+        "span_definition": "straight round ligaments along x,y,z from core intersection u=0.352355 to 0.647645 a",
+        "span_length_cell_units": 0.2952894739540213,
+        "span_min_cell_units": 0.08838834764831845,
+        "span_min_mm": 0.8838834764831844,
+        "status": "unresolved",
+        "uncertainty_cell_units": {
+          "control": 0.021875,
+          "grid": 0.004781151414172791,
+          "phase": 0.00034392871877585163,
+          "total": 0.02700008013294864
+        },
+        "uncertainty_mm": {
+          "control": 0.21875,
+          "grid": 0.04781151414172791,
+          "phase": 0.0034392871877585163,
+          "total": 0.2700008013294864
+        }
+      },
+      "design": {
+        "kind": "sphere_ligaments",
+        "params": {
+          "c": 0.356522,
+          "w": 0.108696
+        }
+      },
+      "disclaimer": "manufacturing screening only, NOT a printability claim: five independent checks (bulk solid opening, connector-span thickness with junction check, bulk void/channel opening, tiled connectivity and watertight surfaces) are required for a complete pass; missing or unresolved checks are not a pass; support, powder removal, residual stress, roughness and process parameters are not checked",
+      "exported_contour_connector": {
+        "connector_class": "round_axis_aligned",
+        "n_stations_total": 102,
+        "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid.",
+        "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+        "resolved": true,
+        "span_definition": "straight round ligaments along x,y,z from core intersection u=0.352355 to 0.647645 a (excluding single-cell wall caps within 1.25 h of walls)",
+        "span_max_a": 0.10897594683788425,
+        "span_max_mm": 1.0897594683788425,
+        "span_min_a": 0.10609326009702538,
+        "span_min_mm": 1.0609326009702538,
+        "surface_method": "marching_cubes"
+      },
+      "failed_checks": [
+        "solid"
+      ],
+      "min_feature": {
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 5.12,
+        "passed": false,
+        "printer_limit_mm": 0.8,
+        "solid_est_cell_units": 0.07421875,
+        "solid_est_mm": 0.7421875,
+        "solid_thinner_than_limit": 0.025648997357376024,
+        "tolerance": 0.01,
+        "void_est_cell_units": 0.41015625,
+        "void_est_mm": 4.1015625,
+        "void_narrower_than_limit": 0.0,
+        "void_passed": true
+      },
+      "passed": false,
+      "removed_islands_fraction": 1.4011441435325132e-16,
+      "resolution": 64,
+      "schema_version": "amm-screen/2",
+      "solid": {
+        "est_cell_units": 0.07421875,
+        "est_mm": 0.7421875,
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 5.12,
+        "metric": "bulk morphological opening (1% volume tolerance)",
+        "passed": false,
+        "printer_limit_mm": 0.8,
+        "resolved": true,
+        "status": "fail",
+        "thinner_than_limit": 0.025648997357376024,
+        "tolerance": 0.01
+      },
+      "status": "fail",
+      "tiled_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "passed": true,
+        "resolved": true,
+        "spans": [
+          true,
+          true,
+          true
+        ],
+        "status": "pass",
+        "tiles": 3
+      },
+      "unresolved_checks": [
+        "connector"
+      ],
+      "verdict": "screen failed (incomplete: connector unresolved)",
+      "void": {
+        "est_cell_units": 0.41015625,
+        "est_mm": 4.1015625,
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 5.12,
+        "metric": "bulk void/channel morphological opening (1% volume tolerance)",
+        "narrower_than_limit": 0.0,
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "resolved": true,
+        "status": "pass",
+        "tolerance": 0.01
+      },
+      "voxel": {
+        "cell_units": 0.015625,
+        "mm": 0.15625
+      },
+      "watertight": {
+        "cell": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 22364,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 0.19738547638373174,
+          "volume_rel_diff": 0.005429393773064172,
+          "voxel_volume_cell_units": 0.196319580078125,
+          "watertight": true
+        },
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 153036,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 5.312989112625955,
+          "volume_rel_diff": 0.0023318838772721966,
+          "voxel_volume_cell_units": 5.300628662109375,
+          "watertight": true
+        }
+      }
+    },
+    "export_parity": {
+      "checked": true,
+      "parity_ok": true,
+      "mismatches": [],
+      "report_path": "exports/sphere_ligaments_e5519f4f_5165ab/report.json",
+      "exported_contour_min_mm": 1.0609326009702538
+    },
+    "elapsed_s": 14.4
+  },
+  {
+    "case": "filter_PA12",
+    "material": "PA12",
+    "cell_mm": 10.0,
+    "design": {
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.356522,
+        "w": 0.108696
+      }
+    },
+    "resolution": 96,
+    "limit_mm": 0.8,
+    "limit_label": "default",
+    "screening": {
+      "cell_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "note": "one cell cut at its walls, as a single printed cell",
+        "spans": [
+          true,
+          true,
+          true
+        ]
+      },
+      "cell_size_mm": 10.0,
+      "checks": {
+        "connector": {
+          "passed": null,
+          "resolved": false,
+          "status": "unresolved"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "complete": false,
+      "connector": {
+        "connector_class": "round_axis_aligned",
+        "control_error_voxels": 1.4,
+        "envelope_cell_units": [
+          0.06570692779819827,
+          0.13452831901834822
+        ],
+        "envelope_mm": [
+          0.6570692779819827,
+          1.345283190183482
+        ],
+        "grids": [
+          64,
+          96
+        ],
+        "junction": {
+          "checked": true,
+          "connected": true,
+          "min_cell_units": 0.0960685801498798,
+          "min_mm": 0.960685801498798,
+          "no_necking": true
+        },
+        "measured_cell_units": {
+          "n64_p0": 0.08838834764831845,
+          "n64_p0.25": 0.08907620508587015,
+          "n96_p0": 0.10416666666666666,
+          "n96_p0.25": 0.0960685801498798
+        },
+        "measured_mm": {
+          "n64_p0": 0.8838834764831844,
+          "n64_p0.25": 0.8907620508587015,
+          "n96_p0": 1.0416666666666665,
+          "n96_p0.25": 0.960685801498798
+        },
+        "midpoint_cell_units": 0.10011762340827324,
+        "midpoint_mm": 1.0011762340827324,
+        "nominal_cell_units": 0.108696,
+        "nominal_mm": 1.08696,
+        "passed": null,
+        "phases": [
+          0.0,
+          0.25
+        ],
+        "printer_limit_mm": 0.8,
+        "reason": "envelope [0.6571, 1.3453] mm straddles limit 0.8000 mm at grids (64, 96); raise resolution for a sharper check",
+        "resolved": false,
+        "span_connected": true,
+        "span_definition": "straight round ligaments along x,y,z from core intersection u=0.352355 to 0.647645 a",
+        "span_length_cell_units": 0.2952894739540213,
+        "span_min_cell_units": 0.0960685801498798,
+        "span_min_mm": 0.960685801498798,
+        "status": "unresolved",
+        "uncertainty_cell_units": {
+          "control": 0.014583333333333332,
+          "grid": 0.01577831901834821,
+          "phase": 0.004049043258393427,
+          "total": 0.03441069561007497
+        },
+        "uncertainty_mm": {
+          "control": 0.14583333333333331,
+          "grid": 0.1577831901834821,
+          "phase": 0.04049043258393427,
+          "total": 0.3441069561007497
+        }
+      },
+      "design": {
+        "kind": "sphere_ligaments",
+        "params": {
+          "c": 0.356522,
+          "w": 0.108696
+        }
+      },
+      "disclaimer": "manufacturing screening only, NOT a printability claim: five independent checks (bulk solid opening, connector-span thickness with junction check, bulk void/channel opening, tiled connectivity and watertight surfaces) are required for a complete pass; missing or unresolved checks are not a pass; support, powder removal, residual stress, roughness and process parameters are not checked",
+      "exported_contour_connector": {
+        "connector_class": "round_axis_aligned",
+        "n_stations_total": 156,
+        "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid.",
+        "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+        "resolved": true,
+        "span_definition": "straight round ligaments along x,y,z from core intersection u=0.352355 to 0.647645 a (excluding single-cell wall caps within 1.25 h of walls)",
+        "span_max_a": 0.1087317932217714,
+        "span_max_mm": 1.087317932217714,
+        "span_min_a": 0.1061092772950965,
+        "span_min_mm": 1.061092772950965,
+        "surface_method": "marching_cubes"
+      },
+      "failed_checks": [],
+      "min_feature": {
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 7.6800000000000015,
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "solid_est_cell_units": 0.09375,
+        "solid_est_mm": 0.9375,
+        "solid_thinner_than_limit": 0.0,
+        "tolerance": 0.01,
+        "void_est_cell_units": 0.4140625,
+        "void_est_mm": 4.140625,
+        "void_narrower_than_limit": 0.0,
+        "void_passed": true
+      },
+      "passed": false,
+      "removed_islands_fraction": -8.310031901130578e-16,
+      "resolution": 96,
+      "schema_version": "amm-screen/2",
+      "solid": {
+        "est_cell_units": 0.09375,
+        "est_mm": 0.9375,
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 7.6800000000000015,
+        "metric": "bulk morphological opening (1% volume tolerance)",
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "resolved": true,
+        "status": "pass",
+        "thinner_than_limit": 0.0,
+        "tolerance": 0.01
+      },
+      "status": "unresolved",
+      "tiled_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "passed": true,
+        "resolved": true,
+        "spans": [
+          true,
+          true,
+          true
+        ],
+        "status": "pass",
+        "tiles": 3
+      },
+      "unresolved_checks": [
+        "connector"
+      ],
+      "verdict": "screen incomplete (connector unresolved)",
+      "void": {
+        "est_cell_units": 0.4140625,
+        "est_mm": 4.140625,
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 7.6800000000000015,
+        "metric": "bulk void/channel morphological opening (1% volume tolerance)",
+        "narrower_than_limit": 0.0,
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "resolved": true,
+        "status": "pass",
+        "tolerance": 0.01
+      },
+      "voxel": {
+        "cell_units": 0.010416666666666666,
+        "mm": 0.10416666666666666
+      },
+      "watertight": {
+        "cell": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 50876,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 0.19775223147097357,
+          "volume_rel_diff": -0.0021529049213894207,
+          "voxel_volume_cell_units": 0.1981788917824074,
+          "watertight": true
+        },
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 153036,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 5.312989112625955,
+          "volume_rel_diff": -0.00707198041173926,
+          "voxel_volume_cell_units": 5.350830078125,
+          "watertight": true
+        }
+      }
+    },
+    "export_parity": null,
+    "elapsed_s": 24.6
+  },
+  {
+    "case": "filter_PA12",
+    "material": "PA12",
+    "cell_mm": 10.0,
+    "design": {
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.356522,
+        "w": 0.108696
+      }
+    },
+    "resolution": 128,
+    "limit_mm": 0.8,
+    "limit_label": "default",
+    "screening": {
+      "cell_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "note": "one cell cut at its walls, as a single printed cell",
+        "spans": [
+          true,
+          true,
+          true
+        ]
+      },
+      "cell_size_mm": 10.0,
+      "checks": {
+        "connector": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "complete": true,
+      "connector": {
+        "connector_class": "round_axis_aligned",
+        "control_error_voxels": 1.4,
+        "envelope_cell_units": [
+          0.08253818709385707,
+          0.11587321466126388
+        ],
+        "envelope_mm": [
+          0.8253818709385707,
+          1.1587321466126388
+        ],
+        "grids": [
+          96,
+          128
+        ],
+        "junction": {
+          "checked": true,
+          "connected": true,
+          "min_cell_units": 0.09882117688026186,
+          "min_mm": 0.9882117688026186,
+          "no_necking": true
+        },
+        "measured_cell_units": {
+          "n128_p0": 0.09882117688026186,
+          "n128_p0.25": 0.09959022487485908,
+          "n96_p0": 0.10416666666666666,
+          "n96_p0.25": 0.0960685801498798
+        },
+        "measured_mm": {
+          "n128_p0": 0.9882117688026186,
+          "n128_p0.25": 0.9959022487485908,
+          "n96_p0": 1.0416666666666665,
+          "n96_p0.25": 0.960685801498798
+        },
+        "midpoint_cell_units": 0.09920570087756048,
+        "midpoint_mm": 0.9920570087756048,
+        "nominal_cell_units": 0.108696,
+        "nominal_mm": 1.08696,
+        "passed": true,
+        "phases": [
+          0.0,
+          0.25
+        ],
+        "printer_limit_mm": 0.8,
+        "reason": "envelope lower bound 0.8254 mm clears limit 0.8000 mm (junction connected, no necking=True)",
+        "resolved": true,
+        "span_connected": true,
+        "span_definition": "straight round ligaments along x,y,z from core intersection u=0.352355 to 0.647645 a",
+        "span_length_cell_units": 0.2952894739540213,
+        "span_min_cell_units": 0.09882117688026186,
+        "span_min_mm": 0.9882117688026186,
+        "status": "pass",
+        "uncertainty_cell_units": {
+          "control": 0.0109375,
+          "grid": 0.005345489786404797,
+          "phase": 0.0003845239972986095,
+          "total": 0.016667513783703406
+        },
+        "uncertainty_mm": {
+          "control": 0.109375,
+          "grid": 0.05345489786404797,
+          "phase": 0.0038452399729860948,
+          "total": 0.16667513783703405
+        }
+      },
+      "design": {
+        "kind": "sphere_ligaments",
+        "params": {
+          "c": 0.356522,
+          "w": 0.108696
+        }
+      },
+      "disclaimer": "manufacturing screening only, NOT a printability claim: five independent checks (bulk solid opening, connector-span thickness with junction check, bulk void/channel opening, tiled connectivity and watertight surfaces) are required for a complete pass; missing or unresolved checks are not a pass; support, powder removal, residual stress, roughness and process parameters are not checked",
+      "exported_contour_connector": {
+        "connector_class": "round_axis_aligned",
+        "n_stations_total": 216,
+        "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid.",
+        "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+        "resolved": true,
+        "span_definition": "straight round ligaments along x,y,z from core intersection u=0.352355 to 0.647645 a (excluding single-cell wall caps within 1.25 h of walls)",
+        "span_max_a": 0.1079291021250525,
+        "span_max_mm": 1.079291021250525,
+        "span_min_a": 0.10758921819824631,
+        "span_min_mm": 1.0758921819824632,
+        "surface_method": "marching_cubes"
+      },
+      "failed_checks": [],
+      "min_feature": {
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 10.24,
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "solid_est_cell_units": 0.091796875,
+        "solid_est_mm": 0.91796875,
+        "solid_thinner_than_limit": 0.0,
+        "tolerance": 0.01,
+        "void_est_cell_units": 0.41015625,
+        "void_est_mm": 4.1015625,
+        "void_narrower_than_limit": 5.7061612275810525e-05,
+        "void_passed": true
+      },
+      "passed": true,
+      "removed_islands_fraction": 1.5421993082619452e-15,
+      "resolution": 128,
+      "schema_version": "amm-screen/2",
+      "solid": {
+        "est_cell_units": 0.091796875,
+        "est_mm": 0.91796875,
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 10.24,
+        "metric": "bulk morphological opening (1% volume tolerance)",
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "resolved": true,
+        "status": "pass",
+        "thinner_than_limit": 0.0,
+        "tolerance": 0.01
+      },
+      "status": "pass",
+      "tiled_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "passed": true,
+        "resolved": true,
+        "spans": [
+          true,
+          true,
+          true
+        ],
+        "status": "pass",
+        "tiles": 3
+      },
+      "unresolved_checks": [],
+      "verdict": "screen passed",
+      "void": {
+        "est_cell_units": 0.41015625,
+        "est_mm": 4.1015625,
+        "limit_source": "typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 10.24,
+        "metric": "bulk void/channel morphological opening (1% volume tolerance)",
+        "narrower_than_limit": 5.7061612275810525e-05,
+        "passed": true,
+        "printer_limit_mm": 0.8,
+        "resolved": true,
+        "status": "pass",
+        "tolerance": 0.01
+      },
+      "voxel": {
+        "cell_units": 0.0078125,
+        "mm": 0.078125
+      },
+      "watertight": {
+        "cell": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 91004,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 0.19788330294378775,
+          "volume_rel_diff": 0.0005578275030629146,
+          "voxel_volume_cell_units": 0.19777297973632812,
+          "watertight": true
+        },
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 153036,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 5.312989112625955,
+          "volume_rel_diff": -0.005034080974830045,
+          "voxel_volume_cell_units": 5.339870452880859,
+          "watertight": true
+        }
+      }
+    },
+    "export_parity": {
+      "checked": true,
+      "parity_ok": true,
+      "mismatches": [],
+      "report_path": "exports/sphere_ligaments_e5519f4f_5165ab/report.json",
+      "exported_contour_min_mm": 1.0758921819824632
+    },
+    "elapsed_s": 120.9
+  },
+  {
+    "case": "filter_316L",
+    "material": "316L",
+    "cell_mm": 10.0,
+    "design": {
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.786957,
+        "w": 0.06
+      }
+    },
+    "resolution": 64,
+    "limit_mm": 0.3,
+    "limit_label": "default",
+    "screening": {
+      "cell_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "note": "one cell cut at its walls, as a single printed cell",
+        "spans": [
+          true,
+          true,
+          true
+        ]
+      },
+      "cell_size_mm": 10.0,
+      "checks": {
+        "connector": {
+          "passed": null,
+          "resolved": false,
+          "status": "unresolved"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "complete": false,
+      "connector": {
+        "connector_class": "square_axis_aligned",
+        "control_error_voxels": 1.0,
+        "envelope_cell_units": [
+          0.026041666666666664,
+          0.09895833333333334
+        ],
+        "envelope_mm": [
+          0.26041666666666663,
+          0.9895833333333335
+        ],
+        "grids": [
+          48,
+          64
+        ],
+        "junction": {
+          "checked": true,
+          "connected": true,
+          "min_cell_units": 0.0625,
+          "min_mm": 0.625,
+          "no_necking": true
+        },
+        "measured_cell_units": {
+          "n48_p0": 0.041666666666666664,
+          "n48_p0.25": 0.0625,
+          "n64_p0": 0.0625,
+          "n64_p0.25": 0.0625
+        },
+        "measured_mm": {
+          "n48_p0": 0.41666666666666663,
+          "n48_p0.25": 0.625,
+          "n64_p0": 0.625,
+          "n64_p0.25": 0.625
+        },
+        "midpoint_cell_units": 0.0625,
+        "midpoint_mm": 0.625,
+        "nominal_cell_units": 0.06,
+        "nominal_mm": 0.6,
+        "passed": null,
+        "phases": [
+          0.0,
+          0.25
+        ],
+        "printer_limit_mm": 0.3,
+        "reason": "envelope [0.2604, 0.9896] mm straddles limit 0.3000 mm at grids (48, 64); raise resolution for a sharper check",
+        "resolved": false,
+        "span_connected": true,
+        "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a",
+        "span_length_cell_units": 0.21304299999999998,
+        "span_min_cell_units": 0.0625,
+        "span_min_mm": 0.625,
+        "status": "unresolved",
+        "uncertainty_cell_units": {
+          "control": 0.015625,
+          "grid": 0.020833333333333336,
+          "phase": 0.0,
+          "total": 0.036458333333333336
+        },
+        "uncertainty_mm": {
+          "control": 0.15625,
+          "grid": 0.20833333333333337,
+          "phase": 0.0,
+          "total": 0.36458333333333337
+        }
+      },
+      "design": {
+        "kind": "cube_bars",
+        "params": {
+          "c": 0.786957,
+          "w": 0.06
+        }
+      },
+      "disclaimer": "manufacturing screening only, NOT a printability claim: five independent checks (bulk solid opening, connector-span thickness with junction check, bulk void/channel opening, tiled connectivity and watertight surfaces) are required for a complete pass; missing or unresolved checks are not a pass; support, powder removal, residual stress, roughness and process parameters are not checked",
+      "exported_contour_connector": {
+        "connector_class": "square_axis_aligned",
+        "n_stations_total": 72,
+        "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid.",
+        "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+        "resolved": true,
+        "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a (excluding single-cell wall caps within 1.25 h of walls)",
+        "span_max_a": 0.06286706459065605,
+        "span_max_mm": 0.6286706459065605,
+        "span_min_a": 0.06114125200000009,
+        "span_min_mm": 0.6114125200000009,
+        "surface_method": "marching_cubes"
+      },
+      "failed_checks": [],
+      "min_feature": {
+        "limit_source": "typical minimum feature of 316L by LPBF (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 1.92,
+        "note": "printer limit below two voxels at this resolution: raise `resolution` for a sharper check",
+        "passed": true,
+        "printer_limit_mm": 0.3,
+        "solid_est_cell_units": 0.140625,
+        "solid_est_mm": 1.40625,
+        "solid_thinner_than_limit": 0.0,
+        "tolerance": 0.01,
+        "void_est_cell_units": 0.203125,
+        "void_est_mm": 2.03125,
+        "void_narrower_than_limit": 0.0,
+        "void_passed": true
+      },
+      "passed": false,
+      "removed_islands_fraction": 1.1334511060349114e-16,
+      "resolution": 64,
+      "schema_version": "amm-screen/2",
+      "solid": {
+        "est_cell_units": 0.140625,
+        "est_mm": 1.40625,
+        "limit_source": "typical minimum feature of 316L by LPBF (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 1.92,
+        "metric": "bulk morphological opening (1% volume tolerance)",
+        "note": "printer limit below two voxels at this resolution: raise `resolution` for a sharper check",
+        "passed": true,
+        "printer_limit_mm": 0.3,
+        "resolved": true,
+        "status": "pass",
+        "thinner_than_limit": 0.0,
+        "tolerance": 0.01
+      },
+      "status": "unresolved",
+      "tiled_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "passed": true,
+        "resolved": true,
+        "spans": [
+          true,
+          true,
+          true
+        ],
+        "status": "pass",
+        "tiles": 3
+      },
+      "unresolved_checks": [
+        "connector"
+      ],
+      "verdict": "screen incomplete (connector unresolved)",
+      "void": {
+        "est_cell_units": 0.203125,
+        "est_mm": 2.03125,
+        "limit_source": "typical minimum feature of 316L by LPBF (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 1.92,
+        "metric": "bulk void/channel morphological opening (1% volume tolerance)",
+        "narrower_than_limit": 0.0,
+        "note": "printer limit below two voxels at this resolution: raise `resolution` for a sharper check",
+        "passed": true,
+        "printer_limit_mm": 0.3,
+        "resolved": true,
+        "status": "pass",
+        "tolerance": 0.01
+      },
+      "voxel": {
+        "cell_units": 0.015625,
+        "mm": 0.15625
+      },
+      "watertight": {
+        "cell": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 31340,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 0.4851936578631691,
+          "volume_rel_diff": 0.012083886998556548,
+          "voxel_volume_cell_units": 0.479400634765625,
+          "watertight": true
+        },
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 226044,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 13.434220789697306,
+          "volume_rel_diff": 0.03788709665561223,
+          "voxel_volume_cell_units": 12.943817138671875,
+          "watertight": true
+        }
+      }
+    },
+    "export_parity": {
+      "checked": true,
+      "parity_ok": true,
+      "mismatches": [],
+      "report_path": "exports/cube_bars_f1d00ed0_aa0394/report.json",
+      "exported_contour_min_mm": 0.6114125200000009
+    },
+    "elapsed_s": 13.5
+  },
+  {
+    "case": "filter_316L",
+    "material": "316L",
+    "cell_mm": 10.0,
+    "design": {
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.786957,
+        "w": 0.06
+      }
+    },
+    "resolution": 96,
+    "limit_mm": 0.3,
+    "limit_label": "default",
+    "screening": {
+      "cell_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "note": "one cell cut at its walls, as a single printed cell",
+        "spans": [
+          true,
+          true,
+          true
+        ]
+      },
+      "cell_size_mm": 10.0,
+      "checks": {
+        "connector": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "complete": true,
+      "connector": {
+        "connector_class": "square_axis_aligned",
+        "control_error_voxels": 1.0,
+        "envelope_cell_units": [
+          0.052083333333333336,
+          0.07291666666666667
+        ],
+        "envelope_mm": [
+          0.5208333333333334,
+          0.7291666666666667
+        ],
+        "grids": [
+          64,
+          96
+        ],
+        "junction": {
+          "checked": true,
+          "connected": true,
+          "min_cell_units": 0.0625,
+          "min_mm": 0.625,
+          "no_necking": true
+        },
+        "measured_cell_units": {
+          "n64_p0": 0.0625,
+          "n64_p0.25": 0.0625,
+          "n96_p0": 0.0625,
+          "n96_p0.25": 0.0625
+        },
+        "measured_mm": {
+          "n64_p0": 0.625,
+          "n64_p0.25": 0.625,
+          "n96_p0": 0.625,
+          "n96_p0.25": 0.625
+        },
+        "midpoint_cell_units": 0.0625,
+        "midpoint_mm": 0.625,
+        "nominal_cell_units": 0.06,
+        "nominal_mm": 0.6,
+        "passed": true,
+        "phases": [
+          0.0,
+          0.25
+        ],
+        "printer_limit_mm": 0.3,
+        "reason": "envelope lower bound 0.5208 mm clears limit 0.3000 mm (junction connected, no necking=True)",
+        "resolved": true,
+        "span_connected": true,
+        "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a",
+        "span_length_cell_units": 0.21304299999999998,
+        "span_min_cell_units": 0.0625,
+        "span_min_mm": 0.625,
+        "status": "pass",
+        "uncertainty_cell_units": {
+          "control": 0.010416666666666666,
+          "grid": 0.0,
+          "phase": 0.0,
+          "total": 0.010416666666666666
+        },
+        "uncertainty_mm": {
+          "control": 0.10416666666666666,
+          "grid": 0.0,
+          "phase": 0.0,
+          "total": 0.10416666666666666
+        }
+      },
+      "design": {
+        "kind": "cube_bars",
+        "params": {
+          "c": 0.786957,
+          "w": 0.06
+        }
+      },
+      "disclaimer": "manufacturing screening only, NOT a printability claim: five independent checks (bulk solid opening, connector-span thickness with junction check, bulk void/channel opening, tiled connectivity and watertight surfaces) are required for a complete pass; missing or unresolved checks are not a pass; support, powder removal, residual stress, roughness and process parameters are not checked",
+      "exported_contour_connector": {
+        "connector_class": "square_axis_aligned",
+        "n_stations_total": 108,
+        "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid.",
+        "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+        "resolved": true,
+        "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a (excluding single-cell wall caps within 1.25 h of walls)",
+        "span_max_a": 0.0653013215350613,
+        "span_max_mm": 0.653013215350613,
+        "span_min_a": 0.061079621999999945,
+        "span_min_mm": 0.6107962199999994,
+        "surface_method": "marching_cubes"
+      },
+      "failed_checks": [],
+      "min_feature": {
+        "limit_source": "typical minimum feature of 316L by LPBF (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 2.8800000000000003,
+        "passed": true,
+        "printer_limit_mm": 0.3,
+        "solid_est_cell_units": 0.09375,
+        "solid_est_mm": 0.9375,
+        "solid_thinner_than_limit": 0.0,
+        "tolerance": 0.01,
+        "void_est_cell_units": 0.19921875,
+        "void_est_mm": 1.9921875,
+        "void_narrower_than_limit": 0.0,
+        "void_passed": true
+      },
+      "passed": true,
+      "removed_islands_fraction": 8.055622211197828e-16,
+      "resolution": 96,
+      "schema_version": "amm-screen/2",
+      "solid": {
+        "est_cell_units": 0.09375,
+        "est_mm": 0.9375,
+        "limit_source": "typical minimum feature of 316L by LPBF (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 2.8800000000000003,
+        "metric": "bulk morphological opening (1% volume tolerance)",
+        "passed": true,
+        "printer_limit_mm": 0.3,
+        "resolved": true,
+        "status": "pass",
+        "thinner_than_limit": 0.0,
+        "tolerance": 0.01
+      },
+      "status": "pass",
+      "tiled_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "passed": true,
+        "resolved": true,
+        "spans": [
+          true,
+          true,
+          true
+        ],
+        "status": "pass",
+        "tiles": 3
+      },
+      "unresolved_checks": [],
+      "verdict": "screen passed",
+      "void": {
+        "est_cell_units": 0.19921875,
+        "est_mm": 1.9921875,
+        "limit_source": "typical minimum feature of 316L by LPBF (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 2.8800000000000003,
+        "metric": "bulk void/channel morphological opening (1% volume tolerance)",
+        "narrower_than_limit": 0.0,
+        "passed": true,
+        "printer_limit_mm": 0.3,
+        "resolved": true,
+        "status": "pass",
+        "tolerance": 0.01
+      },
+      "voxel": {
+        "cell_units": 0.010416666666666666,
+        "mm": 0.10416666666666666
+      },
+      "watertight": {
+        "cell": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 72188,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 0.4928944811096143,
+          "volume_rel_diff": -0.011457936693002324,
+          "voxel_volume_cell_units": 0.49860749421296297,
+          "watertight": true
+        },
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 226044,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 13.434220789697306,
+          "volume_rel_diff": -0.0020933525334560343,
+          "voxel_volume_cell_units": 13.46240234375,
+          "watertight": true
+        }
+      }
+    },
+    "export_parity": null,
+    "elapsed_s": 22.8
+  },
+  {
+    "case": "filter_316L",
+    "material": "316L",
+    "cell_mm": 10.0,
+    "design": {
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.786957,
+        "w": 0.06
+      }
+    },
+    "resolution": 128,
+    "limit_mm": 0.3,
+    "limit_label": "default",
+    "screening": {
+      "cell_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "note": "one cell cut at its walls, as a single printed cell",
+        "spans": [
+          true,
+          true,
+          true
+        ]
+      },
+      "cell_size_mm": 10.0,
+      "checks": {
+        "connector": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "complete": true,
+      "connector": {
+        "connector_class": "square_axis_aligned",
+        "control_error_voxels": 1.0,
+        "envelope_cell_units": [
+          0.0546875,
+          0.0703125
+        ],
+        "envelope_mm": [
+          0.546875,
+          0.703125
+        ],
+        "grids": [
+          96,
+          128
+        ],
+        "junction": {
+          "checked": true,
+          "connected": true,
+          "min_cell_units": 0.0625,
+          "min_mm": 0.625,
+          "no_necking": true
+        },
+        "measured_cell_units": {
+          "n128_p0": 0.0625,
+          "n128_p0.25": 0.0625,
+          "n96_p0": 0.0625,
+          "n96_p0.25": 0.0625
+        },
+        "measured_mm": {
+          "n128_p0": 0.625,
+          "n128_p0.25": 0.625,
+          "n96_p0": 0.625,
+          "n96_p0.25": 0.625
+        },
+        "midpoint_cell_units": 0.0625,
+        "midpoint_mm": 0.625,
+        "nominal_cell_units": 0.06,
+        "nominal_mm": 0.6,
+        "passed": true,
+        "phases": [
+          0.0,
+          0.25
+        ],
+        "printer_limit_mm": 0.3,
+        "reason": "envelope lower bound 0.5469 mm clears limit 0.3000 mm (junction connected, no necking=True)",
+        "resolved": true,
+        "span_connected": true,
+        "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a",
+        "span_length_cell_units": 0.21304299999999998,
+        "span_min_cell_units": 0.0625,
+        "span_min_mm": 0.625,
+        "status": "pass",
+        "uncertainty_cell_units": {
+          "control": 0.0078125,
+          "grid": 0.0,
+          "phase": 0.0,
+          "total": 0.0078125
+        },
+        "uncertainty_mm": {
+          "control": 0.078125,
+          "grid": 0.0,
+          "phase": 0.0,
+          "total": 0.078125
+        }
+      },
+      "design": {
+        "kind": "cube_bars",
+        "params": {
+          "c": 0.786957,
+          "w": 0.06
+        }
+      },
+      "disclaimer": "manufacturing screening only, NOT a printability claim: five independent checks (bulk solid opening, connector-span thickness with junction check, bulk void/channel opening, tiled connectivity and watertight surfaces) are required for a complete pass; missing or unresolved checks are not a pass; support, powder removal, residual stress, roughness and process parameters are not checked",
+      "exported_contour_connector": {
+        "connector_class": "square_axis_aligned",
+        "n_stations_total": 150,
+        "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid.",
+        "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+        "resolved": true,
+        "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a (excluding single-cell wall caps within 1.25 h of walls)",
+        "span_max_a": 0.06414087982796796,
+        "span_max_mm": 0.6414087982796796,
+        "span_min_a": 0.06101188000000002,
+        "span_min_mm": 0.6101188000000002,
+        "surface_method": "marching_cubes"
+      },
+      "failed_checks": [],
+      "min_feature": {
+        "limit_source": "typical minimum feature of 316L by LPBF (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 3.84,
+        "passed": true,
+        "printer_limit_mm": 0.3,
+        "solid_est_cell_units": 0.1015625,
+        "solid_est_mm": 1.015625,
+        "solid_thinner_than_limit": 7.957221974663753e-06,
+        "tolerance": 0.01,
+        "void_est_cell_units": 0.2109375,
+        "void_est_mm": 2.109375,
+        "void_narrower_than_limit": 0.0,
+        "void_passed": true
+      },
+      "passed": true,
+      "removed_islands_fraction": 1.8133188508413224e-15,
+      "resolution": 128,
+      "schema_version": "amm-screen/2",
+      "solid": {
+        "est_cell_units": 0.1015625,
+        "est_mm": 1.015625,
+        "limit_source": "typical minimum feature of 316L by LPBF (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 3.84,
+        "metric": "bulk morphological opening (1% volume tolerance)",
+        "passed": true,
+        "printer_limit_mm": 0.3,
+        "resolved": true,
+        "status": "pass",
+        "thinner_than_limit": 7.957221974663753e-06,
+        "tolerance": 0.01
+      },
+      "status": "pass",
+      "tiled_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "passed": true,
+        "resolved": true,
+        "spans": [
+          true,
+          true,
+          true
+        ],
+        "status": "pass",
+        "tiles": 3
+      },
+      "unresolved_checks": [],
+      "verdict": "screen passed",
+      "void": {
+        "est_cell_units": 0.2109375,
+        "est_mm": 2.109375,
+        "limit_source": "typical minimum feature of 316L by LPBF (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+        "limit_voxels": 3.84,
+        "metric": "bulk void/channel morphological opening (1% volume tolerance)",
+        "narrower_than_limit": 0.0,
+        "passed": true,
+        "printer_limit_mm": 0.3,
+        "resolved": true,
+        "status": "pass",
+        "tolerance": 0.01
+      },
+      "voxel": {
+        "cell_units": 0.0078125,
+        "mm": 0.078125
+      },
+      "watertight": {
+        "cell": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 125372,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 0.48734289503194356,
+          "volume_rel_diff": 0.01656706247416936,
+          "voxel_volume_cell_units": 0.479400634765625,
+          "watertight": true
+        },
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 226044,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 13.434220789697306,
+          "volume_rel_diff": 0.03788709665561223,
+          "voxel_volume_cell_units": 12.943817138671875,
+          "watertight": true
+        }
+      }
+    },
+    "export_parity": {
+      "checked": true,
+      "parity_ok": true,
+      "mismatches": [],
+      "report_path": "exports/cube_bars_f1d00ed0_aa0394/report.json",
+      "exported_contour_min_mm": 0.6101188000000002
+    },
+    "elapsed_s": 109.7
+  },
+  {
+    "case": "filter_316L",
+    "material": "316L",
+    "cell_mm": 10.0,
+    "design": {
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.786957,
+        "w": 0.06
+      }
+    },
+    "resolution": 64,
+    "limit_mm": 0.5,
+    "limit_label": "0.5mm",
+    "screening": {
+      "cell_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "note": "one cell cut at its walls, as a single printed cell",
+        "spans": [
+          true,
+          true,
+          true
+        ]
+      },
+      "cell_size_mm": 10.0,
+      "checks": {
+        "connector": {
+          "passed": null,
+          "resolved": false,
+          "status": "unresolved"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "complete": false,
+      "connector": {
+        "connector_class": "square_axis_aligned",
+        "control_error_voxels": 1.0,
+        "envelope_cell_units": [
+          0.026041666666666664,
+          0.09895833333333334
+        ],
+        "envelope_mm": [
+          0.26041666666666663,
+          0.9895833333333335
+        ],
+        "grids": [
+          48,
+          64
+        ],
+        "junction": {
+          "checked": true,
+          "connected": true,
+          "min_cell_units": 0.0625,
+          "min_mm": 0.625,
+          "no_necking": true
+        },
+        "measured_cell_units": {
+          "n48_p0": 0.041666666666666664,
+          "n48_p0.25": 0.0625,
+          "n64_p0": 0.0625,
+          "n64_p0.25": 0.0625
+        },
+        "measured_mm": {
+          "n48_p0": 0.41666666666666663,
+          "n48_p0.25": 0.625,
+          "n64_p0": 0.625,
+          "n64_p0.25": 0.625
+        },
+        "midpoint_cell_units": 0.0625,
+        "midpoint_mm": 0.625,
+        "nominal_cell_units": 0.06,
+        "nominal_mm": 0.6,
+        "passed": null,
+        "phases": [
+          0.0,
+          0.25
+        ],
+        "printer_limit_mm": 0.5,
+        "reason": "envelope [0.2604, 0.9896] mm straddles limit 0.5000 mm at grids (48, 64); raise resolution for a sharper check",
+        "resolved": false,
+        "span_connected": true,
+        "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a",
+        "span_length_cell_units": 0.21304299999999998,
+        "span_min_cell_units": 0.0625,
+        "span_min_mm": 0.625,
+        "status": "unresolved",
+        "uncertainty_cell_units": {
+          "control": 0.015625,
+          "grid": 0.020833333333333336,
+          "phase": 0.0,
+          "total": 0.036458333333333336
+        },
+        "uncertainty_mm": {
+          "control": 0.15625,
+          "grid": 0.20833333333333337,
+          "phase": 0.0,
+          "total": 0.36458333333333337
+        }
+      },
+      "design": {
+        "kind": "cube_bars",
+        "params": {
+          "c": 0.786957,
+          "w": 0.06
+        }
+      },
+      "disclaimer": "manufacturing screening only, NOT a printability claim: five independent checks (bulk solid opening, connector-span thickness with junction check, bulk void/channel opening, tiled connectivity and watertight surfaces) are required for a complete pass; missing or unresolved checks are not a pass; support, powder removal, residual stress, roughness and process parameters are not checked",
+      "exported_contour_connector": {
+        "connector_class": "square_axis_aligned",
+        "n_stations_total": 72,
+        "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid.",
+        "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+        "resolved": true,
+        "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a (excluding single-cell wall caps within 1.25 h of walls)",
+        "span_max_a": 0.06286706459065605,
+        "span_max_mm": 0.6286706459065605,
+        "span_min_a": 0.06114125200000009,
+        "span_min_mm": 0.6114125200000009,
+        "surface_method": "marching_cubes"
+      },
+      "failed_checks": [],
+      "min_feature": {
+        "limit_source": "stated in the call",
+        "limit_voxels": 3.2,
+        "passed": true,
+        "printer_limit_mm": 0.5,
+        "solid_est_cell_units": 0.140625,
+        "solid_est_mm": 1.40625,
+        "solid_thinner_than_limit": 0.0036921509962442034,
+        "tolerance": 0.01,
+        "void_est_cell_units": 0.203125,
+        "void_est_mm": 2.03125,
+        "void_narrower_than_limit": 0.0,
+        "void_passed": true
+      },
+      "passed": false,
+      "removed_islands_fraction": 1.1334511060349114e-16,
+      "resolution": 64,
+      "schema_version": "amm-screen/2",
+      "solid": {
+        "est_cell_units": 0.140625,
+        "est_mm": 1.40625,
+        "limit_source": "stated in the call",
+        "limit_voxels": 3.2,
+        "metric": "bulk morphological opening (1% volume tolerance)",
+        "passed": true,
+        "printer_limit_mm": 0.5,
+        "resolved": true,
+        "status": "pass",
+        "thinner_than_limit": 0.0036921509962442034,
+        "tolerance": 0.01
+      },
+      "status": "unresolved",
+      "tiled_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "passed": true,
+        "resolved": true,
+        "spans": [
+          true,
+          true,
+          true
+        ],
+        "status": "pass",
+        "tiles": 3
+      },
+      "unresolved_checks": [
+        "connector"
+      ],
+      "verdict": "screen incomplete (connector unresolved)",
+      "void": {
+        "est_cell_units": 0.203125,
+        "est_mm": 2.03125,
+        "limit_source": "stated in the call",
+        "limit_voxels": 3.2,
+        "metric": "bulk void/channel morphological opening (1% volume tolerance)",
+        "narrower_than_limit": 0.0,
+        "passed": true,
+        "printer_limit_mm": 0.5,
+        "resolved": true,
+        "status": "pass",
+        "tolerance": 0.01
+      },
+      "voxel": {
+        "cell_units": 0.015625,
+        "mm": 0.15625
+      },
+      "watertight": {
+        "cell": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 31340,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 0.4851936578631691,
+          "volume_rel_diff": 0.012083886998556548,
+          "voxel_volume_cell_units": 0.479400634765625,
+          "watertight": true
+        },
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 226044,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 13.434220789697306,
+          "volume_rel_diff": 0.03788709665561223,
+          "voxel_volume_cell_units": 12.943817138671875,
+          "watertight": true
+        }
+      }
+    },
+    "export_parity": {
+      "checked": true,
+      "parity_ok": true,
+      "mismatches": [],
+      "report_path": "exports/cube_bars_f1d00ed0_aa0394/report.json",
+      "exported_contour_min_mm": 0.6114125200000009
+    },
+    "elapsed_s": 13.4
+  },
+  {
+    "case": "filter_316L",
+    "material": "316L",
+    "cell_mm": 10.0,
+    "design": {
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.786957,
+        "w": 0.06
+      }
+    },
+    "resolution": 96,
+    "limit_mm": 0.5,
+    "limit_label": "0.5mm",
+    "screening": {
+      "cell_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "note": "one cell cut at its walls, as a single printed cell",
+        "spans": [
+          true,
+          true,
+          true
+        ]
+      },
+      "cell_size_mm": 10.0,
+      "checks": {
+        "connector": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "complete": true,
+      "connector": {
+        "connector_class": "square_axis_aligned",
+        "control_error_voxels": 1.0,
+        "envelope_cell_units": [
+          0.052083333333333336,
+          0.07291666666666667
+        ],
+        "envelope_mm": [
+          0.5208333333333334,
+          0.7291666666666667
+        ],
+        "grids": [
+          64,
+          96
+        ],
+        "junction": {
+          "checked": true,
+          "connected": true,
+          "min_cell_units": 0.0625,
+          "min_mm": 0.625,
+          "no_necking": true
+        },
+        "measured_cell_units": {
+          "n64_p0": 0.0625,
+          "n64_p0.25": 0.0625,
+          "n96_p0": 0.0625,
+          "n96_p0.25": 0.0625
+        },
+        "measured_mm": {
+          "n64_p0": 0.625,
+          "n64_p0.25": 0.625,
+          "n96_p0": 0.625,
+          "n96_p0.25": 0.625
+        },
+        "midpoint_cell_units": 0.0625,
+        "midpoint_mm": 0.625,
+        "nominal_cell_units": 0.06,
+        "nominal_mm": 0.6,
+        "passed": true,
+        "phases": [
+          0.0,
+          0.25
+        ],
+        "printer_limit_mm": 0.5,
+        "reason": "envelope lower bound 0.5208 mm clears limit 0.5000 mm (junction connected, no necking=True)",
+        "resolved": true,
+        "span_connected": true,
+        "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a",
+        "span_length_cell_units": 0.21304299999999998,
+        "span_min_cell_units": 0.0625,
+        "span_min_mm": 0.625,
+        "status": "pass",
+        "uncertainty_cell_units": {
+          "control": 0.010416666666666666,
+          "grid": 0.0,
+          "phase": 0.0,
+          "total": 0.010416666666666666
+        },
+        "uncertainty_mm": {
+          "control": 0.10416666666666666,
+          "grid": 0.0,
+          "phase": 0.0,
+          "total": 0.10416666666666666
+        }
+      },
+      "design": {
+        "kind": "cube_bars",
+        "params": {
+          "c": 0.786957,
+          "w": 0.06
+        }
+      },
+      "disclaimer": "manufacturing screening only, NOT a printability claim: five independent checks (bulk solid opening, connector-span thickness with junction check, bulk void/channel opening, tiled connectivity and watertight surfaces) are required for a complete pass; missing or unresolved checks are not a pass; support, powder removal, residual stress, roughness and process parameters are not checked",
+      "exported_contour_connector": {
+        "connector_class": "square_axis_aligned",
+        "n_stations_total": 108,
+        "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid.",
+        "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+        "resolved": true,
+        "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a (excluding single-cell wall caps within 1.25 h of walls)",
+        "span_max_a": 0.0653013215350613,
+        "span_max_mm": 0.653013215350613,
+        "span_min_a": 0.061079621999999945,
+        "span_min_mm": 0.6107962199999994,
+        "surface_method": "marching_cubes"
+      },
+      "failed_checks": [],
+      "min_feature": {
+        "limit_source": "stated in the call",
+        "limit_voxels": 4.800000000000001,
+        "passed": true,
+        "printer_limit_mm": 0.5,
+        "solid_est_cell_units": 0.09375,
+        "solid_est_mm": 0.9375,
+        "solid_thinner_than_limit": 0.0,
+        "tolerance": 0.01,
+        "void_est_cell_units": 0.19921875,
+        "void_est_mm": 1.9921875,
+        "void_narrower_than_limit": 0.0,
+        "void_passed": true
+      },
+      "passed": true,
+      "removed_islands_fraction": 8.055622211197828e-16,
+      "resolution": 96,
+      "schema_version": "amm-screen/2",
+      "solid": {
+        "est_cell_units": 0.09375,
+        "est_mm": 0.9375,
+        "limit_source": "stated in the call",
+        "limit_voxels": 4.800000000000001,
+        "metric": "bulk morphological opening (1% volume tolerance)",
+        "passed": true,
+        "printer_limit_mm": 0.5,
+        "resolved": true,
+        "status": "pass",
+        "thinner_than_limit": 0.0,
+        "tolerance": 0.01
+      },
+      "status": "pass",
+      "tiled_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "passed": true,
+        "resolved": true,
+        "spans": [
+          true,
+          true,
+          true
+        ],
+        "status": "pass",
+        "tiles": 3
+      },
+      "unresolved_checks": [],
+      "verdict": "screen passed",
+      "void": {
+        "est_cell_units": 0.19921875,
+        "est_mm": 1.9921875,
+        "limit_source": "stated in the call",
+        "limit_voxels": 4.800000000000001,
+        "metric": "bulk void/channel morphological opening (1% volume tolerance)",
+        "narrower_than_limit": 0.0,
+        "passed": true,
+        "printer_limit_mm": 0.5,
+        "resolved": true,
+        "status": "pass",
+        "tolerance": 0.01
+      },
+      "voxel": {
+        "cell_units": 0.010416666666666666,
+        "mm": 0.10416666666666666
+      },
+      "watertight": {
+        "cell": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 72188,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 0.4928944811096143,
+          "volume_rel_diff": -0.011457936693002324,
+          "voxel_volume_cell_units": 0.49860749421296297,
+          "watertight": true
+        },
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 226044,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 13.434220789697306,
+          "volume_rel_diff": -0.0020933525334560343,
+          "voxel_volume_cell_units": 13.46240234375,
+          "watertight": true
+        }
+      }
+    },
+    "export_parity": null,
+    "elapsed_s": 22.8
+  },
+  {
+    "case": "filter_316L",
+    "material": "316L",
+    "cell_mm": 10.0,
+    "design": {
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.786957,
+        "w": 0.06
+      }
+    },
+    "resolution": 128,
+    "limit_mm": 0.5,
+    "limit_label": "0.5mm",
+    "screening": {
+      "cell_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "note": "one cell cut at its walls, as a single printed cell",
+        "spans": [
+          true,
+          true,
+          true
+        ]
+      },
+      "cell_size_mm": 10.0,
+      "checks": {
+        "connector": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "complete": true,
+      "connector": {
+        "connector_class": "square_axis_aligned",
+        "control_error_voxels": 1.0,
+        "envelope_cell_units": [
+          0.0546875,
+          0.0703125
+        ],
+        "envelope_mm": [
+          0.546875,
+          0.703125
+        ],
+        "grids": [
+          96,
+          128
+        ],
+        "junction": {
+          "checked": true,
+          "connected": true,
+          "min_cell_units": 0.0625,
+          "min_mm": 0.625,
+          "no_necking": true
+        },
+        "measured_cell_units": {
+          "n128_p0": 0.0625,
+          "n128_p0.25": 0.0625,
+          "n96_p0": 0.0625,
+          "n96_p0.25": 0.0625
+        },
+        "measured_mm": {
+          "n128_p0": 0.625,
+          "n128_p0.25": 0.625,
+          "n96_p0": 0.625,
+          "n96_p0.25": 0.625
+        },
+        "midpoint_cell_units": 0.0625,
+        "midpoint_mm": 0.625,
+        "nominal_cell_units": 0.06,
+        "nominal_mm": 0.6,
+        "passed": true,
+        "phases": [
+          0.0,
+          0.25
+        ],
+        "printer_limit_mm": 0.5,
+        "reason": "envelope lower bound 0.5469 mm clears limit 0.5000 mm (junction connected, no necking=True)",
+        "resolved": true,
+        "span_connected": true,
+        "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a",
+        "span_length_cell_units": 0.21304299999999998,
+        "span_min_cell_units": 0.0625,
+        "span_min_mm": 0.625,
+        "status": "pass",
+        "uncertainty_cell_units": {
+          "control": 0.0078125,
+          "grid": 0.0,
+          "phase": 0.0,
+          "total": 0.0078125
+        },
+        "uncertainty_mm": {
+          "control": 0.078125,
+          "grid": 0.0,
+          "phase": 0.0,
+          "total": 0.078125
+        }
+      },
+      "design": {
+        "kind": "cube_bars",
+        "params": {
+          "c": 0.786957,
+          "w": 0.06
+        }
+      },
+      "disclaimer": "manufacturing screening only, NOT a printability claim: five independent checks (bulk solid opening, connector-span thickness with junction check, bulk void/channel opening, tiled connectivity and watertight surfaces) are required for a complete pass; missing or unresolved checks are not a pass; support, powder removal, residual stress, roughness and process parameters are not checked",
+      "exported_contour_connector": {
+        "connector_class": "square_axis_aligned",
+        "n_stations_total": 150,
+        "note": "Measured directly on the exported triangle surface; this is a different geometric representation from the binary voxel solid.",
+        "representation": "exported_marching_cubes_contour (level=0.5 of continuous solid_field; distinct from binary voxel solid)",
+        "resolved": true,
+        "span_definition": "straight square bars along x,y,z from core face u=0.393479 to 0.606521 a (excluding single-cell wall caps within 1.25 h of walls)",
+        "span_max_a": 0.06414087982796796,
+        "span_max_mm": 0.6414087982796796,
+        "span_min_a": 0.06101188000000002,
+        "span_min_mm": 0.6101188000000002,
+        "surface_method": "marching_cubes"
+      },
+      "failed_checks": [],
+      "min_feature": {
+        "limit_source": "stated in the call",
+        "limit_voxels": 6.4,
+        "passed": true,
+        "printer_limit_mm": 0.5,
+        "solid_est_cell_units": 0.1015625,
+        "solid_est_mm": 1.015625,
+        "solid_thinner_than_limit": 7.957221974663753e-06,
+        "tolerance": 0.01,
+        "void_est_cell_units": 0.2109375,
+        "void_est_mm": 2.109375,
+        "void_narrower_than_limit": 0.0,
+        "void_passed": true
+      },
+      "passed": true,
+      "removed_islands_fraction": 1.8133188508413224e-15,
+      "resolution": 128,
+      "schema_version": "amm-screen/2",
+      "solid": {
+        "est_cell_units": 0.1015625,
+        "est_mm": 1.015625,
+        "limit_source": "stated in the call",
+        "limit_voxels": 6.4,
+        "metric": "bulk morphological opening (1% volume tolerance)",
+        "passed": true,
+        "printer_limit_mm": 0.5,
+        "resolved": true,
+        "status": "pass",
+        "thinner_than_limit": 7.957221974663753e-06,
+        "tolerance": 0.01
+      },
+      "status": "pass",
+      "tiled_connectivity": {
+        "largest_fraction": 1.0,
+        "n_components": 1,
+        "passed": true,
+        "resolved": true,
+        "spans": [
+          true,
+          true,
+          true
+        ],
+        "status": "pass",
+        "tiles": 3
+      },
+      "unresolved_checks": [],
+      "verdict": "screen passed",
+      "void": {
+        "est_cell_units": 0.2109375,
+        "est_mm": 2.109375,
+        "limit_source": "stated in the call",
+        "limit_voxels": 6.4,
+        "metric": "bulk void/channel morphological opening (1% volume tolerance)",
+        "narrower_than_limit": 0.0,
+        "passed": true,
+        "printer_limit_mm": 0.5,
+        "resolved": true,
+        "status": "pass",
+        "tolerance": 0.01
+      },
+      "voxel": {
+        "cell_units": 0.0078125,
+        "mm": 0.078125
+      },
+      "watertight": {
+        "cell": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 125372,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 0.48734289503194356,
+          "volume_rel_diff": 0.01656706247416936,
+          "voxel_volume_cell_units": 0.479400634765625,
+          "watertight": true
+        },
+        "passed": true,
+        "resolved": true,
+        "status": "pass",
+        "tiled": {
+          "boundary_edges": 0,
+          "method": "marching_cubes",
+          "n_shells": 1,
+          "n_triangles": 226044,
+          "nonmanifold_edges": 0,
+          "orientation_ok": true,
+          "volume": 13.434220789697306,
+          "volume_rel_diff": 0.03788709665561223,
+          "voxel_volume_cell_units": 12.943817138671875,
+          "watertight": true
+        }
+      }
+    },
+    "export_parity": {
+      "checked": true,
+      "parity_ok": true,
+      "mismatches": [],
+      "report_path": "exports/cube_bars_f1d00ed0_aa0394/report.json",
+      "exported_contour_min_mm": 0.6101188000000002
+    },
+    "elapsed_s": 109.6
+  }
+]

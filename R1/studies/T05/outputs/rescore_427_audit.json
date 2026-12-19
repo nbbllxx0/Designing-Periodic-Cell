@@ -1,0 +1,122 @@
+{
+  "total_certificates_audited": 427,
+  "total_with_static_block": 426,
+  "total_bloch_only_certificates": 1,
+  "bloch_only_records": [
+    {
+      "rel_path": "verification/dolfinx/amm/tpms_schwarzp_d0.25_nu0.3_bloch.json",
+      "rescored_verdict": "certified",
+      "view_raw_verdict": "certified",
+      "edge_status": "resolved",
+      "safe_interval": [
+        0.4798839383592626,
+        0.8278936223387547
+      ],
+      "feature": {
+        "size": 0.14607590315306412,
+        "method": "load-path bottleneck on a 128^3 grid",
+        "n": 40,
+        "voxels": 5.8430361261225645,
+        "min_voxels": 3.0,
+        "passed": true
+      }
+    }
+  ],
+  "leaks_in_rescore": 0,
+  "leaks_in_certificate_view_raw": 0,
+  "leaks_in_certificate_view_rescored": 0,
+  "view_raw_vs_rescore_mismatches": 0,
+  "feature_failed_static_total": 19,
+  "feature_failed_bloch_total": 69,
+  "feature_failed_bloch_previously_exposing_numeric_edge": 56,
+  "feature_failed_bloch_exposing_numeric_edge_after_fix": 0,
+  "resolved_nonempty_bloch_intervals_preserved": 73,
+  "empty_crossed_guard_bloch_intervals": 3,
+  "empty_crossed_guard_records": [
+    {
+      "rel_path": "bench/e4/jobs/codex-C-r1-A10/session/certificates/01394fc6eaa09af4_47f0f8da2c94b8f3.json",
+      "raw_safe_interval": [
+        0.24178486750785594,
+        0.1538493736912631
+      ],
+      "edge_reason": "empty guarded interval (inward guards crossed: safe lower 0.2418 >= safe upper 0.1538)"
+    },
+    {
+      "rel_path": "verification/v14/bench/certs/G09_4a217ffea6134da2.json",
+      "raw_safe_interval": [
+        0.19803062328757962,
+        0.19501939548851985
+      ],
+      "edge_reason": "empty guarded interval (inward guards crossed: safe lower 0.198 >= safe upper 0.195)"
+    },
+    {
+      "rel_path": "verification/v3/certs/G09_4a217ffea6134da2.json",
+      "raw_safe_interval": [
+        0.19803062328757962,
+        0.19501939548851985
+      ],
+      "edge_reason": "empty guarded interval (inward guards crossed: safe lower 0.198 >= safe upper 0.195)"
+    }
+  ],
+  "bloch_edge_status_counts_rescored": {
+    "resolved": 73,
+    "empty": 3,
+    "partial": 45,
+    "unresolved": 102
+  },
+  "bloch_edge_status_counts_view_raw": {
+    "resolved": 73,
+    "empty": 3,
+    "partial": 45,
+    "unresolved": 102
+  },
+  "raw_diagnostic_edges_exact": "190/190",
+  "raw_diagnostic_phase_edges_exact": "190/190",
+  "raw_diagnostic_edge_search_exact": "190/190",
+  "schwarz_p_M11_raw_certificate_view": {
+    "rel_path": "verification/v3/certs/M11_2effc48ef52bbe43.json",
+    "verdict": "undetermined",
+    "safe_interval": [
+      null,
+      null
+    ],
+    "edge_status": "unresolved",
+    "edge_reason": "load-path feature 0.05661 a spans 2.26 voxels at n = 40 (< 3): raise the resolution",
+    "margins": null,
+    "feature": {
+      "size": 0.05661102540027595,
+      "method": "load-path bottleneck on a 128^3 grid",
+      "n": 40,
+      "voxels": 2.264441016011038,
+      "min_voxels": 3.0,
+      "passed": false
+    }
+  },
+  "a14_raw_certificate_view": {
+    "rel_path": "bench/e4/jobs/codex-C-r1-A14/session/certificates/4d438453ee06e80c_b95ce2e2f2ebcae9.json",
+    "raw_verdict": "certified",
+    "raw_safe_interval": [
+      0.2060044965223897,
+      0.8997816897059014
+    ],
+    "rescored_verdict": "undetermined",
+    "view_raw_verdict": "undetermined",
+    "rescored_edge_status": "partial",
+    "view_raw_edge_status": "partial",
+    "rescored_safe_interval": [
+      0.2060044965223897,
+      null
+    ],
+    "view_raw_safe_interval": [
+      0.2060044965223897,
+      null
+    ],
+    "view_raw_edge_reason": "no safe upper edge: monotone drift toward the claim without an admissible convergence order"
+  },
+  "verdict_transitions_raw_to_rescored": {
+    "certified -> certified": 209,
+    "refuted -> refuted": 29,
+    "undetermined -> undetermined": 151,
+    "certified -> undetermined": 38
+  }
+}

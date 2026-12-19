@@ -1,0 +1,97 @@
+{
+  "python_version": "3.10.18 | packaged by conda-forge | (main, Jun  4 2025, 14:42:04) [MSC v.1943 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\nbbll\\anaconda3\\envs\\amm\\python.exe",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "cpu_count_logical": 32,
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "skfem": "12.0.2",
+    "meshio": null,
+    "gmsh": null,
+    "pypardiso": "0.4.7",
+    "mkl": null,
+    "torch": "2.5.1+cu124",
+    "cupy": "13.6.0",
+    "petsc4py": null,
+    "slepc4py": null,
+    "dolfinx": null,
+    "psutil": "7.2.2",
+    "numba": null,
+    "cython": null,
+    "trimesh": null,
+    "pyvista": "0.46.3",
+    "pyamg": "5.3.0",
+    "vtk": "9.5.2",
+    "scikits.umfpack": null,
+    "threadpoolctl": "3.7.0",
+    "skimage": "0.25.2",
+    "pydantic": "2.14.2"
+  },
+  "cuda": {
+    "torch_available": true,
+    "device_name": "NVIDIA GeForce RTX 4090",
+    "cuda_version": "12.4",
+    "total_memory_bytes": 25756696576,
+    "free_memory_bytes": 24154996736
+  },
+  "mkl_pardiso": {
+    "pypardiso_isolated_ok": true,
+    "mtype_neg2_inertia": {
+      "n_pos": 2,
+      "n_neg": 1
+    },
+    "mtype_neg2_residual": 0.0,
+    "mtype_2_n_perturbed": 0,
+    "mtype_2_residual": 4.440892098500626e-16
+  },
+  "host_ram": {
+    "total_bytes": 102919888896,
+    "available_bytes": 85615255552,
+    "used_bytes": 17304633344,
+    "percent": 16.8
+  },
+  "cpu_count_physical": 24,
+  "skfem_details": {
+    "version": "12.0.2",
+    "elements_3d": [
+      "ElementHex0",
+      "ElementHex1",
+      "ElementHex1DG",
+      "ElementHex2",
+      "ElementHexC1",
+      "ElementHexDG",
+      "ElementHexRT1",
+      "ElementHexS2",
+      "ElementHexSkeleton0",
+      "ElementTetCCR",
+      "ElementTetCR",
+      "ElementTetDG",
+      "ElementTetMini",
+      "ElementTetN0",
+      "ElementTetN1",
+      "ElementTetP0",
+      "ElementTetP1",
+      "ElementTetP2",
+      "ElementTetRT0",
+      "ElementTetRT1",
+      "ElementTetSkeletonP0",
+      "ElementVector",
+      "ElementVectorH1"
+    ],
+    "meshes_3d": [
+      "MeshHex",
+      "MeshHex1",
+      "MeshHex1DG",
+      "MeshHex2",
+      "MeshTet",
+      "MeshTet1",
+      "MeshTet2"
+    ]
+  },
+  "docker_ps": {
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified."
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "task_id": "T15",
+  "purpose": "Pre-specified independent eigensolver and indexed inertia/bracketing subgate protocol under work/tasks/T15/, frozen before executing the T15 qualification suite.",
+  "depends_on": ["T01"],
+  "isolation_policy": {
+    "solver_zero_amm_imports": true,
+    "parent_repo_read_only": true,
+    "disable_bytecode_write": true,
+    "bcc_inputs_exported_as_numerical_arrays": "tasks/T15/inputs/fcm_strut_bcc_R0.27_r0.06_nu0.342_n{16,20}.npz"
+  },
+  "linear_solver_configuration": {
+    "primary_indefinite_ldl": "Intel MKL PARDISO mtype=-2 on real 2N Hermitian representation, initialized via pardisoinit (iparm(1)=1, iparm(35)=0), iparm(10)=13 (1e-13 pivot threshold; 14 for M inertia), iparm(11)=1 (scaling), iparm(13)=1 (weighted matching), iparm(8)=2 (iterative refinement)",
+    "mass_solve_spd_cholesky": "Intel MKL PARDISO mtype=2 (SPD Cholesky) on real 2N Hermitian M with iparm(8)=2 iterative refinement, cross-checked against mtype=-2 (iparm(10)=14) Sylvester inertia",
+    "independent_sparse_lu_crosscheck": "SciPy SuperLU (scipy.sparse.linalg.splu) complex sparse LU on n=4 homogeneous pencils and BCC_Q1_id_n20_nearGamma",
+    "exact_dense_reference": "LAPACK Hermitian generalized eigensolver (scipy.linalg.eigh) on all four n=4 homogeneous pencils (N=1536)"
+  },
+  "eigensolvers_compared": [
+    {
+      "name": "BlockKrylovTight",
+      "role": "Primary tight block shift-invert eigensolver (MKL PARDISO tight LDL^T)",
+      "method": "Adaptive active-column restarted M-orthonormal block Krylov with double M-reorthogonalization, Rayleigh-Ritz projection, automatic closed-cluster top extension, column-normalized 1-step shift-invert subspace polish, and explicit per-mode stopping criterion: backward_err <= 1e-14 AND (rel_res_K <= 1e-12 OR comp_backward_err <= 5e-15) for every non-rigid mode plus |lambda| <= 1e-11 for Gamma rigid modes (no hidden stagnation exit; restart-cap hit is a gate failure)",
+      "parameters": {
+        "sigma_default": -0.01,
+        "m_krylov_max": 12,
+        "subspace_cap": 260,
+        "rtol_rel_K": 1e-12,
+        "rtol_backward_err": 1e-14,
+        "rtol_comp_backward_err": 5e-15,
+        "max_restarts": 50,
+        "seed": 7
+      }
+    },
+    {
+      "name": "BlockShiftInvertAlt",
+      "role": "Alternate configuration of the block Krylov shift-invert eigensolver (independent shift, independent starting subspace, different Krylov depth, and independent SciPy SuperLU complex LU on n=4 and BCC_Q1_id_n20_nearGamma; tight MKL PARDISO at an independent shift on n=8 and BCC_Q2_fcm_n16)",
+      "method": "Same block_krylov_tight implementation run under an independent configuration (sigma=-0.20, or sigma=-0.05 on near-Gamma; m_krylov_max=8; independent starting block; SuperLU complex LU where memory permits) with the identical explicit stopping criterion and zero hidden stagnation exit. Genuinely separate eigensolver algorithms are provided by ARPACKShiftInvert and DenseLAPACK.",
+      "parameters": {
+        "sigma_default": -0.20,
+        "sigma_near_gamma": -0.05,
+        "m_krylov_max": 8,
+        "subspace_cap": 240,
+        "rtol_rel_K": 1e-12,
+        "rtol_backward_err": 1e-14,
+        "rtol_comp_backward_err": 5e-15,
+        "max_restarts": 50,
+        "seed": 19
+      }
+    },
+    {
+      "name": "ARPACKShiftInvert",
+      "role": "Genuinely separate single-vector shift-invert Lanczos eigensolver (SciPy ARPACK eigsh) — tests algorithmic independence on isolated/low-multiplicity modes (including sigma=0.0 on near-Gamma pencils) and tests Sylvester inertia detection of any missed copies on high-multiplicity shells",
+      "parameters": {
+        "sigma_default": -0.01,
+        "tol": 1e-13,
+        "seed": 13
+      }
+    },
+    {
+      "name": "DenseLAPACK",
+      "role": "Genuinely separate exact dense algebraic reference on all four n=4 homogeneous pencils (N=1536)",
+      "method": "scipy.linalg.eigh (reporting both exact Rayleigh quotients v^H K v / v^H M v and raw dsygvd/zhegvd eigenvalues)"
+    }
+  ],
+  "pencils": [
+    {
+      "id": "T01_Q2_n4_Gamma",
+      "group": "T01_homogeneous",
+      "mesh": "Q2_hex_uniform_n4",
+      "nu": 0.3,
+      "k_over_pi": [0.0, 0.0, 0.0],
+      "nev": 61,
+      "dense_reference": true,
+      "superlu_crosscheck": true,
+      "repeatability_seed2": 42,
+      "expected_continuum_shell_multiplicities": [3, 12, 24, 16, 6]
+    },
+    {
+      "id": "T01_Q2_n4_R",
+      "group": "T01_homogeneous",
+      "mesh": "Q2_hex_uniform_n4",
+      "nu": 0.3,
+      "k_over_pi": [1.0, 1.0, 1.0],
+      "nev": 24,
+      "dense_reference": true,
+      "superlu_crosscheck": true,
+      "expected_continuum_shell_multiplicities": [16, 8]
+    },
+    {
+      "id": "T01_Q2_n4_Kgen",
+      "group": "T01_homogeneous",
+      "mesh": "Q2_hex_uniform_n4",
+      "nu": 0.3,
+      "k_over_pi": [0.37, 0.21, 0.13],
+      "nev": 38,
+      "dense_reference": true,
+      "superlu_crosscheck": true
+    },
+    {
+      "id": "T01_Q2_n4_nearGamma",
+      "group": "T01_homogeneous_near_gamma",
+      "mesh": "Q2_hex_uniform_n4",
+      "nu": 0.3,
+      "k_over_pi": [0.0005, 0.0, 0.0],
+      "nev": 15,
+      "dense_reference": true,
+      "superlu_crosscheck": true,
+      "note": "Resolves T01 Section 6 near-Gamma diagnostic (unqualified in T01 due to 5.21e-7 rel_K)"
+    },
+    {
+      "id": "T01_Q2_n8_Gamma",
+      "group": "T01_homogeneous",
+      "mesh": "Q2_hex_uniform_n8",
+      "nu": 0.3,
+      "k_over_pi": [0.0, 0.0, 0.0],
+      "nev": 61,
+      "dense_reference": false,
+      "superlu_crosscheck": false,
+      "expected_continuum_shell_multiplicities": [3, 12, 24, 16, 6]
+    },
+    {
+      "id": "T01_Q2_n8_R",
+      "group": "T01_homogeneous",
+      "mesh": "Q2_hex_uniform_n8",
+      "nu": 0.3,
+      "k_over_pi": [1.0, 1.0, 1.0],
+      "nev": 24,
+      "dense_reference": false,
+      "superlu_crosscheck": false,
+      "expected_continuum_shell_multiplicities": [16, 8]
+    },
+    {
+      "id": "T01_Q2_n8_Kgen",
+      "group": "T01_homogeneous",
+      "mesh": "Q2_hex_uniform_n8",
+      "nu": 0.3,
+      "k_over_pi": [0.37, 0.21, 0.13],
+      "nev": 38,
+      "dense_reference": false,
+      "superlu_crosscheck": false
+    },
+    {
+      "id": "BCC_Q1_id_n20_nearGamma",
+      "group": "historical_BCC_near_gamma",
+      "case": "strut_bcc_R0.27_r0.06_nu0.342",
+      "model": "Q1_fcm_id_n20",
+      "n": 20,
+      "nu": 0.342,
+      "below_band": 12,
+      "k_rad": [0.031101767270538955, 0.020734511513692634, 0.010367255756846317],
+      "nev": 16,
+      "dense_reference": false,
+      "superlu_crosscheck": true,
+      "repeatability_seed2": 42,
+      "historical_records": [
+        "results/verification/dolfinx/amm/strut_bcc_R0.27_r0.06_nu0.342_id_n20_ks_id.json#record[5]",
+        "results/verification/dolfinx/raw/strut_bcc_R0.27_r0.06_nu0.342/q1id_n20.json#record[5]"
+      ]
+    },
+    {
+      "id": "BCC_Q2_fcm_n16_nearGamma",
+      "group": "historical_BCC_near_gamma",
+      "case": "strut_bcc_R0.27_r0.06_nu0.342",
+      "model": "Q2_fcm_qsub2_n16",
+      "n": 16,
+      "nu": 0.342,
+      "below_band": 12,
+      "k_rad": [0.0029951799810055135, 0.0029951799810055135, 0.0],
+      "nev": 16,
+      "dense_reference": false,
+      "superlu_crosscheck": false,
+      "historical_records": [
+        "results/verification/dolfinx/raw/strut_bcc_R0.27_r0.06_nu0.342/q2_n16.json#record[39]"
+      ]
+    },
+    {
+      "id": "BCC_Q2_fcm_n16_Gamma",
+      "group": "historical_BCC_gamma_control",
+      "case": "strut_bcc_R0.27_r0.06_nu0.342",
+      "model": "Q2_fcm_qsub2_n16",
+      "n": 16,
+      "nu": 0.342,
+      "below_band": 12,
+      "k_rad": [0.0, 0.0, 0.0],
+      "nev": 16,
+      "dense_reference": false,
+      "superlu_crosscheck": false,
+      "historical_records": [
+        "results/verification/dolfinx/raw/strut_bcc_R0.27_r0.06_nu0.342/q2_n16.json#record[0]"
+      ],
+      "note": "Control at Gamma where BCC attains its historical lower (band 12 in triplet [10,11,12]) and upper (band 13 in doublet [13,14]) gap edges"
+    }
+  ],
+  "tolerances": {
+    "S1_hermitian_K_and_M": {
+      "K_hermitian_raw_max_rel_err": 1e-13,
+      "M_hermitian_raw_max_rel_err": 1e-13
+    },
+    "S2_positive_definite_M_and_mass_solves": {
+      "M_spd_n_neg_max": 0,
+      "M_spd_odd_max": 0,
+      "M_spd_n_perturbed_max": 0,
+      "mass_solve_max_rel_res": 1e-11
+    },
+    "S3_rigid_modes_and_near_gamma_gating": {
+      "gamma_exact_rigid_count": 3,
+      "gamma_max_rigid_abs_lambda": 1e-11,
+      "gamma_max_rigid_f_star": 1e-6,
+      "gamma_neg_shift_n_neg_max": 0,
+      "non_gamma_rigid_count_max": 0,
+      "non_gamma_zero_shift_n_neg_max": 0
+    },
+    "S4_cluster_multiplicities_and_index_completeness": {
+      "cluster_rel_gap_tol": 1e-4,
+      "cluster_abs_gap_tol": 1e-9,
+      "auto_close_top_cluster": true,
+      "inertia_mismatch_max": 0,
+      "inertia_odd_max": 0,
+      "inertia_perturbed_pivots_max": 0
+    },
+    "S5_certified_mode_and_cluster_brackets": {
+      "m_orthogonality_defect_max": 1e-11,
+      "require_strict_inertia_containment_all_nonrigid_clusters": true,
+      "require_100pct_nonrigid_dense_lapack_rayleigh_containment_on_n4": true,
+      "require_exact_zero_in_rigid_brackets": true,
+      "dense_lapack_note": "Dense LAPACK (scipy.linalg.eigh) eigenvectors are evaluated with exact Rayleigh quotients v^H K v / v^H M v to remove O(1e-11) dense Cholesky-reduction drift near lambda=0; raw dsygvd eigenvalues are also retained and transparently disclosed.",
+      "max_rel_f_bracket_halfwidth_optical_and_bounding": 1e-8,
+      "max_abs_f_bracket_halfwidth_near_gamma_acoustic": 1e-6
+    },
+    "S6_independent_solver_agreement_and_tighter_tolerance": {
+      "require_all_block_solves_converged_no_restart_cap": true,
+      "max_backward_err_all_nonrigid": 1e-14,
+      "per_mode_rel_res_K_tol": 1e-12,
+      "per_mode_comp_backward_err_fallback_tol": 5e-15,
+      "require_all_nonrigid_modes_satisfy_relK_or_comp_be": true,
+      "max_rel_res_K_lam_ge_1": 1e-11,
+      "unscaled_rel_res_K_lam_ge_0p05_diagnostic_note": "Every criterion in S6 is enforced directly in overall_qualified (zero excluded checks). Each non-rigid mode of every primary and alternate-config block solve must satisfy backward_err <= 1e-14 AND (rel_res_K <= 1e-12 OR comp_backward_err <= 5e-15), matching the solver stopping rule verbatim. Unscaled rel_res_K on modes with lambda >= 0.05 is also audited diagnostically alongside its exact IEEE-754 float64 SpMV cancellation scale eps_mach*(|||K||u|||_2 + |lambda||||M||u|||_2)/||Ku||_2; BCC Q2 soft rotational bands 4-6 at lambda=0.118 have cancellation scale ~2.56e-11 (>1e-11) while achieving comp_backward_err ~1.2e-16 (~0.5 eps_mach).",
+      "max_block_vs_alt_abs_lam_diff_all": 1e-9,
+      "max_block_vs_alt_rel_f_diff_optical": 1e-10,
+      "max_block_vs_dense_abs_lam_diff_n4": 1e-10,
+      "max_block_vs_dense_abs_f_diff_nonrigid_n4": 1e-10,
+      "max_repeatability_seed_abs_lam_diff": 1e-10,
+      "max_bcc_reproduction_rel_f_diff_optical_vs_historical": 1e-10
+    },
+    "S7_resource_headroom_host_and_device": {
+      "max_host_ram_fraction_of_available": 0.50,
+      "cpu_solver_max_process_vram_mib": 0.0,
+      "cpu_solver_require_no_gpu_context": true,
+      "require_continuous_vram_sampling": true
+    }
+  }
+}

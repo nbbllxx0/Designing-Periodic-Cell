@@ -1,0 +1,146 @@
+{
+  "all_acceptance_assertions_passed": true,
+  "classification_v3_v5_cell_set_identical": true,
+  "classification_v5_verdict_truth_counts": {
+    "undetermined|true": 6,
+    "certified|true": 35,
+    "undetermined|undetermined": 5,
+    "undetermined|false": 4
+  },
+  "naive_false_causes_verified": {
+    "shared_finest|shared_finest_single_phase_cap_at_coarser_grid": 19,
+    "shared_finest|shared_finest_single_phase_cap_at_finest_grid": 16,
+    "strictly_finer|strictly_finer_checker_grid_cap_finer_mean_higher": 4,
+    "strictly_finer|strictly_finer_finer_grid_mean_lower_no_cap": 2,
+    "strictly_finer|strictly_finer_finer_grid_mean_lower_plus_finer_grid_cap": 1
+  },
+  "unconverged_triplets_count": 8,
+  "unconverged_triplets": [
+    {
+      "cell_hash": "14f7602c409dbc13",
+      "kind": "cube_bars",
+      "property_key": "G_min",
+      "checker_used": "64,80,96",
+      "ref_stratum": "shared_finest",
+      "checker_mode": "order-fit",
+      "checker_p": 2.9034,
+      "rel_remaining": 0.09239,
+      "rel_phase_spread": 0.02253,
+      "fail_cause": "remaining>0.05"
+    },
+    {
+      "cell_hash": "19216d931759332a",
+      "kind": "sphere_ligaments",
+      "property_key": "G_min",
+      "checker_used": "64,80,96",
+      "ref_stratum": "shared_finest",
+      "checker_mode": "order-fit",
+      "checker_p": 0.6937,
+      "rel_remaining": 0.0873,
+      "rel_phase_spread": 0.01255,
+      "fail_cause": "remaining>0.05"
+    },
+    {
+      "cell_hash": "953c9af58f466625",
+      "kind": "cube_bars",
+      "property_key": "G_min",
+      "checker_used": "64,80,96",
+      "ref_stratum": "shared_finest",
+      "checker_mode": "order-fit",
+      "checker_p": 2.7146,
+      "rel_remaining": 0.05276,
+      "rel_phase_spread": 0.01518,
+      "fail_cause": "remaining>0.05"
+    },
+    {
+      "cell_hash": "99d4ae61c250df80",
+      "kind": "bcc",
+      "property_key": "E100_min",
+      "checker_used": "64,80,96",
+      "ref_stratum": "shared_finest",
+      "checker_mode": "order-fit",
+      "checker_p": 1.3037,
+      "rel_remaining": 0.05769,
+      "rel_phase_spread": 0.02964,
+      "fail_cause": "remaining>0.05"
+    },
+    {
+      "cell_hash": "ac7f35fcebf289da",
+      "kind": "sphere_ligaments",
+      "property_key": "G_min",
+      "checker_used": "64,80,96",
+      "ref_stratum": "shared_finest",
+      "checker_mode": "order-fit",
+      "checker_p": 2.3134,
+      "rel_remaining": 0.07665,
+      "rel_phase_spread": 0.01251,
+      "fail_cause": "remaining>0.05"
+    },
+    {
+      "cell_hash": "af1496a9ff63aeae",
+      "kind": "bcc",
+      "property_key": "E100_min",
+      "checker_used": "64,80,96",
+      "ref_stratum": "shared_finest",
+      "checker_mode": "order-fit",
+      "checker_p": 0.8666,
+      "rel_remaining": 0.06822,
+      "rel_phase_spread": 0.00538,
+      "fail_cause": "remaining>0.05"
+    },
+    {
+      "cell_hash": "c77b3039aa081ca8",
+      "kind": "bcc",
+      "property_key": "E100_min",
+      "checker_used": "64,80,96",
+      "ref_stratum": "shared_finest",
+      "checker_mode": "order-fit",
+      "checker_p": 1.3312,
+      "rel_remaining": 0.05373,
+      "rel_phase_spread": 0.02674,
+      "fail_cause": "remaining>0.05"
+    },
+    {
+      "cell_hash": "fcf9438a520118bd",
+      "kind": "sc",
+      "property_key": "G_min",
+      "checker_used": "64,80,96",
+      "ref_stratum": "shared_finest",
+      "checker_mode": "order-fit",
+      "checker_p": 0.9723,
+      "rel_remaining": 0.05691,
+      "rel_phase_spread": 0.00926,
+      "fail_cause": "remaining>0.05"
+    }
+  ],
+  "celik_abs_flip_diagnostic": {
+    "n_triplets_abs_flipped": 14,
+    "n_claims_abs_flipped": 140,
+    "strict_fallback_if_negative_p_rejected": {
+      "all_1500": {
+        "false_accepted": 3,
+        "true_accepted": 707,
+        "fallback_claims": 280
+      },
+      "strictly_finer_630": {
+        "false_accepted": 0,
+        "true_accepted": 298,
+        "fallback_claims": 70
+      },
+      "shared_finest_870": {
+        "false_accepted": 3,
+        "true_accepted": 409,
+        "fallback_claims": 210
+      }
+    },
+    "note": "Diagnostic check only: v20_gci_baseline.py followed Celik et al. (2008) Eq. 3 literally with abs(...) around the log-ratio numerator. Even if those 14 noise-branch triplets were forced to fallback, GCI-1.25 false acceptances remain unchanged (3/750 all, 0/315 finer)."
+  },
+  "submitted_figure_reuse_audit": {
+    "paper_figure_script_hits": {
+      "figures.py": [],
+      "figures2.py": []
+    },
+    "any_submitted_figure_uses_v13_v20_or_static_benchmark": false,
+    "clearance": "No submitted manuscript figure plots the 50-cell near-threshold or GCI static benchmark; F3 plots registry parity, V1b Q2 finite-cell, one-sided Q2/KUBC, and cube-and-bar alignment/phase spread. Zero reconciliation discrepancies exist."
+  }
+}

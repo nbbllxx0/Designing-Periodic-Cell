@@ -1,0 +1,1062 @@
+{
+  "task_id": "X0_5",
+  "serves": [
+    "R4.2"
+  ],
+  "audit_mode": "zero_fe_scope_boundary_audit_per_2026_12_18_author_directive",
+  "codebase_scope": {
+    "families": {
+      "tpms": [
+        "gyroid",
+        "schwarz_p",
+        "diamond",
+        "iwp"
+      ],
+      "struts": [
+        "sc",
+        "bcc",
+        "octet"
+      ],
+      "resonator": [
+        "cube_bars",
+        "sphere_ligaments"
+      ]
+    },
+    "n_families": 3,
+    "n_kinds": 9,
+    "n_search_arms": 13,
+    "search_arms": [
+      {
+        "family": "tpms",
+        "kind": "gyroid",
+        "mode": "network"
+      },
+      {
+        "family": "tpms",
+        "kind": "gyroid",
+        "mode": "sheet"
+      },
+      {
+        "family": "tpms",
+        "kind": "schwarz_p",
+        "mode": "network"
+      },
+      {
+        "family": "tpms",
+        "kind": "schwarz_p",
+        "mode": "sheet"
+      },
+      {
+        "family": "tpms",
+        "kind": "diamond",
+        "mode": "network"
+      },
+      {
+        "family": "tpms",
+        "kind": "diamond",
+        "mode": "sheet"
+      },
+      {
+        "family": "tpms",
+        "kind": "iwp",
+        "mode": "network"
+      },
+      {
+        "family": "tpms",
+        "kind": "iwp",
+        "mode": "sheet"
+      },
+      {
+        "family": "struts",
+        "kind": "sc",
+        "mode": null
+      },
+      {
+        "family": "struts",
+        "kind": "bcc",
+        "mode": null
+      },
+      {
+        "family": "struts",
+        "kind": "octet",
+        "mode": null
+      },
+      {
+        "family": "resonator",
+        "kind": "cube_bars",
+        "mode": null
+      },
+      {
+        "family": "resonator",
+        "kind": "sphere_ligaments",
+        "mode": null
+      }
+    ],
+    "parameter_boxes": {
+      "tpms": {
+        "density": [
+          0.06,
+          0.6
+        ]
+      },
+      "struts": {
+        "r": [
+          0.04,
+          0.15
+        ],
+        "R": [
+          0.0,
+          0.32
+        ]
+      },
+      "cube_bars": {
+        "c": [
+          0.3,
+          0.86
+        ],
+        "w": [
+          0.06,
+          0.36
+        ]
+      },
+      "sphere_ligaments": {
+        "c": [
+          0.12,
+          0.46
+        ],
+        "w": [
+          0.06,
+          0.34
+        ]
+      }
+    },
+    "atlas_grid_specs_total_per_nu": 2722,
+    "atlas_grid_specs_by_family": {
+      "tpms": 224,
+      "struts": 1395,
+      "resonator": 1103
+    },
+    "atlas_grid_specs_by_kind": {
+      "gyroid": 56,
+      "schwarz_p": 56,
+      "diamond": 56,
+      "iwp": 56,
+      "sc": 465,
+      "bcc": 465,
+      "octet": 465,
+      "cube_bars": 554,
+      "sphere_ligaments": 549
+    },
+    "material_presets": {
+      "PA12": {
+        "E_GPa": 1.7,
+        "nu": 0.39,
+        "rho_kg_m3": 1010.0,
+        "process": "SLS",
+        "c_t_m_s": 778.1107
+      },
+      "Ti6Al4V": {
+        "E_GPa": 113.8,
+        "nu": 0.342,
+        "rho_kg_m3": 4430.0,
+        "process": "LPBF",
+        "c_t_m_s": 3093.6987
+      },
+      "316L": {
+        "E_GPa": 193.0,
+        "nu": 0.3,
+        "rho_kg_m3": 8000.0,
+        "process": "LPBF",
+        "c_t_m_s": 3046.1199
+      },
+      "AlSi10Mg": {
+        "E_GPa": 70.0,
+        "nu": 0.33,
+        "rho_kg_m3": 2670.0,
+        "process": "LPBF",
+        "c_t_m_s": 3139.4428
+      }
+    },
+    "n_material_presets": 4,
+    "constitutive_model": {
+      "solid_phases": 1,
+      "constitutive_law": "single homogeneous isotropic linear-elastic solid (E, nu, rho) + void",
+      "elastic_D_shape": [
+        6,
+        6
+      ],
+      "normalized_vars": "a = E_s = rho_s = 1; f* = f * a / c_t",
+      "bloch_eigenproblem": "undamped Hermitian generalized eigenproblem K(k) U = omega^2 M(k) U",
+      "ibz_symmetry_assumption": "cubic O_h point group + time-reversal (0 <= kz <= ky <= kx <= pi)",
+      "topology_requirement": "largest periodically face-connected component percolating in x, y, z; removed_fraction <= 1%",
+      "minimum_f_lo_star": 0.001,
+      "feature_min_voxels": 3.0
+    },
+    "resonator_family_topology": {
+      "cube_bars": {
+        "formula_summary": "min(box(c/2,c/2,c/2), x-bar(1,w/2,w/2), y-bar(w/2,1,w/2), z-bar(w/2,w/2,1)) <= 0",
+        "symmetry": "cubic O_h",
+        "phases": "single isotropic solid + void",
+        "connectivity": "central cube connected symmetrically to all 6 periodic cell faces by 6 straight axial square bars",
+        "has_cantilever_or_chiral_flexure": false,
+        "has_multi_material_coating": false,
+        "param_box": {
+          "c": [
+            0.3,
+            0.86
+          ],
+          "w": [
+            0.06,
+            0.36
+          ]
+        },
+        "validity_rule": "w <= c - 0.04"
+      },
+      "sphere_ligaments": {
+        "formula_summary": "min(sqrt(x^2+y^2+z^2)-c, min(r_yz, r_xz, r_xy)-w/2) <= 0",
+        "symmetry": "cubic O_h",
+        "phases": "single isotropic solid + void",
+        "connectivity": "central sphere connected symmetrically to all 6 periodic cell faces by 6 straight axial circular ligaments",
+        "has_cantilever_or_chiral_flexure": false,
+        "has_multi_material_coating": false,
+        "param_box": {
+          "c": [
+            0.12,
+            0.46
+          ],
+          "w": [
+            0.06,
+            0.34
+          ]
+        },
+        "validity_rule": "w <= 2c - 0.02"
+      }
+    },
+    "codebase_parity_v020_vs_revised_X0_1": {
+      "v020_family_constants": {
+        "TPMS": [
+          "gyroid",
+          "schwarz_p",
+          "diamond",
+          "iwp"
+        ],
+        "STRUTS": [
+          "sc",
+          "bcc",
+          "octet"
+        ],
+        "RESONATORS": [
+          "cube_bars",
+          "sphere_ligaments"
+        ]
+      },
+      "revised_X0_1_family_constants": {
+        "TPMS": [
+          "gyroid",
+          "schwarz_p",
+          "diamond",
+          "iwp"
+        ],
+        "STRUTS": [
+          "sc",
+          "bcc",
+          "octet"
+        ],
+        "RESONATORS": [
+          "cube_bars",
+          "sphere_ligaments"
+        ]
+      },
+      "family_constants_identical": true,
+      "units_py_identical": true,
+      "fem_py_identical": true
+    },
+    "amm_source_keyword_hits": {
+      "multi_material": [
+        {
+          "file": "bounds.py",
+          "line": 7,
+          "text": "Rigorous bounds used (two-phase solid + void, solid isotropic E_s, nu_s; phi = solid fraction):"
+        }
+      ],
+      "damping_viscoelastic": [],
+      "contact_friction": [],
+      "internal_resonator_geometry": []
+    }
+  },
+  "t19_number_cross_verification": {
+    "t19_strict_verdict": "INCONCLUSIVE_UNQUALIFIED",
+    "t19_qualification_status": "UNQUALIFIED",
+    "t19_diagnostic_verdict_if_acoustic_waived": "PARTIAL_MIXED_OR_NONDISCRIMINATING",
+    "n_checks_total": 55,
+    "n_checks_passed": 55,
+    "all_verified": true,
+    "ground_truth_values": {
+      "n_certified_nonrigid_modes": 1955,
+      "n_optical_and_local_modes": 1651,
+      "n_modes_exceeding_1e8": 39,
+      "worst_u_sol_over_f_all": 3.3890181046660717e-06,
+      "worst_abs_u_sol_acoustic": 1.909499780896381e-09,
+      "worst_u_sol_over_f_opt_loc": 5.647110599212677e-10,
+      "max_comp_backward_err_exceeding": 1.8423193276944428e-16,
+      "mu_core_pct": 95.90552500913606,
+      "R_f_kHz": 15.427889963412246,
+      "R_u_kHz": 0.20913242797330145,
+      "X_f_kHz": 68.81730995155236,
+      "X_u_kHz": 0.973479046514172,
+      "R_f_T_core_pct": 98.58803959073794,
+      "R_r_rigid_pct": 99.8858194491587,
+      "R_f_T_lig_pct": 1.4119604092620697,
+      "R_f_V_lig_pct": 71.5147443788434,
+      "X_f_T_core_pct": 29.36885362690752,
+      "X_r_rigid_pct": 9.542834011633535e-25,
+      "X_f_T_lig_pct": 70.6311463730925,
+      "X_f_V_lig_pct": 37.212622393742514,
+      "lambda_t_solid_over_a_R": 5.043532725729895,
+      "lambda_t_eff_over_a_R": 0.568343064462952,
+      "loc_T1u_nom_f_star": 0.22095798769714073,
+      "loc_T1u_nom_u_ref": 0.003311530539290691,
+      "loc_T1u_nom_kHz": 17.192976988041803,
+      "loc_T1u_pert_f_star": 0.24268865848518315,
+      "loc_T1u_pert_u_ref": 0.003230421081483811,
+      "loc_T1g_nom_f_star": 0.21676922788608435,
+      "loc_T1g_nom_u_ref": 0.006103152569664925,
+      "loc_T1g_pert_f_star": 0.24430854070027785,
+      "loc_T1g_pert_u_ref": 0.005940828446574786,
+      "O_M0_R_vs_T1u": 0.9992074364928863,
+      "delta_loc_pct": -10.266325755319894,
+      "u_delta_loc_pct": 1.8133434139682345,
+      "shift_LOC_T1u_pct": 9.834752304962098,
+      "u_shift_LOC_T1u_pct": 0.16666169898120353,
+      "shift_LOC_T1g_pct": 12.704438301854285,
+      "u_shift_LOC_T1g_pct": 0.3342485893505507,
+      "shift_R_b6_pct": 9.410936758241885,
+      "u_shift_R_b6_pct": 0.08879670653673263,
+      "shift_X_b7_pct": -0.7256759277664996,
+      "u_shift_X_b7_pct": 0.1576151276086908,
+      "shift_c_l_eff_pct": 7.7391890878442196,
+      "u_shift_c_l_eff_pct": 0.15362306237075088,
+      "shift_GX_mid_b3_pct": 8.00058404870587,
+      "u_shift_GX_mid_b3_pct": 0.09011511989399905,
+      "shift_X_b6_LA_pct": 8.24787683862808,
+      "u_shift_X_b6_LA_pct": 0.08963033892307962,
+      "shift_c_t_eff_pct": 15.010999975226525,
+      "u_shift_c_t_eff_pct": 0.27029536317632535,
+      "shift_X_b12_TA_pct": 15.005346385598234,
+      "u_shift_X_b12_TA_pct": 0.19127751131822032,
+      "shift_M_b2_ztrans_pct": 15.335994378443708,
+      "u_shift_M_b2_ztrans_pct": 0.18689724281307826,
+      "n_protected_GX": 2,
+      "n_protected_MR": 1,
+      "n_avoided_total": 0,
+      "peak_mixing_GX": 0.0034299259824829317,
+      "peak_mixing_MR": 0.0012914464019059208,
+      "MR_z_bandwidth": 0.9357765341157418,
+      "default_safe_lo_kHz": 16.513066,
+      "default_lo_margin_uref": 5.188940126103954,
+      "finer_safe_lo_kHz": 16.12056,
+      "finer_safe_hi_kHz": 67.350356,
+      "finer_lo_margin_uref": 3.312112372667624,
+      "finer_hi_margin_uref": 1.5069192875191602
+    },
+    "itemized_checks": [
+      {
+        "file": "results.tex",
+        "reported_token": "15.43\\pm0.21",
+        "t19_ground_truth": "15.43 +/- 0.21",
+        "verified_present": true
+      },
+      {
+        "file": "results.tex",
+        "reported_token": "68.82\\pm0.97",
+        "t19_ground_truth": "68.82 +/- 0.97",
+        "verified_present": true
+      },
+      {
+        "file": "results.tex",
+        "reported_token": "+9.41\\%",
+        "t19_ground_truth": "+9.41%",
+        "verified_present": true
+      },
+      {
+        "file": "results.tex",
+        "reported_token": "-0.73\\%",
+        "t19_ground_truth": "-0.73%",
+        "verified_present": true
+      },
+      {
+        "file": "results.tex",
+        "reported_token": "98.59\\%",
+        "t19_ground_truth": "98.59%",
+        "verified_present": true
+      },
+      {
+        "file": "results.tex",
+        "reported_token": "71.51\\%",
+        "t19_ground_truth": "71.51%",
+        "verified_present": true
+      },
+      {
+        "file": "results.tex",
+        "reported_token": "29.37\\%",
+        "t19_ground_truth": "29.37%",
+        "verified_present": true
+      },
+      {
+        "file": "results.tex",
+        "reported_token": "5.04",
+        "t19_ground_truth": "5.04",
+        "verified_present": true
+      },
+      {
+        "file": "results.tex",
+        "reported_token": "0.568",
+        "t19_ground_truth": "0.568",
+        "verified_present": true
+      },
+      {
+        "file": "results.tex",
+        "reported_token": "39 of the 1,955",
+        "t19_ground_truth": "39/1955",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "1,651",
+        "t19_ground_truth": "1651",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "5.647\\times10^{-10}",
+        "t19_ground_truth": "5.647e-10",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "3.389\\times10^{-6}",
+        "t19_ground_truth": "3.389e-06",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "1.909\\times10^{-9}",
+        "t19_ground_truth": "1.909e-09",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "1.84\\times10^{-16}",
+        "t19_ground_truth": "1.84e-16",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "95.91\\%",
+        "t19_ground_truth": "95.91%",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "5.044",
+        "t19_ground_truth": "5.044",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "0.568",
+        "t19_ground_truth": "0.568",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "17.19",
+        "t19_ground_truth": "17.19",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "0.99921",
+        "t19_ground_truth": "0.99921",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "10.27\\pm1.81\\%",
+        "t19_ground_truth": "10.27 +/- 1.81%",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "99.89",
+        "t19_ground_truth": "99.89",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "70.63",
+        "t19_ground_truth": "70.63",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "37.21",
+        "t19_ground_truth": "37.21",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "0.220958\\pm0.003312",
+        "t19_ground_truth": "0.220958 +/- 0.003312",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "0.242689\\pm0.003230",
+        "t19_ground_truth": "0.242689 +/- 0.003230",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "0.216769\\pm0.006103",
+        "t19_ground_truth": "0.216769 +/- 0.006103",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "0.244309\\pm0.005941",
+        "t19_ground_truth": "0.244309 +/- 0.005941",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "+9.83 & 0.17",
+        "t19_ground_truth": "+9.83 / 0.17",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "+12.70 & 0.33",
+        "t19_ground_truth": "+12.70 / 0.33",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "+9.41 & 0.09",
+        "t19_ground_truth": "+9.41 / 0.09",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "-0.73 & 0.16",
+        "t19_ground_truth": "-0.73 / 0.16",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "+7.74 & 0.15",
+        "t19_ground_truth": "+7.74 / 0.15",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "+8.00 & 0.09",
+        "t19_ground_truth": "+8.00 / 0.09",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "+8.25 & 0.09",
+        "t19_ground_truth": "+8.25 / 0.09",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "+15.01 & 0.27",
+        "t19_ground_truth": "+15.01 / 0.27",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "+15.01 & 0.19",
+        "t19_ground_truth": "+15.01 / 0.19",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "+15.34 & 0.19",
+        "t19_ground_truth": "+15.34 / 0.19",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "0.00343",
+        "t19_ground_truth": "0.00343",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "0.00129",
+        "t19_ground_truth": "0.00129",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "0.936",
+        "t19_ground_truth": "0.936",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "16.51, withheld & 5.19",
+        "t19_ground_truth": "16.51 / 5.19",
+        "verified_present": true
+      },
+      {
+        "file": "supp_body.tex",
+        "reported_token": "16.12--67.35 & 3.31 & 1.51",
+        "t19_ground_truth": "16.12-67.35 / 3.31, 1.51",
+        "verified_present": true
+      },
+      {
+        "file": "response_letter.tex",
+        "reported_token": "15.43~kHz",
+        "t19_ground_truth": "15.43",
+        "verified_present": true
+      },
+      {
+        "file": "response_letter.tex",
+        "reported_token": "98.59\\%",
+        "t19_ground_truth": "98.59%",
+        "verified_present": true
+      },
+      {
+        "file": "response_letter.tex",
+        "reported_token": "95.91\\%",
+        "t19_ground_truth": "95.91%",
+        "verified_present": true
+      },
+      {
+        "file": "response_letter.tex",
+        "reported_token": "0.568",
+        "t19_ground_truth": "0.568",
+        "verified_present": true
+      },
+      {
+        "file": "response_letter.tex",
+        "reported_token": "68.82~kHz",
+        "t19_ground_truth": "68.82",
+        "verified_present": true
+      },
+      {
+        "file": "response_letter.tex",
+        "reported_token": "70.63\\%",
+        "t19_ground_truth": "70.63%",
+        "verified_present": true
+      },
+      {
+        "file": "response_letter.tex",
+        "reported_token": "17.19~kHz",
+        "t19_ground_truth": "17.19",
+        "verified_present": true
+      },
+      {
+        "file": "response_letter.tex",
+        "reported_token": "0.99921",
+        "t19_ground_truth": "0.99921",
+        "verified_present": true
+      },
+      {
+        "file": "response_letter.tex",
+        "reported_token": "9.83\\% and 9.41\\%",
+        "t19_ground_truth": "9.83% / 9.41%",
+        "verified_present": true
+      },
+      {
+        "file": "response_letter.tex",
+        "reported_token": "7.74--8.25\\%",
+        "t19_ground_truth": "7.74-8.25%",
+        "verified_present": true
+      },
+      {
+        "file": "response_letter.tex",
+        "reported_token": "3.389\\times10^{-6}",
+        "t19_ground_truth": "3.389e-06",
+        "verified_present": true
+      },
+      {
+        "file": "response_letter.tex",
+        "reported_token": "16.12--67.35~kHz",
+        "t19_ground_truth": "16.12-67.35",
+        "verified_present": true
+      }
+    ]
+  },
+  "manuscript_and_response_audit": {
+    "files_audited": [
+      "abstract.tex",
+      "meta.tex",
+      "highlights.txt",
+      "main.tex",
+      "body.tex",
+      "results.tex",
+      "supplement.tex",
+      "supp_body.tex",
+      "response_letter.tex",
+      "cover_letter.tex"
+    ],
+    "mention_counts_by_file": {
+      "abstract.tex": 0,
+      "meta.tex": 0,
+      "highlights.txt": 0,
+      "main.tex": 0,
+      "body.tex": 5,
+      "results.tex": 15,
+      "supplement.tex": 0,
+      "supp_body.tex": 4,
+      "response_letter.tex": 6,
+      "cover_letter.tex": 1
+    },
+    "total_mentions": 31,
+    "overclaim_pattern_matches": [
+      {
+        "pattern": "claims_demonstrated_local_resonance",
+        "file": "results.tex",
+        "line": 359,
+        "match": "demonstration of pure subwavelength local resonan",
+        "context": "Increasing ligament diameter by 10\\% shifted the lower edge almost as much as the clamped translation mode. The change separated it from bending modes but did not discriminate against longitudinal neighbors. Tracking found three symmetry-protected crossings and no avoided crossing. Moreover, 39 of the 1,955 nonrigid modes failed the prescribed relative solver criterion, all near the acoustic limit. The mechanism test is inconclusive and provides no demonstration of pure subwavelength local resonance (Supplementary Section~S13).",
+        "classification": "negated_accurate_disclaimer"
+      },
+      {
+        "pattern": "claims_demonstrated_local_resonance",
+        "file": "response_letter.tex",
+        "line": 369,
+        "match": "demonstration of pure subwavelength local resonan",
+        "context": "\\par\\textbf{Section 7.3, Table 5 and Supplementary Section S13.}\\enspace \u201cTracking found three symmetry-protected crossings and no avoided crossing. Moreover, 39 of the 1,955 nonrigid modes failed the prescribed relative solver criterion, all near the acoustic limit. The mechanism test is inconclusive and provides no demonstration of pure subwavelength local resonance (Supplementary Section~S13).\u201d",
+        "classification": "negated_accurate_disclaimer"
+      },
+      {
+        "pattern": "claims_pure_local_resonance_works",
+        "file": "response_letter.tex",
+        "line": 359,
+        "match": "works when band gap forms from the local resonan",
+        "context": "2. The elastic wave band gap forms not only from the Bragg scattering type, but also from the local resonance type. Is the present tool still works when band gap forms from the local resonance type?",
+        "classification": "verbatim_reviewer_question_quote"
+      }
+    ],
+    "actual_overclaims_found": 0,
+    "scope_boundary_checks": {
+      "body_sec4_1_states_single_isotropic_solid_scope": true,
+      "body_sec4_1_excludes_multimaterial_coated_contact_damping": true,
+      "body_sec4_1_explicitly_excludes_dedicated_internal_resonators_as_future_work": false,
+      "results_sec7_3_states_no_pure_lr_demonstration": true,
+      "results_sec7_3_explains_builtin_resonator_family_is_connected_mass_ligament": false,
+      "results_sec10_scope_mentions_local_resonance_exclusion_and_future_work": false,
+      "supp_sec13_mentions_scope_boundary_and_future_work": false,
+      "response_r4_2_mentions_builtin_family_scope_and_future_work": false,
+      "unqualified_resonators_family_label_in_intro_or_sec4_1": {
+        "body_line_13_present": true,
+        "body_line_109_present": true,
+        "note": "Section 1 (line 13) lists 'resonators' as a family label before Section 4.1 (line 109) defines it as single-phase connected mass-and-bar/ligament cells; qualifying this in Sections 1, 4.1, 7.3, and 10 prevents any reader from mistaking the family label for dedicated subwavelength local resonators."
+      }
+    },
+    "all_mentions": [
+      {
+        "file": "body.tex",
+        "line": 13,
+        "keywords": [
+          "resonat"
+        ],
+        "text": "The library, command line, browser application and Model Context Protocol (MCP) server \\citep{mcp2025specification} share the same operations. Supported targets include solid fraction, elastic moduli, Poisson ratio and complete band gaps. The geometry choices include triply periodic minimal surfaces (TPMS), strut lattices and resonators. The workflow can export stereolithography (STL) surface meshes and screen them against specified manufacturing constraints. The study concerns small-strain linear elasticity and numerical acceptance. Manufacturing and in-service performance require separate evidence."
+      },
+      {
+        "file": "body.tex",
+        "line": 25,
+        "keywords": [
+          "bragg",
+          "local resonan"
+        ],
+        "text": "Bloch finite elements and dedicated phononic tools calculate dispersion and gaps \\citep{krattiger2014bloch,sugawara2026phoxonic}. Lucklum and Vellekoop compared computed gaps for a three-dimensional phononic lattice with transmission measured through printed specimens \\citep{lucklum2018bandgap}. Elmadih et al. studied dispersion and transmission numerically for several three-dimensional lattices \\citep{elmadih2019multidimensional}. Single-phase printed lattices provide experimental examples \\citep{warmuth2017single,dalessandro2016modeling}. Local resonances can open low-frequency gaps \\citep{liu2000locally,matlack2016composite} or interact with Bragg scattering \\citep{krushynska2017coupling,hussein2014dynamics}."
+      },
+      {
+        "file": "body.tex",
+        "line": 107,
+        "keywords": [
+          "bragg",
+          "coated",
+          "contact",
+          "damping",
+          "friction",
+          "multiple materials",
+          "outside the model",
+          "resonat",
+          "viscoelastic"
+        ],
+        "text": "where $f$ is physical frequency and $c_t$ is the shear-wave speed of the solid. A target in pressure units requires a material modulus. A target in hertz also requires the cell size. A request without the quantities needed for conversion remains incomplete. The small-strain Bloch problem permits both Bragg scattering and coupled motion of resolved elastic resonators within one isotropic solid. Coated resonators made of multiple materials, unilateral contact, friction and viscoelastic damping lie outside the model."
+      },
+      {
+        "file": "body.tex",
+        "line": 109,
+        "keywords": [
+          "resonat"
+        ],
+        "text": "The geometry is defined by an implicit surface. Triply periodic minimal surface (TPMS) networks and sheets use a level-set threshold set by the target solid fraction. The choices are gyroid, Schwarz P, diamond and Schoen's I-WP surface (IWP). Simple-cubic, body-centered-cubic and octet strut lattices are parameterized by strut radius and optional nodal-sphere radius. For the resonators, a cube or sphere forms the central mass and bars or ligaments connect neighboring masses. Their core size and connector width vary independently within the family validity rules."
+      },
+      {
+        "file": "body.tex",
+        "line": 204,
+        "keywords": [
+          "resonat"
+        ],
+        "text": "Both the static and the gap checks require at least three voxels across the load-path feature at the finest resolution. We define this feature by the diameter of the largest ball that passes through the solid along each axis. This is the bar width of a resonator or the strut diameter of a strut lattice. For a minimal-surface cell, we compute the bottleneck on a $128^3$ grid. Below the threshold, the static checker tries a finer triplet. Any certificate that the threshold still prevents is reported as undetermined. For gaps, a feature failure precludes both numeric endpoints, certification and any refutation based on the fit. Independent bound violations and empty or invalid geometry remain grounds for refusal. The three-voxel cutoff is empirical."
+      },
+      {
+        "file": "results.tex",
+        "line": 62,
+        "keywords": [
+          "resonat"
+        ],
+        "text": "Of 68 guarded static bounds or gap edges, 57 were sound and 11 marginal. Eight marginal values were density bounds, and two of these, both lower bounds, lay above the reference value by less than 0.01\\%, inside its uncertainty $u=0.02\\%$. Of 24 claims certified under the original rules, 23 agreed and one marginal maximum-density claim was inconclusive against the reference uncertainty. The released feature rule withholds one of the agreeing claims, the gap of the thin resonator with 0.061$a$ ligaments, which span 2.4 voxels at $n=40$. The claims come from six cells and are not independent, so we give no rate bound."
+      },
+      {
+        "file": "results.tex",
+        "line": 64,
+        "keywords": [
+          "resonat"
+        ],
+        "text": "The largest discrepancy among the extrapolated static moduli was 29.6\\% for the shear modulus of the 0.061$a$-ligament resonator. The checker marked that quantity unconverged and the cell's certificate did not rely on it."
+      },
+      {
+        "file": "results.tex",
+        "line": 87,
+        "keywords": [
+          "resonat"
+        ],
+        "text": "In the historical comparison, 12 of 16 edges were sound and one was marginal. The remaining three upper edges had no safe value (\\fig{fig:gap}b,c). The original gap guard had graded as sound on all three. The lower edge of the $0.061a$-ligament resonator was marginal."
+      },
+      {
+        "file": "results.tex",
+        "line": 157,
+        "keywords": [
+          "resonat"
+        ],
+        "text": "With drift and feature checks, six of the twelve gaps remain certified on the stored solves. Three cube-and-bar comparison cells and the PA12 filter lose their safe upper edge. The 0.061$a$-ligament resonator and the 316L filter fail the feature rule, with 2.4 voxels across the connector at $n=40$. Section~\\ref{sec:filter} reports a finer gap check of both filters."
+      },
+      {
+        "file": "results.tex",
+        "line": 295,
+        "keywords": [
+          "resonat"
+        ],
+        "text": "The resonator met the mount's nominal targets in simulation. The exported mesh also passed reanalysis, but erosion of the nominal geometry reduced stiffness below the requirement."
+      },
+      {
+        "file": "results.tex",
+        "line": 298,
+        "keywords": [
+          "resonat"
+        ],
+        "text": "We set an illustrative requirement within the reach of the atlas. The mount must support 1.8~kN with at most 0.25~mm axial deflection in a $6\\times6\\times6$ block between bonded rigid plates. The structural requirement corresponds to 7.2~kN/mm. With a 120~mm block height $H$ and $120\\times120$~mm loaded area $A$, the uniaxial estimate $k=\\E A/H$ sets a cell target of $\\E\\geq60.0$~MPa. The frequency requirement is a complete gap over 11.50--14.95~kHz for structure-borne noise. Gap frequencies scale with $c_t/a$, so 20~mm PA12 cells place complete gaps in the kilohertz range; the case addresses kilohertz structure-borne noise, and isolating a much lower band would need larger cells or heavier resonator masses."
+      },
+      {
+        "file": "results.tex",
+        "line": 300,
+        "keywords": [
+          "viscoelastic"
+        ],
+        "text": "With the nominal PA12 properties ($E_s=1.70$~GPa, $\\nu_s=0.39$, $\\rho_s=1010$~kg/m$^3$) and $a=20$~mm, Eq.~\\eqref{eq:scale} maps the request to $\\E/E_s\\geq0.03529$ and a dimensionless gap covering 0.2956--0.3843. Because $\\E$ scales with $E_s$ and the gap frequencies with $\\sqrt{E_s}$, the certificate found below keeps its stiffness target for a static modulus of at least 1.60~GPa (0.941 times nominal) and its gap for a kilohertz storage modulus of at most 2.13~GPa (1.251 times nominal), with the other properties fixed. PA12 is viscoelastic and the case uses nominal datasheet properties, so its static and kilohertz moduli each need checking against this window before use."
+      },
+      {
+        "file": "results.tex",
+        "line": 302,
+        "keywords": [
+          "resonat"
+        ],
+        "text": "Three atlas candidates cleared the pessimistic estimate for the adopted specification. A cube-and-bar resonator passed. Its guarded Young's modulus was 63.76~MPa, 6.3\\% above the cell target, and the guarded gap was 10.28--25.60~kHz (\\fig{fig:gallery}). The historical conforming reference of Section~\\ref{sec:verification} ($n=15$--30) gave $\\E=67.3\\pm1.0$~MPa ($\\pm2u$) from long-wavelength wave speeds and a gap of 9.73--26.91~kHz, which contains the guarded gap with margins of 3.0 and 2.5 times $2u$."
+      },
+      {
+        "file": "results.tex",
+        "line": 309,
+        "keywords": [
+          "resonat"
+        ],
+        "text": "To check the homogenized description against an explicitly resolved lattice, we compared $3\\times3\\times3$ blocks at the same voxel resolution ($n=32$ per cell). The voxel block was 1.24\\% stiffer than the homogenized block for the resonator and 0.67\\% stiffer for the octet. The finite comparison checks the role of the plates and free lateral faces at this size for axial loading."
+      },
+      {
+        "file": "results.tex",
+        "line": 323,
+        "keywords": [
+          "resonat"
+        ],
+        "text": "We converted the exported resonator mesh back to voxels and repeated the checks. It passed both the static and gap targets, with a guarded interval of 10.50--24.87~kHz. The manufacturing screen passed at a 0.8~mm minimum feature limit. Eroding the nominal surface by $0.01a$ reduced $\\E$ to 54.4~MPa, below the 60.0~MPa requirement. The reference also failed its erosion check."
+      },
+      {
+        "file": "results.tex",
+        "line": 333,
+        "keywords": [
+          "damping"
+        ],
+        "text": "With the same material and geometric ratios, the 20~mm mount request at 11.50--14.95~kHz and a 2~m cell request at 115.0--149.5~Hz both passed. The guarded edges scaled from 10.284--25.596~kHz to 102.84--255.96~Hz. The homogenized modulus stayed fixed, but a similar six-cell-wide cube would span 12~m and weigh about 411.5 tonnes. Under corresponding boundary conditions its axial stiffness scales with length and mass with length cubed. This tests frequency conversion without demonstrating a compact low-frequency mount or accounting for damping."
+      },
+      {
+        "file": "results.tex",
+        "line": 338,
+        "keywords": [
+          "resonat"
+        ],
+        "text": "The filter specifies a 35.00--42.00~kHz complete gap at $a=10$~mm. We evaluated a PA12 sphere-and-ligament resonator and a 316L stainless-steel cube-and-bar resonator. With the drift and feature rules, both needed a finer gap check before the checker accepted them."
+      },
+      {
+        "file": "results.tex",
+        "line": 357,
+        "keywords": [
+          "bragg",
+          "resonat"
+        ],
+        "text": "At R the cores translate out of phase, with 98.59\\% of the kinetic energy in the core and 71.51\\% of the strain energy in the ligaments. The bulk shear wavelength spans 5.04 cells, but the effective lattice shear wavelength spans only 0.568. At X the ligaments carry most kinetic energy (Table~5). The observations suggest coupled resonator motion at the Bragg scale of the compliant lattice."
+      },
+      {
+        "file": "results.tex",
+        "line": 359,
+        "keywords": [
+          "local resonan",
+          "mechanism test",
+          "subwavelength"
+        ],
+        "text": "Increasing ligament diameter by 10\\% shifted the lower edge almost as much as the clamped translation mode. The change separated it from bending modes but did not discriminate against longitudinal neighbors. Tracking found three symmetry-protected crossings and no avoided crossing. Moreover, 39 of the 1,955 nonrigid modes failed the prescribed relative solver criterion, all near the acoustic limit. The mechanism test is inconclusive and provides no demonstration of pure subwavelength local resonance (Supplementary Section~S13)."
+      },
+      {
+        "file": "results.tex",
+        "line": 401,
+        "keywords": [
+          "viscoelastic"
+        ],
+        "text": "The physics covers small-strain linear elasticity of one isotropic solid in cubic cells. Material presets use nominal datasheet values without scatter. The model excludes anisotropy and porosity from laser sintering PA12 or laser powder-bed fusion of 316L, as well as viscoelastic loss in PA12. A stiffness loss above 5.9\\% would remove the mount's nominal margin."
+      },
+      {
+        "file": "supp_body.tex",
+        "line": 16,
+        "keywords": [
+          "resonat"
+        ],
+        "text": "The order cap, the phase set and the factor were examined on 11 cells that are not among the 50 verification cells: flat-faced and thin resonators, thin struts and two minimal-surface cells, solved at $n=32$, 48, 64 and 80 with five grid phases and at $n=96$ with two. For the resonators the converged value lay 2--6\\% below the smallest computed value, because the corner and cut-voxel error decays at an order of about 0.5--1 and varies by 2--6\\% between phases."
+      },
+      {
+        "file": "supp_body.tex",
+        "line": 20,
+        "keywords": [
+          "resonat"
+        ],
+        "text": "For the Bloch edge fit, the order is capped at two. If no order is fitted, the changes are within twice the phase spread and the edge does not move toward the claim, the checker uses the finest estimate and phase spread. A rising lower edge or a falling upper edge without a fitted order has no safe edge, and neither has a sequence that fits neither rule. The finest resolution of either block must also place three voxels across the load-path feature, the diameter of the largest ball that passes through the solid along each axis. It is the bar width for resonators and the strut diameter for strut lattices. For minimal surfaces we bisect the distance threshold at which the interior of a $128^3$ raster ceases to percolate in all three directions. For center-to-void-center distance $D$ in voxels the halfway interface gives diameter $2(D-0.5)a/128$. Adding half a voxel instead overestimated the fixed-raster diameter by $2a/128$. Checks included slabs, straight connectors, periodic translations, all four minimal-surface types and threshold crossings. This convention does not ensure conservatism on an arbitrary curved surface. Three static sheet feature decisions at $n=64$ changed and no Bloch feature decision changed. On the 50 static comparison cells the corrected minimum was 3.125 voxels and no verdict changed."
+      },
+      {
+        "file": "supp_body.tex",
+        "line": 273,
+        "keywords": [
+          "resonat"
+        ],
+        "text": "In the six-cell comparison, the marginal maximum-density claim for a Schwarz P sheet cleared the internal bound only narrowly, while the external reference uncertainty made the comparison inconclusive. The marginal lower edge of the 0.061$a$-ligament resonator changed sides when the quadratic reference levels were refined. In the DOLFINx comparison its lower edge stayed marginal under all variants. Under the originally planned reference levels, the six-cell comparison gave 48 sound and 20 marginal values, and the DOLFINx comparison with the original gap guard gave four marginal edges; neither had an unsound value."
+      },
+      {
+        "file": "supp_body.tex",
+        "line": 745,
+        "keywords": [
+          "resonat"
+        ],
+        "text": "Resonators & 152 & 130 & 58 & 4 & 103 & 61 & 2 \\\\"
+      },
+      {
+        "file": "response_letter.tex",
+        "line": 357,
+        "keywords": [
+          "local resonan"
+        ],
+        "text": "\\subsection*{Comment R4.2 \\quad Local resonance}"
+      },
+      {
+        "file": "response_letter.tex",
+        "line": 359,
+        "keywords": [
+          "bragg",
+          "local resonan"
+        ],
+        "text": "2. The elastic wave band gap forms not only from the Bragg scattering type, but also from the local resonance type. Is the present tool still works when band gap forms from the local resonance type?"
+      },
+      {
+        "file": "response_letter.tex",
+        "line": 361,
+        "keywords": [
+          "local resonan",
+          "local-resonan",
+          "resonat"
+        ],
+        "text": "\\textbf{Response.} Thank you for asking whether the method can detect a gap caused by local resonance. This led us to compare the PA12 filter\u2019s motion with that of a clamped resonator. The equations can represent both mechanisms in a single elastic solid. We could not establish a purely local-resonance gap."
+      },
+      {
+        "file": "response_letter.tex",
+        "line": 363,
+        "keywords": [
+          "bragg"
+        ],
+        "text": "At the lower edge, 15.43~kHz, neighboring cores translate out of phase. The core carries 98.59\\% of kinetic energy but also contains 95.91\\% of the mass. The effective transverse wavelength is only 0.568 cell lengths. At the upper edge, 68.82~kHz, the ligaments carry 70.63\\% of kinetic energy. These observations suggest coupled motion at the Bragg scale of the softened lattice."
+      },
+      {
+        "file": "response_letter.tex",
+        "line": 368,
+        "keywords": [
+          "bragg",
+          "coated",
+          "contact",
+          "damping",
+          "friction",
+          "multiple materials",
+          "outside the model",
+          "resonat",
+          "viscoelastic"
+        ],
+        "text": "\\par\\textbf{Section 4.1.}\\enspace \u201cThe small-strain Bloch problem permits both Bragg scattering and coupled motion of resolved elastic resonators within one isotropic solid. Coated resonators made of multiple materials, unilateral contact, friction and viscoelastic damping lie outside the model.\u201d"
+      },
+      {
+        "file": "response_letter.tex",
+        "line": 369,
+        "keywords": [
+          "local resonan",
+          "mechanism test",
+          "subwavelength"
+        ],
+        "text": "\\par\\textbf{Section 7.3, Table 5 and Supplementary Section S13.}\\enspace \u201cTracking found three symmetry-protected crossings and no avoided crossing. Moreover, 39 of the 1,955 nonrigid modes failed the prescribed relative solver criterion, all near the acoustic limit. The mechanism test is inconclusive and provides no demonstration of pure subwavelength local resonance (Supplementary Section~S13).\u201d"
+      },
+      {
+        "file": "cover_letter.tex",
+        "line": 27,
+        "keywords": [
+          "local-resonan"
+        ],
+        "text": "The engineering examples now distinguish connector thickness from bulk feature size. A scale comparison and a modal study clarify the limits of the low-frequency and local-resonance interpretations. We have no physical measurements on these designs and identify that part of Reviewer 4's request as open."
+      }
+    ],
+    "affirmative_overclaims": []
+  },
+  "summary_findings": {
+    "overstatements_of_local_resonance_found": 0,
+    "all_t19_numbers_verified_against_source": true,
+    "n_t19_number_checks": 55,
+    "n_t19_number_checks_passed": 55,
+    "builtin_families_count": 3,
+    "builtin_kinds_count": 9,
+    "builtin_search_arms_count": 13,
+    "atlas_grid_specs_per_nu": 2722,
+    "single_phase_isotropic_only": true,
+    "has_multimaterial_or_coated_resonator_code": false,
+    "multimaterial_raw_regex_hits_solid_void_only": 1,
+    "has_damping_or_viscoelastic_code": false,
+    "has_cantilever_or_chiral_internal_resonator_code": false,
+    "editorial_tightenings_recommended_for_writer": [
+      "Section 1 (body.tex:13) & Section 4.1 (body.tex:107-109): Clarify that the third built-in family ('resonators': cube-and-bar and sphere-and-ligament cells) consists of single-phase straight-connector mass-and-ligament periodic cells targeting Bragg-scattering and coupled structural-resonance gaps, and explicitly state that dedicated single-solid internal-resonator geometries (e.g., cantilevered or chiral/spiral-ligament subwavelength resonators) and multi-material coated-inclusion local-resonance metamaterials lie outside the current release scope (left to future work).",
+      "Section 7.3 (results.tex:355-370): Retain all verified T19 numbers and the inconclusive/negative local-resonance interpretation intact; add one explicit sentence noting that the straight axial connectors of the built-in mass-and-ligament family couple core translation directly to longitudinal lattice wave propagation, so operation of the checker on a demonstrated pure subwavelength local-resonance band gap remains unestablished and outside the current release scope.",
+      "Section 10 'Scope of the physical model' (results.tex:400-408): Add an explicit scope-boundary and future-work paragraph stating that AMM's current release targets single-phase isotropic Bragg-scattering and coupled structural-resonance periodic cells (TPMS, struts, and straight-connector mass-and-ligament cells), whereas multi-material coated-inclusion metamaterials, dedicated internal-resonator subwavelength geometries, contact/friction, and viscoelastic damping lie outside current release scope and remain future work.",
+      "Supplement Section S13.2-S13.3 (supp_body.tex:894-964): Add one brief scope-boundary closing note echoing that AMM's built-in parametric families cover single-phase cubic TPMS, struts, and straight-connector mass-and-ligament cells without multi-material coated inclusions or cantilevered/chiral internal resonators, so pure subwavelength local-resonance demonstration remains outside current release scope (future work).",
+      "Response Letter Comment R4.2 (response_letter.tex:357-370): Retain stance 'partial'; format with the binding three-block structure (verbatim quote, bold Response, \\medskip + bold 'Changes in the revised manuscript:' with indented excerpts); explicitly state the parametric-family and constitutive scope boundary (current release targets single-phase isotropic Bragg/coupled structural-resonance cells; dedicated internal-resonator geometries and multi-material coated-inclusion local-resonance metamaterials are outside current release scope and noted as future work) and acknowledge candidly that operation on a demonstrated pure local-resonance gap remains unestablished."
+    ]
+  }
+}

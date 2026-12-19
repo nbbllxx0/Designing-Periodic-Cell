@@ -1,0 +1,98 @@
+{
+  "browser": "msedge.exe",
+  "web_dist": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T05\\code\\web\\dist",
+  "n_fixtures": 10,
+  "all_passed": true,
+  "results": [
+    {
+      "fixture": "thin_bar_onesided_upper_0607",
+      "passed": true,
+      "edge_status": "unresolved",
+      "n_gap_safe_rects": 0,
+      "n_band_polylines": 24,
+      "badge_text": "guarded edges: unresolved (load-path feature 0.0657 a spans 2.63 voxels at n = 40 (< 3): raise the resolution)",
+      "outcome_card_class": null
+    },
+    {
+      "fixture": "thin_bar_onesided_lower_0114",
+      "passed": true,
+      "edge_status": "unresolved",
+      "n_gap_safe_rects": 0,
+      "n_band_polylines": 24,
+      "badge_text": "guarded edges: unresolved (load-path feature 0.0667 a spans 2.67 voxels at n = 40 (< 3): raise the resolution)",
+      "outcome_card_class": null
+    },
+    {
+      "fixture": "legacy_316L_numeric_feature_failed",
+      "passed": true,
+      "edge_status": "unresolved",
+      "n_gap_safe_rects": 0,
+      "n_band_polylines": 24,
+      "badge_text": "guarded edges: unresolved (load-path feature 0.06 a spans 2.40 voxels at n = 40 (< 3): raise the resolution)",
+      "outcome_card_class": null
+    },
+    {
+      "fixture": "missing_convergence_data_resolved_feature",
+      "passed": true,
+      "edge_status": "unresolved",
+      "n_gap_safe_rects": 0,
+      "n_band_polylines": 24,
+      "badge_text": "guarded edges: unresolved (modes inside the claimed interval at every resolution (likely false, not provable))",
+      "outcome_card_class": null
+    },
+    {
+      "fixture": "missing_convergence_data_thin_feature",
+      "passed": true,
+      "edge_status": "unresolved",
+      "n_gap_safe_rects": 0,
+      "n_band_polylines": 24,
+      "badge_text": "guarded edges: unresolved (load-path feature 0.0657 a spans 1.97 voxels at n = 30 (< 3): raise the resolution)",
+      "outcome_card_class": null
+    },
+    {
+      "fixture": "resolved_control",
+      "passed": true,
+      "edge_status": "resolved",
+      "n_gap_safe_rects": 1,
+      "n_band_polylines": 24,
+      "badge_text": "guarded safe interval 0.349-0.683; margins 0.143 below, 0.0354 above (certified)",
+      "outcome_card_class": null
+    },
+    {
+      "fixture": "schwarz_p_M11_raw_tpms_no_feature_meta",
+      "passed": true,
+      "edge_status": "unresolved",
+      "n_gap_safe_rects": 0,
+      "n_band_polylines": 24,
+      "badge_text": "guarded edges: unresolved (load-path feature 0.05661 a spans 2.26 voxels at n = 40 (< 3): raise the resolution)",
+      "outcome_card_class": null
+    },
+    {
+      "fixture": "inverted_guard_empty_interval_G09",
+      "passed": true,
+      "edge_status": "empty",
+      "n_gap_safe_rects": 0,
+      "n_band_polylines": 24,
+      "badge_text": "guarded interval: empty (empty guarded interval (inward guards crossed: safe lower 0.198 >= safe upper 0.195))",
+      "outcome_card_class": null
+    },
+    {
+      "fixture": "a14_re_evaluated_drift_partial_upper_removed",
+      "passed": true,
+      "edge_status": "partial",
+      "n_gap_safe_rects": 0,
+      "n_band_polylines": 24,
+      "badge_text": "guarded edges (partial): lower 0.206, upper unresolved (no safe upper edge: monotone drift toward the claim without an admissible convergence order)",
+      "outcome_card_class": null
+    },
+    {
+      "fixture": "archived_316L_full_session_no_certified_candidate_card",
+      "passed": true,
+      "edge_status": "unresolved",
+      "n_gap_safe_rects": 0,
+      "n_band_polylines": 24,
+      "badge_text": "guarded edges: unresolved (load-path feature 0.06 a spans 2.40 voxels at n = 40 (< 3): raise the resolution)",
+      "outcome_card_class": "outcomecard oc-numerically_undetermined"
+    }
+  ]
+}

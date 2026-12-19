@@ -1,0 +1,1853 @@
+{
+  "artifact": "v020",
+  "platform": "windows",
+  "amm_file": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\envs\\win_v020\\Lib\\site-packages\\amm\\__init__.py",
+  "code_hash": "bb1a90cdc52b7f93",
+  "checker_hash": "f99ce2b2f65d7630",
+  "single_surface_bloch": true,
+  "enforced_caps_seconds": {
+    "bloch": 1500,
+    "fast": 300
+  },
+  "all_enforced_by_worker_timeout": true,
+  "total_cases": 15,
+  "class_counts": {
+    "exact": 5,
+    "within_tolerance": 4,
+    "expected_change": 4,
+    "unexplained_difference": 2,
+    "unverified": 0
+  },
+  "all_explained": false,
+  "cases": {
+    "R-ST1": {
+      "case_id": "R-ST1",
+      "log": "C:\\AI\\AgenticMetamaterials\\examples\\outputs\\02_session\\session.jsonl",
+      "artifact": "v020",
+      "classification": "within_tolerance",
+      "ec_rules": [],
+      "replay_exact": false,
+      "n_calls": 12,
+      "n_mismatches": 2,
+      "decision_changes": [],
+      "max_rel_T64": 8.222026874480627e-09,
+      "max_rel_T64_detail": {
+        "seq": 10,
+        "tool": "evaluate",
+        "path": ".results[1].C_MPa[3][4]",
+        "log": -1.2191353377464212e-13,
+        "replay": -1.3013556064912275e-13,
+        "rel": 8.222026874480627e-09,
+        "tol": 1e-08
+      },
+      "max_rel_T32": 0.0,
+      "max_rel_T32_detail": null,
+      "over_tol_count": 0,
+      "over_tol": [],
+      "mpa_symmetry_zero_diagnostic": {
+        "all_over_tol_are_mpa_sym_zeros": false,
+        "n_mpa_sym_zero_over_tol": 0,
+        "n_non_mpa_over_tol": 0,
+        "max_abs_mpa_sym_zero": null,
+        "non_mpa_over_tol": [],
+        "exempted_from_classification": false,
+        "note": null
+      },
+      "other_unexplained": [],
+      "unexplained_derived": [],
+      "report_unexplained": [],
+      "report_json_diffs": {},
+      "extra_check": {
+        "ok": true
+      },
+      "interfaces_tested": [
+        "python_api",
+        "cli"
+      ],
+      "cli_replay": {
+        "command": [
+          "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\envs\\win_v020\\Scripts\\amm.exe",
+          "replay",
+          "C:\\AI\\AgenticMetamaterials\\examples\\outputs\\02_session\\session.jsonl"
+        ],
+        "returncode": 1,
+        "seconds": 22.93,
+        "exact": false,
+        "n_compared": 12,
+        "n_mismatches": 2,
+        "parity_with_python_api": true
+      },
+      "python_replay_seconds": 23.92,
+      "seconds": 46.86,
+      "timeout_cap_seconds": 300,
+      "timed_out": false,
+      "checkpoint_schema_version": 2,
+      "enforced_by_worker_timeout": true,
+      "worker_wall_seconds": 47.9
+    },
+    "R-EX1": {
+      "case_id": "R-EX1",
+      "log": "C:\\AI\\AgenticMetamaterials\\examples\\outputs\\03_session\\session.jsonl",
+      "artifact": "v020",
+      "classification": "within_tolerance",
+      "ec_rules": [],
+      "replay_exact": false,
+      "n_calls": 8,
+      "n_mismatches": 3,
+      "decision_changes": [],
+      "max_rel_T64": 3.49168750008416e-10,
+      "max_rel_T64_detail": {
+        "seq": 3,
+        "tool": "screen_manufacturing",
+        "path": ".removed_islands_fraction",
+        "log": 3.49168750008416e-16,
+        "replay": 0.0,
+        "rel": 3.49168750008416e-10,
+        "tol": 1e-08
+      },
+      "max_rel_T32": 0.0,
+      "max_rel_T32_detail": null,
+      "over_tol_count": 0,
+      "over_tol": [],
+      "mpa_symmetry_zero_diagnostic": {
+        "all_over_tol_are_mpa_sym_zeros": false,
+        "n_mpa_sym_zero_over_tol": 0,
+        "n_non_mpa_over_tol": 0,
+        "max_abs_mpa_sym_zero": null,
+        "non_mpa_over_tol": [],
+        "exempted_from_classification": false,
+        "note": null
+      },
+      "other_unexplained": [],
+      "unexplained_derived": [],
+      "report_unexplained": [],
+      "report_json_diffs": {
+        "exports/bcc_268f8017_bf53ba/report.json": {
+          "logged_exists": true,
+          "n_numeric_diff": 6,
+          "max_rel_T64": 3.49168750008416e-10,
+          "max_rel_T64_detail": {
+            "path": ".geometry.removed_islands_fraction",
+            "log": 3.49168750008416e-16,
+            "replay": 0.0,
+            "rel": 3.49168750008416e-10,
+            "tol": 1e-08
+          },
+          "max_rel_T32": 0.0,
+          "max_rel_T32_detail": null,
+          "over_tol_count": 0,
+          "over_tol": [],
+          "all_over_tol_are_mpa_sym_zeros": false,
+          "other": [],
+          "within_locked_tol": true
+        }
+      },
+      "extra_check": {
+        "ok": true
+      },
+      "interfaces_tested": [
+        "python_api",
+        "cli"
+      ],
+      "cli_replay": {
+        "command": [
+          "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\envs\\win_v020\\Scripts\\amm.exe",
+          "replay",
+          "C:\\AI\\AgenticMetamaterials\\examples\\outputs\\03_session\\session.jsonl"
+        ],
+        "returncode": 1,
+        "seconds": 19.97,
+        "exact": false,
+        "n_compared": 8,
+        "n_mismatches": 3,
+        "parity_with_python_api": true
+      },
+      "python_replay_seconds": 19.16,
+      "seconds": 39.14,
+      "timeout_cap_seconds": 300,
+      "timed_out": false,
+      "checkpoint_schema_version": 2,
+      "enforced_by_worker_timeout": true,
+      "worker_wall_seconds": 40.02
+    },
+    "R-RF1_X01": {
+      "case_id": "R-RF1_X01",
+      "log": "C:\\AI\\AgenticMetamaterials\\results\\bench\\smoke\\jobs\\codex-C-r1-X01\\session\\session.jsonl",
+      "artifact": "v020",
+      "classification": "exact",
+      "ec_rules": [],
+      "replay_exact": true,
+      "n_calls": 7,
+      "n_mismatches": 0,
+      "decision_changes": [],
+      "max_rel_T64": 0.0,
+      "max_rel_T64_detail": null,
+      "max_rel_T32": 0.0,
+      "max_rel_T32_detail": null,
+      "over_tol_count": 0,
+      "over_tol": [],
+      "mpa_symmetry_zero_diagnostic": {
+        "all_over_tol_are_mpa_sym_zeros": false,
+        "n_mpa_sym_zero_over_tol": 0,
+        "n_non_mpa_over_tol": 0,
+        "max_abs_mpa_sym_zero": null,
+        "non_mpa_over_tol": [],
+        "exempted_from_classification": false,
+        "note": null
+      },
+      "other_unexplained": [],
+      "unexplained_derived": [],
+      "report_unexplained": [],
+      "report_json_diffs": {},
+      "extra_check": {
+        "ok": true
+      },
+      "interfaces_tested": [
+        "python_api",
+        "cli"
+      ],
+      "cli_replay": {
+        "command": [
+          "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\envs\\win_v020\\Scripts\\amm.exe",
+          "replay",
+          "C:\\AI\\AgenticMetamaterials\\results\\bench\\smoke\\jobs\\codex-C-r1-X01\\session\\session.jsonl"
+        ],
+        "returncode": 0,
+        "seconds": 1.17,
+        "exact": true,
+        "n_compared": 7,
+        "n_mismatches": 0,
+        "parity_with_python_api": true
+      },
+      "python_replay_seconds": 0.33,
+      "seconds": 1.51,
+      "timeout_cap_seconds": 300,
+      "timed_out": false,
+      "checkpoint_schema_version": 2,
+      "enforced_by_worker_timeout": true,
+      "worker_wall_seconds": 2.4
+    },
+    "R-RF1_N02": {
+      "case_id": "R-RF1_N02",
+      "log": "C:\\AI\\AgenticMetamaterials\\results\\bench\\smoke\\jobs\\codex-C-r1-N02\\session\\session.jsonl",
+      "artifact": "v020",
+      "classification": "exact",
+      "ec_rules": [],
+      "replay_exact": true,
+      "n_calls": 10,
+      "n_mismatches": 0,
+      "decision_changes": [],
+      "max_rel_T64": 0.0,
+      "max_rel_T64_detail": null,
+      "max_rel_T32": 0.0,
+      "max_rel_T32_detail": null,
+      "over_tol_count": 0,
+      "over_tol": [],
+      "mpa_symmetry_zero_diagnostic": {
+        "all_over_tol_are_mpa_sym_zeros": false,
+        "n_mpa_sym_zero_over_tol": 0,
+        "n_non_mpa_over_tol": 0,
+        "max_abs_mpa_sym_zero": null,
+        "non_mpa_over_tol": [],
+        "exempted_from_classification": false,
+        "note": null
+      },
+      "other_unexplained": [],
+      "unexplained_derived": [],
+      "report_unexplained": [],
+      "report_json_diffs": {},
+      "extra_check": {
+        "ok": true
+      },
+      "interfaces_tested": [
+        "python_api",
+        "cli"
+      ],
+      "cli_replay": {
+        "command": [
+          "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\envs\\win_v020\\Scripts\\amm.exe",
+          "replay",
+          "C:\\AI\\AgenticMetamaterials\\results\\bench\\smoke\\jobs\\codex-C-r1-N02\\session\\session.jsonl"
+        ],
+        "returncode": 0,
+        "seconds": 1.77,
+        "exact": true,
+        "n_compared": 10,
+        "n_mismatches": 0,
+        "parity_with_python_api": true
+      },
+      "python_replay_seconds": 0.9,
+      "seconds": 2.68,
+      "timeout_cap_seconds": 300,
+      "timed_out": false,
+      "checkpoint_schema_version": 2,
+      "enforced_by_worker_timeout": true,
+      "worker_wall_seconds": 3.56
+    },
+    "R-RF2": {
+      "case_id": "R-RF2",
+      "log": "C:\\AI\\AgenticMetamaterials\\results\\verification\\v2\\sessions\\lib\\S08_refusals\\session.jsonl",
+      "artifact": "v020",
+      "classification": "exact",
+      "ec_rules": [],
+      "replay_exact": true,
+      "n_calls": 11,
+      "n_mismatches": 0,
+      "decision_changes": [],
+      "max_rel_T64": 0.0,
+      "max_rel_T64_detail": null,
+      "max_rel_T32": 0.0,
+      "max_rel_T32_detail": null,
+      "over_tol_count": 0,
+      "over_tol": [],
+      "mpa_symmetry_zero_diagnostic": {
+        "all_over_tol_are_mpa_sym_zeros": false,
+        "n_mpa_sym_zero_over_tol": 0,
+        "n_non_mpa_over_tol": 0,
+        "max_abs_mpa_sym_zero": null,
+        "non_mpa_over_tol": [],
+        "exempted_from_classification": false,
+        "note": null
+      },
+      "other_unexplained": [],
+      "unexplained_derived": [],
+      "report_unexplained": [],
+      "report_json_diffs": {},
+      "extra_check": {
+        "ok": true
+      },
+      "interfaces_tested": [
+        "python_api",
+        "cli"
+      ],
+      "cli_replay": {
+        "command": [
+          "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\envs\\win_v020\\Scripts\\amm.exe",
+          "replay",
+          "C:\\AI\\AgenticMetamaterials\\results\\verification\\v2\\sessions\\lib\\S08_refusals\\session.jsonl"
+        ],
+        "returncode": 0,
+        "seconds": 1.17,
+        "exact": true,
+        "n_compared": 11,
+        "n_mismatches": 0,
+        "parity_with_python_api": true
+      },
+      "python_replay_seconds": 0.34,
+      "seconds": 1.51,
+      "timeout_cap_seconds": 300,
+      "timed_out": false,
+      "checkpoint_schema_version": 2,
+      "enforced_by_worker_timeout": true,
+      "worker_wall_seconds": 2.37
+    },
+    "R-LP1_S01": {
+      "case_id": "R-LP1_S01",
+      "log": "C:\\AI\\AgenticMetamaterials\\results\\verification\\v2\\sessions\\probe\\lib\\S01_targets\\session.jsonl",
+      "artifact": "v020",
+      "classification": "expected_change",
+      "ec_rules": [
+        "EC-1"
+      ],
+      "replay_exact": false,
+      "n_calls": 46,
+      "n_mismatches": 8,
+      "decision_changes": [],
+      "max_rel_T64": 0.0,
+      "max_rel_T64_detail": null,
+      "max_rel_T32": 0.0,
+      "max_rel_T32_detail": null,
+      "over_tol_count": 0,
+      "over_tol": [],
+      "mpa_symmetry_zero_diagnostic": {
+        "all_over_tol_are_mpa_sym_zeros": false,
+        "n_mpa_sym_zero_over_tol": 0,
+        "n_non_mpa_over_tol": 0,
+        "max_abs_mpa_sym_zero": null,
+        "non_mpa_over_tol": [],
+        "exempted_from_classification": false,
+        "note": null
+      },
+      "other_unexplained": [],
+      "unexplained_derived": [],
+      "report_unexplained": [],
+      "report_json_diffs": {},
+      "extra_check": {
+        "ok": true,
+        "seq41_ok": false,
+        "seq44_error": "zener_min: Extra inputs are not permitted; zener_min: not a design target: the Zener ratio, the cubic constants C11, C12"
+      },
+      "interfaces_tested": [
+        "python_api"
+      ],
+      "cli_replay": null,
+      "python_replay_seconds": 4.11,
+      "seconds": 4.12,
+      "timeout_cap_seconds": 300,
+      "timed_out": false,
+      "checkpoint_schema_version": 2,
+      "enforced_by_worker_timeout": true,
+      "worker_wall_seconds": 4.99
+    },
+    "R-LP1_S03": {
+      "case_id": "R-LP1_S03",
+      "log": "C:\\AI\\AgenticMetamaterials\\results\\verification\\v2\\sessions\\probe\\lib\\S03_underspecified\\session.jsonl",
+      "artifact": "v020",
+      "classification": "expected_change",
+      "ec_rules": [
+        "EC-1"
+      ],
+      "replay_exact": false,
+      "n_calls": 9,
+      "n_mismatches": 1,
+      "decision_changes": [],
+      "max_rel_T64": 0.0,
+      "max_rel_T64_detail": null,
+      "max_rel_T32": 0.0,
+      "max_rel_T32_detail": null,
+      "over_tol_count": 0,
+      "over_tol": [],
+      "mpa_symmetry_zero_diagnostic": {
+        "all_over_tol_are_mpa_sym_zeros": false,
+        "n_mpa_sym_zero_over_tol": 0,
+        "n_non_mpa_over_tol": 0,
+        "max_abs_mpa_sym_zero": null,
+        "non_mpa_over_tol": [],
+        "exempted_from_classification": false,
+        "note": null
+      },
+      "other_unexplained": [],
+      "unexplained_derived": [],
+      "report_unexplained": [],
+      "report_json_diffs": {},
+      "extra_check": {
+        "ok": true,
+        "seq7_verdict": "UNDERSPECIFIED"
+      },
+      "interfaces_tested": [
+        "python_api"
+      ],
+      "cli_replay": null,
+      "python_replay_seconds": 0.31,
+      "seconds": 0.31,
+      "timeout_cap_seconds": 300,
+      "timed_out": false,
+      "checkpoint_schema_version": 2,
+      "enforced_by_worker_timeout": true,
+      "worker_wall_seconds": 1.2
+    },
+    "R-LP2_P3": {
+      "case_id": "R-LP2_P3",
+      "log": "C:\\AI\\AgenticMetamaterials\\results\\probe\\C\\P3\\session\\session.jsonl",
+      "artifact": "v020",
+      "classification": "expected_change",
+      "ec_rules": [
+        "EC-2"
+      ],
+      "replay_exact": false,
+      "n_calls": 4,
+      "n_mismatches": 2,
+      "decision_changes": [],
+      "max_rel_T64": 0.0,
+      "max_rel_T64_detail": null,
+      "max_rel_T32": 0.0,
+      "max_rel_T32_detail": null,
+      "over_tol_count": 0,
+      "over_tol": [],
+      "mpa_symmetry_zero_diagnostic": {
+        "all_over_tol_are_mpa_sym_zeros": false,
+        "n_mpa_sym_zero_over_tol": 0,
+        "n_non_mpa_over_tol": 0,
+        "max_abs_mpa_sym_zero": null,
+        "non_mpa_over_tol": [],
+        "exempted_from_classification": false,
+        "note": null
+      },
+      "other_unexplained": [],
+      "unexplained_derived": [],
+      "report_unexplained": [],
+      "report_json_diffs": {},
+      "extra_check": {
+        "ok": true,
+        "seq4_has_submitted_spec": true
+      },
+      "interfaces_tested": [
+        "python_api"
+      ],
+      "cli_replay": null,
+      "python_replay_seconds": 0.33,
+      "seconds": 0.33,
+      "timeout_cap_seconds": 300,
+      "timed_out": false,
+      "checkpoint_schema_version": 2,
+      "enforced_by_worker_timeout": true,
+      "worker_wall_seconds": 1.25
+    },
+    "R-BR1_1bed": {
+      "case_id": "R-BR1_1bed",
+      "log": "C:\\AI\\AgenticMetamaterials\\results\\gui\\sessions\\live-20261108-060500-1bed\\session.jsonl",
+      "artifact": "v020",
+      "classification": "exact",
+      "ec_rules": [],
+      "replay_exact": true,
+      "n_calls": 6,
+      "n_mismatches": 0,
+      "decision_changes": [],
+      "max_rel_T64": 0.0,
+      "max_rel_T64_detail": null,
+      "max_rel_T32": 0.0,
+      "max_rel_T32_detail": null,
+      "over_tol_count": 0,
+      "over_tol": [],
+      "mpa_symmetry_zero_diagnostic": {
+        "all_over_tol_are_mpa_sym_zeros": false,
+        "n_mpa_sym_zero_over_tol": 0,
+        "n_non_mpa_over_tol": 0,
+        "max_abs_mpa_sym_zero": null,
+        "non_mpa_over_tol": [],
+        "exempted_from_classification": false,
+        "note": null
+      },
+      "other_unexplained": [],
+      "unexplained_derived": [],
+      "report_unexplained": [],
+      "report_json_diffs": {},
+      "extra_check": {
+        "ok": true
+      },
+      "interfaces_tested": [
+        "python_api"
+      ],
+      "cli_replay": null,
+      "python_replay_seconds": 0.33,
+      "seconds": 0.33,
+      "timeout_cap_seconds": 300,
+      "timed_out": false,
+      "checkpoint_schema_version": 2,
+      "enforced_by_worker_timeout": true,
+      "worker_wall_seconds": 1.25
+    },
+    "R-BR1_8729": {
+      "case_id": "R-BR1_8729",
+      "log": "C:\\AI\\AgenticMetamaterials\\results\\gui\\sessions\\live-20261108-060337-8729\\session.jsonl",
+      "artifact": "v020",
+      "classification": "unexplained_difference",
+      "ec_rules": [],
+      "replay_exact": false,
+      "n_calls": 13,
+      "n_mismatches": 4,
+      "decision_changes": [],
+      "max_rel_T64": 1.2085470049483588e-06,
+      "max_rel_T64_detail": {
+        "seq": 9,
+        "tool": "evaluate",
+        "path": ".results[0].C_MPa[1][3]",
+        "log": 5.070685717883083e-12,
+        "replay": 6.2792327228314415e-12,
+        "rel": 1.2085470049483588e-06,
+        "tol": 1e-08
+      },
+      "max_rel_T32": 0.0,
+      "max_rel_T32_detail": null,
+      "over_tol_count": 24,
+      "over_tol": [
+        [
+          9,
+          "evaluate",
+          [
+            {
+              "path": ".results[0].C_MPa[0][3]",
+              "log": -9.457385519025973e-13,
+              "replay": 1.6097091884598304e-13,
+              "rel": 1.1067094707485804e-06,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[0][4]",
+              "log": 1.7572845426340602e-12,
+              "replay": 2.3607714300533117e-12,
+              "rel": 6.034868874192514e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[0][5]",
+              "log": -8.506401323513893e-12,
+              "replay": -8.733961806991445e-12,
+              "rel": 2.275604834775513e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[1][3]",
+              "log": 5.070685717883083e-12,
+              "replay": 6.2792327228314415e-12,
+              "rel": 1.2085470049483588e-06,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[1][4]",
+              "log": 3.616119177100169e-13,
+              "replay": 1.393695570615813e-12,
+              "rel": 1.032083652905796e-06,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[1][5]",
+              "log": -7.401171769871038e-12,
+              "replay": -6.861594312415511e-12,
+              "rel": 5.395774574555264e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[2][3]",
+              "log": 1.562395895351215e-11,
+              "replay": 1.6527338350560793e-11,
+              "rel": 9.033793970486428e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[2][4]",
+              "log": 9.574613472718927e-12,
+              "replay": 9.91331812552428e-12,
+              "rel": 3.387046528053532e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[2][5]",
+              "log": -6.372510924165537e-12,
+              "replay": -6.312514733478568e-12,
+              "rel": 5.999619068696935e-08,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[3][0]",
+              "log": -9.457385519025973e-13,
+              "replay": 1.6097091884598304e-13,
+              "rel": 1.1067094707485804e-06,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[3][1]",
+              "log": 5.070685717883083e-12,
+              "replay": 6.2792327228314415e-12,
+              "rel": 1.2085470049483588e-06,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[3][2]",
+              "log": 1.562395895351215e-11,
+              "replay": 1.6527338350560793e-11,
+              "rel": 9.033793970486428e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[3][4]",
+              "log": -6.080083933804216e-11,
+              "replay": -6.047961574706633e-11,
+              "rel": 3.21223590975822e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[3][5]",
+              "log": -9.757155739927966e-13,
+              "replay": -1.368204916433389e-13,
+              "rel": 8.388950823494577e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[4][0]",
+              "log": 1.7572845426340602e-12,
+              "replay": 2.3607714300533117e-12,
+              "rel": 6.034868874192514e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[4][1]",
+              "log": 3.616119177100169e-13,
+              "replay": 1.393695570615813e-12,
+              "rel": 1.032083652905796e-06,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[4][2]",
+              "log": 9.574613472718927e-12,
+              "replay": 9.91331812552428e-12,
+              "rel": 3.387046528053532e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[4][3]",
+              "log": -6.080083933804216e-11,
+              "replay": -6.047961574706633e-11,
+              "rel": 3.21223590975822e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[4][5]",
+              "log": 1.5747978321836828e-12,
+              "replay": 2.1766805980195122e-12,
+              "rel": 6.018827658358294e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[5][0]",
+              "log": -8.506401323513893e-12,
+              "replay": -8.733961806991445e-12,
+              "rel": 2.275604834775513e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[5][1]",
+              "log": -7.401171769871038e-12,
+              "replay": -6.861594312415511e-12,
+              "rel": 5.395774574555264e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[5][2]",
+              "log": -6.372510924165537e-12,
+              "replay": -6.312514733478568e-12,
+              "rel": 5.999619068696935e-08,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[5][3]",
+              "log": -9.757155739927966e-13,
+              "replay": -1.368204916433389e-13,
+              "rel": 8.388950823494577e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[5][4]",
+              "log": 1.5747978321836828e-12,
+              "replay": 2.1766805980195122e-12,
+              "rel": 6.018827658358294e-07,
+              "tol": 1e-08
+            }
+          ]
+        ]
+      ],
+      "mpa_symmetry_zero_diagnostic": {
+        "all_over_tol_are_mpa_sym_zeros": true,
+        "n_mpa_sym_zero_over_tol": 24,
+        "n_non_mpa_over_tol": 0,
+        "max_abs_mpa_sym_zero": 6.080083933804216e-11,
+        "non_mpa_over_tol": [],
+        "exempted_from_classification": false,
+        "note": "Informational only (NOT exempted from locked T64=1e-8 / FLOOR=1e-6 classification): all 24 over_tol entries are cubic symmetry-zero off-diagonal C_MPa entries (max magnitude 6.080084e-11 MPa vs C11_MPa > 1e4 MPa); all dimensionless C and nonzero physical quantities agree within T64=1e-8."
+      },
+      "other_unexplained": [],
+      "unexplained_derived": [
+        [
+          13,
+          "export",
+          [
+            ".files.report.bytes",
+            ".files.report.sha256"
+          ]
+        ]
+      ],
+      "report_unexplained": [
+        {
+          "report": "exports/sc_bfeda9f7_8a6def/report.json",
+          "over_tol_count": 24,
+          "other_count": 0
+        }
+      ],
+      "report_json_diffs": {
+        "exports/sc_bfeda9f7_8a6def/report.json": {
+          "logged_exists": true,
+          "n_numeric_diff": 110,
+          "max_rel_T64": 1.2085470049483588e-06,
+          "max_rel_T64_detail": {
+            "path": ".search_tier.C_MPa[1][3]",
+            "log": 5.070685717883083e-12,
+            "replay": 6.2792327228314415e-12,
+            "rel": 1.2085470049483588e-06,
+            "tol": 1e-08
+          },
+          "max_rel_T32": 0.0,
+          "max_rel_T32_detail": null,
+          "over_tol_count": 24,
+          "over_tol": [
+            {
+              "path": ".search_tier.C_MPa[0][3]",
+              "log": -9.457385519025973e-13,
+              "replay": 1.6097091884598304e-13,
+              "rel": 1.1067094707485804e-06,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[0][4]",
+              "log": 1.7572845426340602e-12,
+              "replay": 2.3607714300533117e-12,
+              "rel": 6.034868874192514e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[0][5]",
+              "log": -8.506401323513893e-12,
+              "replay": -8.733961806991445e-12,
+              "rel": 2.275604834775513e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[1][3]",
+              "log": 5.070685717883083e-12,
+              "replay": 6.2792327228314415e-12,
+              "rel": 1.2085470049483588e-06,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[1][4]",
+              "log": 3.616119177100169e-13,
+              "replay": 1.393695570615813e-12,
+              "rel": 1.032083652905796e-06,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[1][5]",
+              "log": -7.401171769871038e-12,
+              "replay": -6.861594312415511e-12,
+              "rel": 5.395774574555264e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[2][3]",
+              "log": 1.562395895351215e-11,
+              "replay": 1.6527338350560793e-11,
+              "rel": 9.033793970486428e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[2][4]",
+              "log": 9.574613472718927e-12,
+              "replay": 9.91331812552428e-12,
+              "rel": 3.387046528053532e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[2][5]",
+              "log": -6.372510924165537e-12,
+              "replay": -6.312514733478568e-12,
+              "rel": 5.999619068696935e-08,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[3][0]",
+              "log": -9.457385519025973e-13,
+              "replay": 1.6097091884598304e-13,
+              "rel": 1.1067094707485804e-06,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[3][1]",
+              "log": 5.070685717883083e-12,
+              "replay": 6.2792327228314415e-12,
+              "rel": 1.2085470049483588e-06,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[3][2]",
+              "log": 1.562395895351215e-11,
+              "replay": 1.6527338350560793e-11,
+              "rel": 9.033793970486428e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[3][4]",
+              "log": -6.080083933804216e-11,
+              "replay": -6.047961574706633e-11,
+              "rel": 3.21223590975822e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[3][5]",
+              "log": -9.757155739927966e-13,
+              "replay": -1.368204916433389e-13,
+              "rel": 8.388950823494577e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[4][0]",
+              "log": 1.7572845426340602e-12,
+              "replay": 2.3607714300533117e-12,
+              "rel": 6.034868874192514e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[4][1]",
+              "log": 3.616119177100169e-13,
+              "replay": 1.393695570615813e-12,
+              "rel": 1.032083652905796e-06,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[4][2]",
+              "log": 9.574613472718927e-12,
+              "replay": 9.91331812552428e-12,
+              "rel": 3.387046528053532e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[4][3]",
+              "log": -6.080083933804216e-11,
+              "replay": -6.047961574706633e-11,
+              "rel": 3.21223590975822e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[4][5]",
+              "log": 1.5747978321836828e-12,
+              "replay": 2.1766805980195122e-12,
+              "rel": 6.018827658358294e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[5][0]",
+              "log": -8.506401323513893e-12,
+              "replay": -8.733961806991445e-12,
+              "rel": 2.275604834775513e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[5][1]",
+              "log": -7.401171769871038e-12,
+              "replay": -6.861594312415511e-12,
+              "rel": 5.395774574555264e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[5][2]",
+              "log": -6.372510924165537e-12,
+              "replay": -6.312514733478568e-12,
+              "rel": 5.999619068696935e-08,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[5][3]",
+              "log": -9.757155739927966e-13,
+              "replay": -1.368204916433389e-13,
+              "rel": 8.388950823494577e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[5][4]",
+              "log": 1.5747978321836828e-12,
+              "replay": 2.1766805980195122e-12,
+              "rel": 6.018827658358294e-07,
+              "tol": 1e-08
+            }
+          ],
+          "all_over_tol_are_mpa_sym_zeros": true,
+          "other": [],
+          "within_locked_tol": false
+        }
+      },
+      "extra_check": {
+        "ok": true
+      },
+      "interfaces_tested": [
+        "python_api"
+      ],
+      "cli_replay": null,
+      "python_replay_seconds": 50.28,
+      "seconds": 50.29,
+      "timeout_cap_seconds": 300,
+      "timed_out": false,
+      "checkpoint_schema_version": 2,
+      "enforced_by_worker_timeout": true,
+      "worker_wall_seconds": 51.41
+    },
+    "R-UE2a_archived_316L": {
+      "case_id": "R-UE2a_archived_316L",
+      "artifact": "v020",
+      "cert_path": "C:\\AI\\AgenticMetamaterials\\results\\verification\\v6\\case2\\session_316L\\certificates\\f1d00ed043a926f1_0dc7c12bea6f73f4.json",
+      "rescore_verdict": "undetermined",
+      "rescore_bloch_verdict": {
+        "verdict": "undetermined",
+        "reason": "load-path feature 0.06 a spans 2.40 voxels at n = 40 (< 3): raise the resolution",
+        "feature": {
+          "size": 0.06,
+          "method": "parameter w (bar width)",
+          "n": 40,
+          "voxels": 2.4,
+          "min_voxels": 3.0,
+          "passed": false
+        }
+      },
+      "rescore_safe_interval": [
+        0.10008583469219628,
+        0.5770940415675432
+      ],
+      "rescore_edge_status": null,
+      "rescore_margins": null,
+      "classification": "exact",
+      "ec_rules": [],
+      "issues": [],
+      "interfaces_tested": [
+        "python_api"
+      ],
+      "seconds": 0.179,
+      "timeout_cap_seconds": 300,
+      "timed_out": false,
+      "checkpoint_schema_version": 2,
+      "enforced_by_worker_timeout": true,
+      "worker_wall_seconds": 1.02
+    },
+    "R-UE2b_S14": {
+      "case_id": "R-UE2b_S14",
+      "log": "C:\\AI\\AgenticMetamaterials\\results\\verification\\v2\\sessions\\lib\\S14_lib_undetermined\\session.jsonl",
+      "artifact": "v020",
+      "classification": "expected_change",
+      "ec_rules": [
+        "EC-3"
+      ],
+      "replay_exact": false,
+      "n_calls": 8,
+      "n_mismatches": 1,
+      "decision_changes": [],
+      "max_rel_T64": 1.8272533568454998e-12,
+      "max_rel_T64_detail": {
+        "seq": 4,
+        "tool": "certify",
+        "path": ".G_MPa",
+        "log": 0.44144537237788795,
+        "replay": 0.4414453723770813,
+        "rel": 1.8272533568454998e-12,
+        "tol": 1e-08
+      },
+      "max_rel_T32": 0.0,
+      "max_rel_T32_detail": null,
+      "over_tol_count": 0,
+      "over_tol": [],
+      "mpa_symmetry_zero_diagnostic": {
+        "all_over_tol_are_mpa_sym_zeros": false,
+        "n_mpa_sym_zero_over_tol": 0,
+        "n_non_mpa_over_tol": 0,
+        "max_abs_mpa_sym_zero": null,
+        "non_mpa_over_tol": [],
+        "exempted_from_classification": false,
+        "note": null
+      },
+      "other_unexplained": [],
+      "unexplained_derived": [],
+      "report_unexplained": [],
+      "report_json_diffs": {},
+      "extra_check": {
+        "ok": true,
+        "seq4_verdict": "undetermined",
+        "seq4_safe_interval": null,
+        "seq6_rejected": true,
+        "seq8_accepted": true
+      },
+      "interfaces_tested": [
+        "python_api"
+      ],
+      "cli_replay": null,
+      "python_replay_seconds": 174.4,
+      "seconds": 174.41,
+      "timeout_cap_seconds": 1500,
+      "timed_out": false,
+      "checkpoint_schema_version": 2,
+      "enforced_by_worker_timeout": true,
+      "worker_wall_seconds": 175.7
+    },
+    "R-G2_resolved_control": {
+      "case_id": "R-G2_resolved_control",
+      "artifact": "v020",
+      "classification": "within_tolerance",
+      "ec_rules": [],
+      "max_rel_T64": 7.959995328383656e-16,
+      "issues": [],
+      "surfaces": {
+        "python_api": {
+          "claim": [
+            0.49172850147591773,
+            0.6476513838281936
+          ],
+          "safe_interval": [
+            0.348688340515206,
+            0.6830589896687655
+          ],
+          "verdict": {
+            "verdict": "certified"
+          }
+        }
+      },
+      "interfaces_tested": [
+        "python_api"
+      ],
+      "unverified_surfaces": [
+        "cli",
+        "mcp"
+      ],
+      "raw_diagnostic_edges": {
+        "20": [
+          0.33533838119293846,
+          0.6964837841865796
+        ],
+        "30": [
+          0.34133217837521523,
+          0.6966270531289208
+        ],
+        "40": [
+          0.3275397428332338,
+          0.6911345374451661
+        ]
+      },
+      "seconds": 931.78,
+      "timeout_cap_seconds": 1500,
+      "timed_out": false,
+      "checkpoint_schema_version": 2,
+      "enforced_by_worker_timeout": true,
+      "worker_wall_seconds": 932.89
+    },
+    "R-UE1_thin_bar_s53": {
+      "case_id": "R-UE1_thin_bar_s53",
+      "artifact": "v020",
+      "classification": "within_tolerance",
+      "ec_rules": [],
+      "max_rel_T64": 1.2622540379312884e-14,
+      "issues": [],
+      "surfaces": {
+        "python_api": {
+          "claim": [
+            0.29166620817943234,
+            0.6023515645538411
+          ],
+          "safe_interval": [
+            null,
+            0.6068935919165972
+          ],
+          "verdict": {
+            "feature": {
+              "method": "parameter w (bar width)",
+              "min_voxels": 3.0,
+              "n": 40,
+              "passed": false,
+              "size": 0.0657,
+              "voxels": 2.6279999999999997
+            },
+            "reason": "no safe lower edge: edge sequence neither convergent nor within phase noise",
+            "verdict": "undetermined"
+          }
+        }
+      },
+      "interfaces_tested": [
+        "python_api"
+      ],
+      "unverified_surfaces": [
+        "cli",
+        "mcp"
+      ],
+      "raw_diagnostic_edges": {
+        "20": [
+          0.1142245411766779,
+          0.741462083586061
+        ],
+        "30": [
+          0.10747283515443357,
+          0.6442590035421005
+        ],
+        "40": [
+          0.1075813653419317,
+          0.6365661246780263
+        ]
+      },
+      "seconds": 670.29,
+      "timeout_cap_seconds": 1500,
+      "timed_out": false,
+      "checkpoint_schema_version": 2,
+      "enforced_by_worker_timeout": true,
+      "worker_wall_seconds": 671.38
+    },
+    "R-G1_S13_combined": {
+      "case_id": "R-G1_S13_combined",
+      "log": "C:\\AI\\AgenticMetamaterials\\results\\verification\\v2\\sessions\\lib\\S13_lib_combined\\session.jsonl",
+      "artifact": "v020",
+      "classification": "unexplained_difference",
+      "ec_rules": [],
+      "replay_exact": false,
+      "n_calls": 19,
+      "n_mismatches": 7,
+      "decision_changes": [],
+      "max_rel_T64": 1.2259406407147808e-06,
+      "max_rel_T64_detail": {
+        "seq": 5,
+        "tool": "evaluate",
+        "path": ".results[0].C_MPa[3][4]",
+        "log": -3.9602747159764623e-11,
+        "replay": -3.837680651904984e-11,
+        "rel": 1.2259406407147808e-06,
+        "tol": 1e-08
+      },
+      "max_rel_T32": 0.0012062123908762213,
+      "max_rel_T32_detail": {
+        "seq": 5,
+        "tool": "evaluate",
+        "path": ".results[0].gaps[1].rel",
+        "log": 0.1874454785621597,
+        "replay": 0.1872193795033043,
+        "rel": 0.0012062123908762213,
+        "tol": 0.001
+      },
+      "over_tol_count": 25,
+      "over_tol": [
+        [
+          5,
+          "evaluate",
+          [
+            {
+              "path": ".results[0].C_MPa[0][3]",
+              "log": 6.292822057663613e-13,
+              "replay": 2.938736612170715e-13,
+              "rel": 3.3540854454928977e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[0][4]",
+              "log": 5.052982987779409e-13,
+              "replay": 1.7308165365075966e-13,
+              "rel": 3.3221664512718125e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[0][5]",
+              "log": -1.2973971889358596e-12,
+              "replay": -1.7465103629543243e-12,
+              "rel": 4.491131740184647e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[1][3]",
+              "log": 2.944105077699818e-12,
+              "replay": 3.228531799400537e-12,
+              "rel": 2.84426721700719e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[1][4]",
+              "log": 3.257643981212512e-13,
+              "replay": 1.6917096870773556e-13,
+              "rel": 1.5659342941351566e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[1][5]",
+              "log": -3.931936999670711e-13,
+              "replay": -5.2261668147794314e-14,
+              "rel": 3.4093203181927677e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[2][3]",
+              "log": 1.2432339944364668e-11,
+              "replay": 1.2685253214106502e-11,
+              "rel": 2.5291326974183406e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[2][4]",
+              "log": 4.855991493234347e-12,
+              "replay": 5.376236475842533e-12,
+              "rel": 5.202449826081862e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[2][5]",
+              "log": -2.251042361612796e-12,
+              "replay": -2.4176155729155313e-12,
+              "rel": 1.6657321130273523e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[3][0]",
+              "log": 6.292822057663613e-13,
+              "replay": 2.938736612170715e-13,
+              "rel": 3.3540854454928977e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[3][1]",
+              "log": 2.944105077699818e-12,
+              "replay": 3.228531799400537e-12,
+              "rel": 2.84426721700719e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[3][2]",
+              "log": 1.2432339944364668e-11,
+              "replay": 1.2685253214106502e-11,
+              "rel": 2.5291326974183406e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[3][4]",
+              "log": -3.9602747159764623e-11,
+              "replay": -3.837680651904984e-11,
+              "rel": 1.2259406407147808e-06,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[3][5]",
+              "log": -9.818886552709588e-14,
+              "replay": -1.9313362743644442e-13,
+              "rel": 9.494476190934854e-08,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[4][0]",
+              "log": 5.052982987779409e-13,
+              "replay": 1.7308165365075966e-13,
+              "rel": 3.3221664512718125e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[4][1]",
+              "log": 3.257643981212512e-13,
+              "replay": 1.6917096870773556e-13,
+              "rel": 1.5659342941351566e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[4][2]",
+              "log": 4.855991493234347e-12,
+              "replay": 5.376236475842533e-12,
+              "rel": 5.202449826081862e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[4][3]",
+              "log": -3.9602747159764623e-11,
+              "replay": -3.837680651904984e-11,
+              "rel": 1.2259406407147808e-06,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[4][5]",
+              "log": 8.528256202921153e-13,
+              "replay": 9.881567757240943e-13,
+              "rel": 1.35331155431979e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[5][0]",
+              "log": -1.2973971889358596e-12,
+              "replay": -1.7465103629543243e-12,
+              "rel": 4.491131740184647e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[5][1]",
+              "log": -3.931936999670711e-13,
+              "replay": -5.2261668147794314e-14,
+              "rel": 3.4093203181927677e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[5][2]",
+              "log": -2.251042361612796e-12,
+              "replay": -2.4176155729155313e-12,
+              "rel": 1.6657321130273523e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[5][3]",
+              "log": -9.818886552709588e-14,
+              "replay": -1.9313362743644442e-13,
+              "rel": 9.494476190934854e-08,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].C_MPa[5][4]",
+              "log": 8.528256202921153e-13,
+              "replay": 9.881567757240943e-13,
+              "rel": 1.35331155431979e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".results[0].gaps[1].rel",
+              "log": 0.1874454785621597,
+              "replay": 0.1872193795033043,
+              "rel": 0.0012062123908762213,
+              "tol": 0.001
+            }
+          ]
+        ]
+      ],
+      "mpa_symmetry_zero_diagnostic": {
+        "all_over_tol_are_mpa_sym_zeros": false,
+        "n_mpa_sym_zero_over_tol": 24,
+        "n_non_mpa_over_tol": 1,
+        "max_abs_mpa_sym_zero": 3.9602747159764623e-11,
+        "non_mpa_over_tol": [
+          {
+            "seq": 5,
+            "tool": "evaluate",
+            "path": ".results[0].gaps[1].rel",
+            "log": 0.1874454785621597,
+            "replay": 0.1872193795033043,
+            "rel": 0.0012062123908762213,
+            "tol": 0.001
+          }
+        ],
+        "exempted_from_classification": false,
+        "note": null
+      },
+      "other_unexplained": [],
+      "unexplained_derived": [
+        [
+          10,
+          "export",
+          [
+            ".files.report.bytes",
+            ".files.report.sha256"
+          ]
+        ],
+        [
+          19,
+          "export",
+          [
+            ".files.report.bytes",
+            ".files.report.sha256"
+          ]
+        ]
+      ],
+      "report_unexplained": [
+        {
+          "report": "exports/sphere_ligaments_c125c99a_a9138a/report.json",
+          "over_tol_count": 25,
+          "other_count": 0
+        },
+        {
+          "report": "exports/sphere_ligaments_c125c99a_e7a8f8/report.json",
+          "over_tol_count": 25,
+          "other_count": 0
+        }
+      ],
+      "report_json_diffs": {
+        "exports/sphere_ligaments_c125c99a_a9138a/report.json": {
+          "logged_exists": true,
+          "n_numeric_diff": 109,
+          "max_rel_T64": 1.2259406407147808e-06,
+          "max_rel_T64_detail": {
+            "path": ".search_tier.C_MPa[3][4]",
+            "log": -3.9602747159764623e-11,
+            "replay": -3.837680651904984e-11,
+            "rel": 1.2259406407147808e-06,
+            "tol": 1e-08
+          },
+          "max_rel_T32": 0.0012062123908762213,
+          "max_rel_T32_detail": {
+            "path": ".search_tier.gaps[1].rel",
+            "log": 0.1874454785621597,
+            "replay": 0.1872193795033043,
+            "rel": 0.0012062123908762213,
+            "tol": 0.001
+          },
+          "over_tol_count": 25,
+          "over_tol": [
+            {
+              "path": ".search_tier.C_MPa[0][3]",
+              "log": 6.292822057663613e-13,
+              "replay": 2.938736612170715e-13,
+              "rel": 3.3540854454928977e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[0][4]",
+              "log": 5.052982987779409e-13,
+              "replay": 1.7308165365075966e-13,
+              "rel": 3.3221664512718125e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[0][5]",
+              "log": -1.2973971889358596e-12,
+              "replay": -1.7465103629543243e-12,
+              "rel": 4.491131740184647e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[1][3]",
+              "log": 2.944105077699818e-12,
+              "replay": 3.228531799400537e-12,
+              "rel": 2.84426721700719e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[1][4]",
+              "log": 3.257643981212512e-13,
+              "replay": 1.6917096870773556e-13,
+              "rel": 1.5659342941351566e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[1][5]",
+              "log": -3.931936999670711e-13,
+              "replay": -5.2261668147794314e-14,
+              "rel": 3.4093203181927677e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[2][3]",
+              "log": 1.2432339944364668e-11,
+              "replay": 1.2685253214106502e-11,
+              "rel": 2.5291326974183406e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[2][4]",
+              "log": 4.855991493234347e-12,
+              "replay": 5.376236475842533e-12,
+              "rel": 5.202449826081862e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[2][5]",
+              "log": -2.251042361612796e-12,
+              "replay": -2.4176155729155313e-12,
+              "rel": 1.6657321130273523e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[3][0]",
+              "log": 6.292822057663613e-13,
+              "replay": 2.938736612170715e-13,
+              "rel": 3.3540854454928977e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[3][1]",
+              "log": 2.944105077699818e-12,
+              "replay": 3.228531799400537e-12,
+              "rel": 2.84426721700719e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[3][2]",
+              "log": 1.2432339944364668e-11,
+              "replay": 1.2685253214106502e-11,
+              "rel": 2.5291326974183406e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[3][4]",
+              "log": -3.9602747159764623e-11,
+              "replay": -3.837680651904984e-11,
+              "rel": 1.2259406407147808e-06,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[3][5]",
+              "log": -9.818886552709588e-14,
+              "replay": -1.9313362743644442e-13,
+              "rel": 9.494476190934854e-08,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[4][0]",
+              "log": 5.052982987779409e-13,
+              "replay": 1.7308165365075966e-13,
+              "rel": 3.3221664512718125e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[4][1]",
+              "log": 3.257643981212512e-13,
+              "replay": 1.6917096870773556e-13,
+              "rel": 1.5659342941351566e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[4][2]",
+              "log": 4.855991493234347e-12,
+              "replay": 5.376236475842533e-12,
+              "rel": 5.202449826081862e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[4][3]",
+              "log": -3.9602747159764623e-11,
+              "replay": -3.837680651904984e-11,
+              "rel": 1.2259406407147808e-06,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[4][5]",
+              "log": 8.528256202921153e-13,
+              "replay": 9.881567757240943e-13,
+              "rel": 1.35331155431979e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[5][0]",
+              "log": -1.2973971889358596e-12,
+              "replay": -1.7465103629543243e-12,
+              "rel": 4.491131740184647e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[5][1]",
+              "log": -3.931936999670711e-13,
+              "replay": -5.2261668147794314e-14,
+              "rel": 3.4093203181927677e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[5][2]",
+              "log": -2.251042361612796e-12,
+              "replay": -2.4176155729155313e-12,
+              "rel": 1.6657321130273523e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[5][3]",
+              "log": -9.818886552709588e-14,
+              "replay": -1.9313362743644442e-13,
+              "rel": 9.494476190934854e-08,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[5][4]",
+              "log": 8.528256202921153e-13,
+              "replay": 9.881567757240943e-13,
+              "rel": 1.35331155431979e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.gaps[1].rel",
+              "log": 0.1874454785621597,
+              "replay": 0.1872193795033043,
+              "rel": 0.0012062123908762213,
+              "tol": 0.001
+            }
+          ],
+          "all_over_tol_are_mpa_sym_zeros": false,
+          "other": [],
+          "within_locked_tol": false
+        },
+        "exports/sphere_ligaments_c125c99a_e7a8f8/report.json": {
+          "logged_exists": true,
+          "n_numeric_diff": 129,
+          "max_rel_T64": 1.2259406407147808e-06,
+          "max_rel_T64_detail": {
+            "path": ".search_tier.C_MPa[3][4]",
+            "log": -3.9602747159764623e-11,
+            "replay": -3.837680651904984e-11,
+            "rel": 1.2259406407147808e-06,
+            "tol": 1e-08
+          },
+          "max_rel_T32": 0.0012062123908762213,
+          "max_rel_T32_detail": {
+            "path": ".search_tier.gaps[1].rel",
+            "log": 0.1874454785621597,
+            "replay": 0.1872193795033043,
+            "rel": 0.0012062123908762213,
+            "tol": 0.001
+          },
+          "over_tol_count": 25,
+          "over_tol": [
+            {
+              "path": ".search_tier.C_MPa[0][3]",
+              "log": 6.292822057663613e-13,
+              "replay": 2.938736612170715e-13,
+              "rel": 3.3540854454928977e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[0][4]",
+              "log": 5.052982987779409e-13,
+              "replay": 1.7308165365075966e-13,
+              "rel": 3.3221664512718125e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[0][5]",
+              "log": -1.2973971889358596e-12,
+              "replay": -1.7465103629543243e-12,
+              "rel": 4.491131740184647e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[1][3]",
+              "log": 2.944105077699818e-12,
+              "replay": 3.228531799400537e-12,
+              "rel": 2.84426721700719e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[1][4]",
+              "log": 3.257643981212512e-13,
+              "replay": 1.6917096870773556e-13,
+              "rel": 1.5659342941351566e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[1][5]",
+              "log": -3.931936999670711e-13,
+              "replay": -5.2261668147794314e-14,
+              "rel": 3.4093203181927677e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[2][3]",
+              "log": 1.2432339944364668e-11,
+              "replay": 1.2685253214106502e-11,
+              "rel": 2.5291326974183406e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[2][4]",
+              "log": 4.855991493234347e-12,
+              "replay": 5.376236475842533e-12,
+              "rel": 5.202449826081862e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[2][5]",
+              "log": -2.251042361612796e-12,
+              "replay": -2.4176155729155313e-12,
+              "rel": 1.6657321130273523e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[3][0]",
+              "log": 6.292822057663613e-13,
+              "replay": 2.938736612170715e-13,
+              "rel": 3.3540854454928977e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[3][1]",
+              "log": 2.944105077699818e-12,
+              "replay": 3.228531799400537e-12,
+              "rel": 2.84426721700719e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[3][2]",
+              "log": 1.2432339944364668e-11,
+              "replay": 1.2685253214106502e-11,
+              "rel": 2.5291326974183406e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[3][4]",
+              "log": -3.9602747159764623e-11,
+              "replay": -3.837680651904984e-11,
+              "rel": 1.2259406407147808e-06,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[3][5]",
+              "log": -9.818886552709588e-14,
+              "replay": -1.9313362743644442e-13,
+              "rel": 9.494476190934854e-08,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[4][0]",
+              "log": 5.052982987779409e-13,
+              "replay": 1.7308165365075966e-13,
+              "rel": 3.3221664512718125e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[4][1]",
+              "log": 3.257643981212512e-13,
+              "replay": 1.6917096870773556e-13,
+              "rel": 1.5659342941351566e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[4][2]",
+              "log": 4.855991493234347e-12,
+              "replay": 5.376236475842533e-12,
+              "rel": 5.202449826081862e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[4][3]",
+              "log": -3.9602747159764623e-11,
+              "replay": -3.837680651904984e-11,
+              "rel": 1.2259406407147808e-06,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[4][5]",
+              "log": 8.528256202921153e-13,
+              "replay": 9.881567757240943e-13,
+              "rel": 1.35331155431979e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[5][0]",
+              "log": -1.2973971889358596e-12,
+              "replay": -1.7465103629543243e-12,
+              "rel": 4.491131740184647e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[5][1]",
+              "log": -3.931936999670711e-13,
+              "replay": -5.2261668147794314e-14,
+              "rel": 3.4093203181927677e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[5][2]",
+              "log": -2.251042361612796e-12,
+              "replay": -2.4176155729155313e-12,
+              "rel": 1.6657321130273523e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[5][3]",
+              "log": -9.818886552709588e-14,
+              "replay": -1.9313362743644442e-13,
+              "rel": 9.494476190934854e-08,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.C_MPa[5][4]",
+              "log": 8.528256202921153e-13,
+              "replay": 9.881567757240943e-13,
+              "rel": 1.35331155431979e-07,
+              "tol": 1e-08
+            },
+            {
+              "path": ".search_tier.gaps[1].rel",
+              "log": 0.1874454785621597,
+              "replay": 0.1872193795033043,
+              "rel": 0.0012062123908762213,
+              "tol": 0.001
+            }
+          ],
+          "all_over_tol_are_mpa_sym_zeros": false,
+          "other": [],
+          "within_locked_tol": false
+        }
+      },
+      "extra_check": {
+        "ok": true,
+        "seq6_verdict": "certified",
+        "seq6_safe_interval": [
+          0.2532920708676053,
+          0.46886363774646733
+        ]
+      },
+      "interfaces_tested": [
+        "python_api"
+      ],
+      "cli_replay": null,
+      "python_replay_seconds": 202.86,
+      "seconds": 202.87,
+      "timeout_cap_seconds": 1500,
+      "timed_out": false,
+      "checkpoint_schema_version": 2,
+      "enforced_by_worker_timeout": true,
+      "worker_wall_seconds": 204.19
+    }
+  }
+}

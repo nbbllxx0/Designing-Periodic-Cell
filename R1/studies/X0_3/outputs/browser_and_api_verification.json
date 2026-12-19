@@ -1,0 +1,1011 @@
+{
+  "surface": "run-local checkout tasks/X0_3/code (combined T05/T22 edge projection + T09 five-check screening + X0_3 legacy screening projection; rebuilt web/dist), headless Microsoft Edge at 1600 px",
+  "browser": "msedge.exe",
+  "checker_hash": "1eec0718a004752a",
+  "checker_hash_unchanged_vs_t22_t12": true,
+  "parent_repo_files_unchanged": true,
+  "legacy_scenarios_passed": 4,
+  "legacy_scenarios_total": 4,
+  "live_controls_passed": 4,
+  "live_controls_total": 4,
+  "all_scenarios_passed": true,
+  "legacy_scenarios": [
+    {
+      "scenario": "archived_316L_session",
+      "kind": "legacy_real_archive",
+      "api_screening": {
+        "schema_version": "amm-screen/2",
+        "verdict": "historical record: unassessed under current screen (connector missing)",
+        "status": "unresolved",
+        "passed": false,
+        "complete": false,
+        "failed_checks": [],
+        "unresolved_checks": [
+          "connector"
+        ],
+        "checks": {
+          "connector": {
+            "passed": null,
+            "resolved": false,
+            "status": "unresolved"
+          },
+          "solid": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "tiled_connectivity": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "void": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "watertight": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          }
+        },
+        "projected_from_legacy": true,
+        "assessment_status": "historical_unassessed",
+        "superseded_by_projection": true,
+        "historical_summary": {
+          "complete": true,
+          "passed": true,
+          "schema_version": "legacy",
+          "verdict": "screen passed"
+        }
+      },
+      "dom": {
+        "status": "unresolved",
+        "passed": "false",
+        "complete": "false",
+        "historical": "true",
+        "verdict": {
+          "text": "historical record: unassessed under current screen (connector missing)",
+          "cls": "warnc"
+        },
+        "flags": {
+          "text": "(passed: false, complete: false)",
+          "cls": "muted small"
+        },
+        "historical_badge": {
+          "text": "historical record (unassessed)",
+          "cls": "chip"
+        },
+        "historical_record": {
+          "text": "original legacy: screen passed (passed: true, complete: true) \u2014 preserved separately; not a current complete pass",
+          "cls": "muted small"
+        },
+        "solid": {
+          "text": "pass (0 % thinner)",
+          "cls": "okc"
+        },
+        "connector": {
+          "text": "unresolved",
+          "cls": "warnc"
+        },
+        "void": {
+          "text": "pass (0 % narrower)",
+          "cls": "okc"
+        },
+        "tiled_connectivity": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "watertight": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "connector_reason": {
+          "text": "not assessed in historical screening record (connector-span check not recorded; re-run screening under the five-check contract)",
+          "cls": "muted small"
+        },
+        "watertight_reason": null,
+        "exported_contour": null,
+        "connector_row": {
+          "status_attr": "unresolved",
+          "cells": [
+            "connector span",
+            "missing (not recorded in historical screen)",
+            "unresolved"
+          ]
+        },
+        "watertight_row": {
+          "status_attr": "pass",
+          "cells": [
+            "watertight surface",
+            "cell pass, tiled pass",
+            "pass"
+          ]
+        },
+        "rows": [
+          "verdict historical record: unassessed under current screen (connector missing) historical record (unassessed) (passed: false, complete: false)",
+          "historical record original legacy: screen passed (passed: true, complete: true) \u2014 preserved separately; not a current complete pass",
+          "bulk solid opening ~1.41 mm vs limit 0.300 mm pass (0 % thinner)",
+          "connector span missing (not recorded in historical screen) unresolved",
+          "void / channel opening ~2.03 mm vs limit 0.300 mm pass (0 % narrower)",
+          "tiled connectivity 3^3 block: 1 piece(s), spans x/y/z yyy pass",
+          "watertight surface cell pass, tiled pass pass",
+          "connector note not assessed in historical screening record (connector-span check not recorded; re-run screening under the five-check contract)",
+          "printer limit typical minimum feature of 316L by LPBF (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+          "printer limit below two voxels at this resolution: raise `resolution` for a sharper check"
+        ],
+        "outcome_card_class": "outcomecard oc-numerically_undetermined",
+        "outcome_card_text": "Numerically undetermined historical release (downgraded) submit #11; evidence checked: true a claim lies inside the guard band: neither proven nor disproven at the certificate resolutions design: cube_bars c=0.786957, w=0.06 cites #10 certify: certificate_undetermined - certificate undetermined: cube_bars {'c': 0.786957, 'w': 0.06}",
+        "edge_status": "unresolved",
+        "n_gap_safe_rects": 0
+      },
+      "on_disk_unchanged": true,
+      "passed": true
+    },
+    {
+      "scenario": "legacy_missing_tiled_watertight",
+      "kind": "legacy_synthetic",
+      "api_screening": {
+        "schema_version": "amm-screen/2",
+        "verdict": "historical record: unassessed under current screen (connector, watertight unresolved)",
+        "status": "unresolved",
+        "passed": false,
+        "complete": false,
+        "failed_checks": [],
+        "unresolved_checks": [
+          "connector",
+          "watertight"
+        ],
+        "checks": {
+          "connector": {
+            "passed": null,
+            "resolved": false,
+            "status": "unresolved"
+          },
+          "solid": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "tiled_connectivity": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "void": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "watertight": {
+            "passed": null,
+            "resolved": false,
+            "status": "unresolved"
+          }
+        },
+        "historical_summary": {
+          "complete": true,
+          "passed": true,
+          "schema_version": "legacy",
+          "verdict": "screen passed"
+        }
+      },
+      "dom": {
+        "status": "unresolved",
+        "passed": "false",
+        "complete": "false",
+        "historical": "true",
+        "verdict": {
+          "text": "historical record: unassessed under current screen (connector, watertight unresolved)",
+          "cls": "warnc"
+        },
+        "flags": {
+          "text": "(passed: false, complete: false)",
+          "cls": "muted small"
+        },
+        "historical_badge": {
+          "text": "historical record (unassessed)",
+          "cls": "chip"
+        },
+        "historical_record": {
+          "text": "original legacy: screen passed (passed: true, complete: true) \u2014 preserved separately; not a current complete pass",
+          "cls": "muted small"
+        },
+        "solid": {
+          "text": "pass (0 % thinner)",
+          "cls": "okc"
+        },
+        "connector": {
+          "text": "unresolved",
+          "cls": "warnc"
+        },
+        "void": {
+          "text": "pass (0 % narrower)",
+          "cls": "okc"
+        },
+        "tiled_connectivity": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "watertight": {
+          "text": "unresolved",
+          "cls": "warnc"
+        },
+        "connector_reason": {
+          "text": "not assessed in historical screening record (connector-span check not recorded; re-run screening under the five-check contract)",
+          "cls": "muted small"
+        },
+        "watertight_reason": {
+          "text": "watertight surface incomplete (tiled surface missing/unresolved)",
+          "cls": "muted small"
+        },
+        "exported_contour": null,
+        "connector_row": {
+          "status_attr": "unresolved",
+          "cells": [
+            "connector span",
+            "missing (not recorded in historical screen)",
+            "unresolved"
+          ]
+        },
+        "watertight_row": {
+          "status_attr": "unresolved",
+          "cells": [
+            "watertight surface",
+            "cell pass, tiled unresolved",
+            "unresolved"
+          ]
+        },
+        "rows": [
+          "verdict historical record: unassessed under current screen (connector, watertight unresolved) historical record (unassessed) (passed: false, complete: false)",
+          "historical record original legacy: screen passed (passed: true, complete: true) \u2014 preserved separately; not a current complete pass",
+          "bulk solid opening ~1.41 mm vs limit 0.300 mm pass (0 % thinner)",
+          "connector span missing (not recorded in historical screen) unresolved",
+          "void / channel opening ~2.03 mm vs limit 0.300 mm pass (0 % narrower)",
+          "tiled connectivity 3^3 block: 1 piece(s), spans x/y/z yyy pass",
+          "watertight surface cell pass, tiled unresolved unresolved",
+          "watertight note watertight surface incomplete (tiled surface missing/unresolved)",
+          "connector note not assessed in historical screening record (connector-span check not recorded; re-run screening under the five-check contract)",
+          "printer limit typical minimum feature of 316L by LPBF (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+          "printer limit below two voxels at this resolution: raise `resolution` for a sharper check"
+        ],
+        "outcome_card_class": "outcomecard oc-numerically_undetermined",
+        "outcome_card_text": "Numerically undetermined historical release (downgraded) submit #11; evidence checked: true a claim lies inside the guard band: neither proven nor disproven at the certificate resolutions design: cube_bars c=0.786957, w=0.06 cites #10 certify: certificate_undetermined - certificate undetermined: cube_bars {'c': 0.786957, 'w': 0.06}",
+        "edge_status": null,
+        "n_gap_safe_rects": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "legacy_void_fail_hidden_pass",
+      "kind": "legacy_synthetic",
+      "api_screening": {
+        "schema_version": "amm-screen/2",
+        "verdict": "historical record: screen failed (unassessed: connector)",
+        "status": "fail",
+        "passed": false,
+        "complete": false,
+        "failed_checks": [
+          "void"
+        ],
+        "unresolved_checks": [
+          "connector"
+        ],
+        "checks": {
+          "connector": {
+            "passed": null,
+            "resolved": false,
+            "status": "unresolved"
+          },
+          "solid": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "tiled_connectivity": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "void": {
+            "passed": false,
+            "resolved": true,
+            "status": "fail"
+          },
+          "watertight": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          }
+        },
+        "historical_summary": {
+          "complete": true,
+          "passed": true,
+          "schema_version": "legacy",
+          "verdict": "screen passed"
+        }
+      },
+      "dom": {
+        "status": "fail",
+        "passed": "false",
+        "complete": "false",
+        "historical": "true",
+        "verdict": {
+          "text": "historical record: screen failed (unassessed: connector)",
+          "cls": "badc"
+        },
+        "flags": {
+          "text": "(passed: false, complete: false)",
+          "cls": "muted small"
+        },
+        "historical_badge": {
+          "text": "historical record (failed)",
+          "cls": "chip"
+        },
+        "historical_record": {
+          "text": "original legacy: screen passed (passed: true, complete: true) \u2014 preserved separately; not a current complete pass",
+          "cls": "muted small"
+        },
+        "solid": {
+          "text": "pass (0 % thinner)",
+          "cls": "okc"
+        },
+        "connector": {
+          "text": "unresolved",
+          "cls": "warnc"
+        },
+        "void": {
+          "text": "fail (25 % narrower)",
+          "cls": "badc"
+        },
+        "tiled_connectivity": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "watertight": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "connector_reason": {
+          "text": "not assessed in historical screening record (connector-span check not recorded; re-run screening under the five-check contract)",
+          "cls": "muted small"
+        },
+        "watertight_reason": null,
+        "exported_contour": null,
+        "connector_row": {
+          "status_attr": "unresolved",
+          "cells": [
+            "connector span",
+            "missing (not recorded in historical screen)",
+            "unresolved"
+          ]
+        },
+        "watertight_row": {
+          "status_attr": "pass",
+          "cells": [
+            "watertight surface",
+            "cell pass, tiled pass",
+            "pass"
+          ]
+        },
+        "rows": [
+          "verdict historical record: screen failed (unassessed: connector) historical record (failed) (passed: false, complete: false)",
+          "historical record original legacy: screen passed (passed: true, complete: true) \u2014 preserved separately; not a current complete pass",
+          "bulk solid opening ~1.41 mm vs limit 0.300 mm pass (0 % thinner)",
+          "connector span missing (not recorded in historical screen) unresolved",
+          "void / channel opening ~2.03 mm vs limit 0.300 mm fail (25 % narrower)",
+          "tiled connectivity 3^3 block: 1 piece(s), spans x/y/z yyy pass",
+          "watertight surface cell pass, tiled pass pass",
+          "connector note not assessed in historical screening record (connector-span check not recorded; re-run screening under the five-check contract)",
+          "printer limit typical minimum feature of 316L by LPBF (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+          "printer limit below two voxels at this resolution: raise `resolution` for a sharper check"
+        ],
+        "outcome_card_class": "outcomecard oc-numerically_undetermined",
+        "outcome_card_text": "Numerically undetermined historical release (downgraded) submit #11; evidence checked: true a claim lies inside the guard band: neither proven nor disproven at the certificate resolutions design: cube_bars c=0.786957, w=0.06 cites #10 certify: certificate_undetermined - certificate undetermined: cube_bars {'c': 0.786957, 'w': 0.06}",
+        "edge_status": null,
+        "n_gap_safe_rects": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "archived_gui_session_8729",
+      "kind": "legacy_real_archive",
+      "n_export_items_checked": 2,
+      "api_screening": {
+        "schema_version": "amm-screen/2",
+        "verdict": "historical record: unassessed under current screen (connector missing)",
+        "status": "unresolved",
+        "passed": false,
+        "complete": false,
+        "failed_checks": [],
+        "unresolved_checks": [
+          "connector"
+        ],
+        "checks": {
+          "connector": {
+            "passed": null,
+            "resolved": false,
+            "status": "unresolved"
+          },
+          "solid": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "tiled_connectivity": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "void": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "watertight": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          }
+        },
+        "historical_summary": {
+          "complete": true,
+          "passed": true,
+          "schema_version": "legacy",
+          "verdict": "screen passed"
+        }
+      },
+      "dom": {
+        "status": "unresolved",
+        "passed": "false",
+        "complete": "false",
+        "historical": "true",
+        "verdict": {
+          "text": "historical record: unassessed under current screen (connector missing)",
+          "cls": "warnc"
+        },
+        "flags": {
+          "text": "(passed: false, complete: false)",
+          "cls": "muted small"
+        },
+        "historical_badge": {
+          "text": "historical record (unassessed)",
+          "cls": "chip"
+        },
+        "historical_record": {
+          "text": "original legacy: screen passed (passed: true, complete: true) \u2014 preserved separately; not a current complete pass",
+          "cls": "muted small"
+        },
+        "solid": {
+          "text": "pass (0 % thinner)",
+          "cls": "okc"
+        },
+        "connector": {
+          "text": "unresolved",
+          "cls": "warnc"
+        },
+        "void": {
+          "text": "pass (0 % narrower)",
+          "cls": "okc"
+        },
+        "tiled_connectivity": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "watertight": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "connector_reason": {
+          "text": "not assessed in historical screening record (connector-span check not recorded; re-run screening under the five-check contract)",
+          "cls": "muted small"
+        },
+        "watertight_reason": null,
+        "exported_contour": null,
+        "connector_row": {
+          "status_attr": "unresolved",
+          "cells": [
+            "connector span",
+            "missing (not recorded in historical screen)",
+            "unresolved"
+          ]
+        },
+        "watertight_row": {
+          "status_attr": "pass",
+          "cells": [
+            "watertight surface",
+            "cell pass, tiled pass",
+            "pass"
+          ]
+        },
+        "rows": [
+          "verdict historical record: unassessed under current screen (connector missing) historical record (unassessed) (passed: false, complete: false)",
+          "historical record original legacy: screen passed (passed: true, complete: true) \u2014 preserved separately; not a current complete pass",
+          "bulk solid opening ~1.15 mm vs limit 0.300 mm pass (0 % thinner)",
+          "connector span missing (not recorded in historical screen) unresolved",
+          "void / channel opening ~2.48 mm vs limit 0.300 mm pass (0 % narrower)",
+          "tiled connectivity 3^3 block: 1 piece(s), spans x/y/z yyy pass",
+          "watertight surface cell pass, tiled pass pass",
+          "connector note not assessed in historical screening record (connector-span check not recorded; re-run screening under the five-check contract)",
+          "printer limit typical minimum feature of 316L by LPBF (amm.units.MATERIALS, a datasheet value, not a machine capability)"
+        ],
+        "outcome_card_class": "outcomecard oc-certified_candidate",
+        "outcome_card_text": "Certified candidate release submit #11; evidence checked: true every target accepted by the certificate (guarded static bounds, inertia-count gap, edge guard) design: sc R=0.210909, r=0.13087 cites #10 certify: certificate_certified - certificate certified: sc {'R': 0.210909, 'r': 0.13087}",
+        "edge_status": null,
+        "n_gap_safe_rects": 0
+      },
+      "passed": true
+    }
+  ],
+  "live_controls": [
+    {
+      "scenario": "live_pass_complete",
+      "kind": "live_amm_screen_2",
+      "api_screening": {
+        "schema_version": "amm-screen/2",
+        "verdict": "screen passed",
+        "status": "pass",
+        "passed": true,
+        "complete": true,
+        "failed_checks": [],
+        "unresolved_checks": [],
+        "checks": {
+          "connector": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "solid": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "tiled_connectivity": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "void": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "watertight": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          }
+        }
+      },
+      "dom": {
+        "status": "pass",
+        "passed": "true",
+        "complete": "true",
+        "historical": "false",
+        "verdict": {
+          "text": "screen passed",
+          "cls": "okc"
+        },
+        "flags": {
+          "text": "(passed: true, complete: true)",
+          "cls": "muted small"
+        },
+        "historical_badge": null,
+        "historical_record": null,
+        "solid": {
+          "text": "pass (0 % thinner)",
+          "cls": "okc"
+        },
+        "connector": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "void": {
+          "text": "pass (0 % narrower)",
+          "cls": "okc"
+        },
+        "tiled_connectivity": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "watertight": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "connector_reason": null,
+        "watertight_reason": null,
+        "exported_contour": {
+          "text": "min 3.09 mm (marching_cubes; different representation from binary voxel solid)",
+          "cls": "muted small"
+        },
+        "connector_row": {
+          "status_attr": "pass",
+          "cells": [
+            "connector span",
+            "envelope [1.67, 4.58] mm (nominal 3.03 mm), grids 32/48; junction: connected, no necking (min 2.92 mm)",
+            "pass"
+          ]
+        },
+        "watertight_row": {
+          "status_attr": "pass",
+          "cells": [
+            "watertight surface",
+            "cell pass, tiled pass",
+            "pass"
+          ]
+        },
+        "rows": [
+          "verdict screen passed (passed: true, complete: true)",
+          "bulk solid opening ~2.97 mm vs limit 0.800 mm pass (0 % thinner)",
+          "connector span envelope [1.67, 4.58] mm (nominal 3.03 mm), grids 32/48; junction: connected, no necking (min 2.92 mm) pass",
+          "void / channel opening ~5.47 mm vs limit 0.800 mm pass (0 % narrower)",
+          "tiled connectivity 2^3 block: 1 piece(s), spans x/y/z yyy pass",
+          "watertight surface cell pass, tiled pass pass",
+          "exported contour min 3.09 mm (marching_cubes; different representation from binary voxel solid)",
+          "printer limit typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+          "printer limit below two voxels at this resolution: raise `resolution` for a sharper check"
+        ],
+        "outcome_card_class": null,
+        "outcome_card_text": null,
+        "edge_status": null,
+        "n_gap_safe_rects": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "live_fail_void_only",
+      "kind": "live_amm_screen_2",
+      "api_screening": {
+        "schema_version": "amm-screen/2",
+        "verdict": "screen failed",
+        "status": "fail",
+        "passed": false,
+        "complete": true,
+        "failed_checks": [
+          "void"
+        ],
+        "unresolved_checks": [],
+        "checks": {
+          "connector": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "solid": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "tiled_connectivity": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "void": {
+            "passed": false,
+            "resolved": true,
+            "status": "fail"
+          },
+          "watertight": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          }
+        }
+      },
+      "dom": {
+        "status": "fail",
+        "passed": "false",
+        "complete": "true",
+        "historical": "false",
+        "verdict": {
+          "text": "screen failed",
+          "cls": "badc"
+        },
+        "flags": {
+          "text": "(passed: false, complete: true)",
+          "cls": "muted small"
+        },
+        "historical_badge": null,
+        "historical_record": null,
+        "solid": {
+          "text": "pass (0.030 % thinner)",
+          "cls": "okc"
+        },
+        "connector": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "void": {
+          "text": "fail (64 % narrower)",
+          "cls": "badc"
+        },
+        "tiled_connectivity": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "watertight": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "connector_reason": null,
+        "watertight_reason": null,
+        "exported_contour": {
+          "text": "min 3.61 mm (marching_cubes; different representation from binary voxel solid)",
+          "cls": "muted small"
+        },
+        "connector_row": {
+          "status_attr": "pass",
+          "cells": [
+            "connector span",
+            "envelope [3.39, 3.96] mm (nominal 3.60 mm), grids 48/64; junction: connected, no necking (min 3.59 mm)",
+            "pass"
+          ]
+        },
+        "watertight_row": {
+          "status_attr": "pass",
+          "cells": [
+            "watertight surface",
+            "cell pass, tiled pass",
+            "pass"
+          ]
+        },
+        "rows": [
+          "verdict screen failed (passed: false, complete: true)",
+          "bulk solid opening ~1.72 mm vs limit 1.40 mm pass (0.030 % thinner)",
+          "connector span envelope [3.39, 3.96] mm (nominal 3.60 mm), grids 48/64; junction: connected, no necking (min 3.59 mm) pass",
+          "void / channel opening ~1.09 mm vs limit 1.40 mm fail (64 % narrower)",
+          "tiled connectivity 2^3 block: 1 piece(s), spans x/y/z yyy pass",
+          "watertight surface cell pass, tiled pass pass",
+          "exported contour min 3.61 mm (marching_cubes; different representation from binary voxel solid)",
+          "printer limit stated in the call"
+        ],
+        "outcome_card_class": null,
+        "outcome_card_text": null,
+        "edge_status": null,
+        "n_gap_safe_rects": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "live_unresolved_straddle_316L",
+      "kind": "live_amm_screen_2",
+      "api_screening": {
+        "schema_version": "amm-screen/2",
+        "verdict": "screen incomplete (connector unresolved)",
+        "status": "unresolved",
+        "passed": false,
+        "complete": false,
+        "failed_checks": [],
+        "unresolved_checks": [
+          "connector"
+        ],
+        "checks": {
+          "connector": {
+            "passed": null,
+            "resolved": false,
+            "status": "unresolved"
+          },
+          "solid": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "tiled_connectivity": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "void": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "watertight": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          }
+        }
+      },
+      "dom": {
+        "status": "unresolved",
+        "passed": "false",
+        "complete": "false",
+        "historical": "false",
+        "verdict": {
+          "text": "screen incomplete (connector unresolved)",
+          "cls": "warnc"
+        },
+        "flags": {
+          "text": "(passed: false, complete: false)",
+          "cls": "muted small"
+        },
+        "historical_badge": null,
+        "historical_record": null,
+        "solid": {
+          "text": "pass (0.37 % thinner)",
+          "cls": "okc"
+        },
+        "connector": {
+          "text": "unresolved",
+          "cls": "warnc"
+        },
+        "void": {
+          "text": "pass (0 % narrower)",
+          "cls": "okc"
+        },
+        "tiled_connectivity": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "watertight": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "connector_reason": {
+          "text": "envelope [0.2604, 0.9896] mm straddles limit 0.5000 mm at grids (48, 64); raise resolution for a sharper check",
+          "cls": "muted small"
+        },
+        "watertight_reason": null,
+        "exported_contour": {
+          "text": "min 0.611 mm (marching_cubes; different representation from binary voxel solid)",
+          "cls": "muted small"
+        },
+        "connector_row": {
+          "status_attr": "unresolved",
+          "cells": [
+            "connector span",
+            "envelope [0.260, 0.990] mm (nominal 0.600 mm), grids 48/64; junction: connected, no necking (min 0.625 mm)",
+            "unresolved"
+          ]
+        },
+        "watertight_row": {
+          "status_attr": "pass",
+          "cells": [
+            "watertight surface",
+            "cell pass, tiled pass",
+            "pass"
+          ]
+        },
+        "rows": [
+          "verdict screen incomplete (connector unresolved) (passed: false, complete: false)",
+          "bulk solid opening ~1.41 mm vs limit 0.500 mm pass (0.37 % thinner)",
+          "connector span envelope [0.260, 0.990] mm (nominal 0.600 mm), grids 48/64; junction: connected, no necking (min 0.625 mm) unresolved",
+          "void / channel opening ~2.03 mm vs limit 0.500 mm pass (0 % narrower)",
+          "tiled connectivity 2^3 block: 1 piece(s), spans x/y/z yyy pass",
+          "watertight surface cell pass, tiled pass pass",
+          "exported contour min 0.611 mm (marching_cubes; different representation from binary voxel solid)",
+          "connector note envelope [0.2604, 0.9896] mm straddles limit 0.5000 mm at grids (48, 64); raise resolution for a sharper check",
+          "printer limit stated in the call"
+        ],
+        "outcome_card_class": null,
+        "outcome_card_text": null,
+        "edge_status": null,
+        "n_gap_safe_rects": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "live_unresolved_tpms",
+      "kind": "live_amm_screen_2",
+      "api_screening": {
+        "schema_version": "amm-screen/2",
+        "verdict": "screen incomplete (connector unresolved)",
+        "status": "unresolved",
+        "passed": false,
+        "complete": false,
+        "failed_checks": [],
+        "unresolved_checks": [
+          "connector"
+        ],
+        "checks": {
+          "connector": {
+            "passed": null,
+            "resolved": false,
+            "status": "unresolved"
+          },
+          "solid": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "tiled_connectivity": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "void": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          },
+          "watertight": {
+            "passed": true,
+            "resolved": true,
+            "status": "pass"
+          }
+        }
+      },
+      "dom": {
+        "status": "unresolved",
+        "passed": "false",
+        "complete": "false",
+        "historical": "false",
+        "verdict": {
+          "text": "screen incomplete (connector unresolved)",
+          "cls": "warnc"
+        },
+        "flags": {
+          "text": "(passed: false, complete: false)",
+          "cls": "muted small"
+        },
+        "historical_badge": null,
+        "historical_record": null,
+        "solid": {
+          "text": "pass (0 % thinner)",
+          "cls": "okc"
+        },
+        "connector": {
+          "text": "unresolved",
+          "cls": "warnc"
+        },
+        "void": {
+          "text": "pass (0 % narrower)",
+          "cls": "okc"
+        },
+        "tiled_connectivity": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "watertight": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "connector_reason": {
+          "text": "no qualified straight connector span metric for curved TPMS geometry",
+          "cls": "muted small"
+        },
+        "watertight_reason": null,
+        "exported_contour": {
+          "text": "unresolved (no qualified straight connector span metric for curved TPMS geometry; different representation from binary voxel solid)",
+          "cls": "muted small"
+        },
+        "connector_row": {
+          "status_attr": "unresolved",
+          "cells": [
+            "connector span",
+            "envelope n/a, grids 24/32",
+            "unresolved"
+          ]
+        },
+        "watertight_row": {
+          "status_attr": "pass",
+          "cells": [
+            "watertight surface",
+            "cell pass, tiled pass",
+            "pass"
+          ]
+        },
+        "rows": [
+          "verdict screen incomplete (connector unresolved) (passed: false, complete: false)",
+          "bulk solid opening ~6.56 mm vs limit 0.800 mm pass (0 % thinner)",
+          "connector span envelope n/a, grids 24/32 unresolved",
+          "void / channel opening ~10.3 mm vs limit 0.800 mm pass (0 % narrower)",
+          "tiled connectivity 2^3 block: 1 piece(s), spans x/y/z yyy pass",
+          "watertight surface cell pass, tiled pass pass",
+          "exported contour unresolved (no qualified straight connector span metric for curved TPMS geometry; different representation from binary voxel solid)",
+          "connector note no qualified straight connector span metric for curved TPMS geometry",
+          "printer limit typical minimum feature of PA12 by SLS (amm.units.MATERIALS, a datasheet value, not a machine capability)",
+          "printer limit below two voxels at this resolution: raise `resolution` for a sharper check"
+        ],
+        "outcome_card_class": null,
+        "outcome_card_text": null,
+        "edge_status": null,
+        "n_gap_safe_rects": 0
+      },
+      "passed": true
+    }
+  ]
+}

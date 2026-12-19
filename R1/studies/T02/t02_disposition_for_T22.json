@@ -1,0 +1,42 @@
+{
+  "task_id": "T02",
+  "production_disposition": "limit_or_withdraw_affected_claim",
+  "augment_sampling_policy_triggered": false,
+  "verdicts": {
+    "Q1_Q2_A1_mismatch_and_reconciliation": "supports",
+    "Q3_nested_W10_W20_W40_convergence": {
+      "sl_exact": "supports",
+      "cb_06875_n20": "supports",
+      "tpms_schwarzp": "inconclusive",
+      "strut_bcc": "supports"
+    },
+    "Q4_37pt_sparse_adequacy": {
+      "sl_exact": "supports",
+      "cb_06875_n20": "supports",
+      "tpms_schwarzp": "inconclusive",
+      "strut_bcc": "supports"
+    },
+    "Q5_n30_quarter_phase_outside_wedge": "supports"
+  },
+  "positive_claim_margin_usability": {
+    "sl_exact": true,
+    "cb_06875_n20": true,
+    "tpms_schwarzp": true,
+    "strut_bcc": true
+  },
+  "sampling_policy_recommendation": "Emit limit_or_withdraw_affected_claim under the frozen Section 6.1 and 6.3 decision rules. No contradiction occurred on any completed grid (augment_sampling_policy is NOT triggered): A.1 (Q1/Q2), three of four n=20 cases (sl_exact, cb_06875_n20, strut_bcc), and the n=30 quarter-phase outside-wedge audit (cb_06875_n30, Q5) all pass strict full-count qualification with zero odd/perturbed pivots, zero missed claim or guard failures, and zero inward point shift. On the fourth n=20 case (tpms_schwarzp), the archived lower guard equals the exact band-6 eigenvalue at X (s_lo == f_6(X) = 0.4798839383592626, M_guard_lo = 0.0), causing perturbed PARDISO pivots (4 on K21/K25/K37, 2 on W10, 4 cumulative on W20, 2 on W40; below = 5 instead of 6) that fail strict Section 6.1 all-reported-counts qualification. Keep A.1, the three strictly qualified n=20 cases, and the n=30 case intact as discrete-grid evidence against mandating dense-grid replacement; withdraw any unconditional full-count qualification or lower-guard-margin claim on tpms_schwarzp at n=20 (retaining its zero-pivot positive claim-margin and upper-edge comparisons explicitly as limited numerical evidence). Moving to retain_37pt_scoped for T22 requires an explicit author ruling on this zero-slack lower-guard probe (or retaining the 37-point set with the tpms_schwarzp limitation preserved).",
+  "mandatory_scope_qualifications_for_T22_and_manuscript": [
+    "A.1 correction: exclude mismatched rounded row thin_sl_c0.357_w0.109_nu0.3 from the historical S=20 dense-scan tally (reconciled scope: 11 matched rows, 19,481 k-points, 0 claim failures, 0 edge misses; 9/11 pass the released n=40 3-voxel feature rule while thin_sl_c0.402_w0.061_nu0.3 and filter_316L fail it).",
+    "tpms_schwarzp strict qualification limitation (n=20): the archived lower guard has zero slack (M_guard_lo = 0.0, s_lo == f_6(X) = 0.4798839383592626), so factoring directly at s_lo triggers perturbed pivots (4 on K21/K25/K37, 2 on W10, 4 cumulative on W20, 2 on W40) with below = 5 instead of 6. Under the frozen Section 6.1 all-reported-counts gate, tpms_schwarzp is unqualified/inconclusive for Q3 and Q4, withdrawing any unconditional 4-case qualification or lower-guard-margin buffer claim at n=20. All claim counts, screening counts, bracket endpoints, and positive upper-guard counts on tpms_schwarzp have 0 odd/perturbed flags and 0 claim failures, so the positive claim-margin (M_claim_lo = 0.002270, delta_worst = 5.04e-7 = 0.0222% of M_claim_lo) and upper-edge (M_eff_hi = 0.011138, delta_worst = 8.81e-7 = 0.0079% of M_eff_hi) comparisons remain numerically usable as limited evidence.",
+    "cb_06875_n30 at phase=0.25 breaks Oh mirror symmetry down to D3d = S3 x {+/-I} (up to 0.165% mirror splitting on band 6 at k_sym), yet Claim A and the historical upper guard survive all 675 D3d orbits (including 432 strictly outside-wedge orbits and local pi/16, pi/32 refinement) with zero inward point shift beyond matched in-wedge K37 (worst-case uncertainty-inclusive inward movement <= 7.32e-7, <= 0.00685% of M_eff across both phases). However, the archived reused-k phase_edges missed the in-wedge lower-edge extremizer switch from X to R at phase=0.25 (+9.97e-4); T22 should document this reused-k phase-edge caveat (and may optionally evaluate all four high-symmetry vertices {G, X, M, R} during phase-edge checks).",
+    "Sampled wave-vector convergence on a fixed discrete mesh (n=20 or n=30) is distinct from spatial mesh convergence and never proves continuous Brillouin-zone band-gap closure.",
+    "Single-cell n=30 outside-wedge confirmation (cb_06875_n30) is not a general symmetry-invariance theorem across all geometries."
+  ],
+  "source_files": [
+    "tasks/T02/part1_results.json",
+    "tasks/T02/part2_w20_all.json",
+    "tasks/T02/part2_w40_all.json",
+    "tasks/T02/part3_results.json",
+    "tasks/T02/t02_summary.json"
+  ]
+}

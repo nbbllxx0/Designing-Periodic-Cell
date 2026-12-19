@@ -1,0 +1,102 @@
+[
+  {
+    "case": "mount_PA12",
+    "spec": {
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.592174,
+        "w": 0.151304
+      }
+    },
+    "cell_mm": 20.0,
+    "resolution": 64,
+    "voxel_mm": 0.3125,
+    "printer_limit_mm": 0.8,
+    "nominal_connector_mm": 3.02608,
+    "historical_opening_solid_mm": 2.1875,
+    "historical_opening_void_mm": 5.3125,
+    "opening_removed_at_limit": 0.0,
+    "void_removed_at_limit": 0.0,
+    "historical_whole_solid_lt_min_mm": 0.9375,
+    "historical_whole_solid_lt_p1_mm": 1.5625,
+    "historical_whole_solid_lt_p5_mm": 2.8125,
+    "historical_whole_solid_lt_frac_below_limit": 0.0
+  },
+  {
+    "case": "mount_ref_PA12",
+    "spec": {
+      "family": "struts",
+      "kind": "octet",
+      "params": {
+        "r": 0.05913,
+        "R": 0.2
+      }
+    },
+    "cell_mm": 20.0,
+    "resolution": 64,
+    "voxel_mm": 0.3125,
+    "printer_limit_mm": 0.8,
+    "nominal_connector_mm": 2.3652,
+    "historical_opening_solid_mm": 2.03125,
+    "historical_opening_void_mm": 5.15625,
+    "opening_removed_at_limit": 0.0,
+    "void_removed_at_limit": 0.0,
+    "historical_whole_solid_lt_min_mm": 2.0260358667337135,
+    "historical_whole_solid_lt_p1_mm": 2.0260358667337135,
+    "historical_whole_solid_lt_p5_mm": 2.0260358667337135,
+    "historical_whole_solid_lt_frac_below_limit": 0.0
+  },
+  {
+    "case": "filter_PA12",
+    "spec": {
+      "family": "resonator",
+      "kind": "sphere_ligaments",
+      "params": {
+        "c": 0.356522,
+        "w": 0.108696
+      }
+    },
+    "cell_mm": 10.0,
+    "resolution": 64,
+    "voxel_mm": 0.15625,
+    "printer_limit_mm": 0.8,
+    "nominal_connector_mm": 1.08696,
+    "historical_opening_solid_mm": 0.7421875,
+    "historical_opening_void_mm": 4.1015625,
+    "opening_removed_at_limit": 0.025648997357376024,
+    "void_removed_at_limit": 0.0,
+    "historical_whole_solid_lt_min_mm": 0.7276334764831844,
+    "historical_whole_solid_lt_p1_mm": 0.7276334764831844,
+    "historical_whole_solid_lt_p5_mm": 6.704530750031297,
+    "historical_whole_solid_lt_frac_below_limit": 0.02798072438986476
+  },
+  {
+    "case": "filter_316L",
+    "spec": {
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.786957,
+        "w": 0.06
+      }
+    },
+    "cell_mm": 10.0,
+    "resolution": 64,
+    "voxel_mm": 0.15625,
+    "printer_limit_mm": 0.3,
+    "nominal_connector_mm": 0.6,
+    "historical_opening_solid_mm": 1.40625,
+    "historical_opening_void_mm": 2.03125,
+    "opening_removed_at_limit": 0.0,
+    "void_removed_at_limit": 0.0,
+    "historical_whole_solid_lt_min_mm": 0.46875,
+    "historical_whole_solid_lt_p1_mm": 1.09375,
+    "historical_whole_solid_lt_p5_mm": 2.34375,
+    "historical_whole_solid_lt_frac_below_limit": 0.0,
+    "opening_removed_at_0.5mm": 0.0036921509962442034,
+    "void_removed_at_0.5mm": 0.0,
+    "whole_solid_lt_frac_below_0.5mm": 0.004074097651028073,
+    "analytic_bar_solid_fraction": 0.0046988601297065615
+  }
+]

@@ -1,0 +1,741 @@
+{
+  "browser": "msedge.exe",
+  "frontend_bundle": "tasks/T09/code/web/dist",
+  "n_scenarios": 9,
+  "n_passed": 9,
+  "scenarios": [
+    {
+      "id": "pass_complete",
+      "passed_all_layers": true,
+      "api_status": "pass",
+      "api_passed": true,
+      "api_complete": true,
+      "api_verdict": "screen passed",
+      "checks": {
+        "connector": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "failed_checks": [],
+      "unresolved_checks": [],
+      "exported_contour_resolved": true,
+      "exported_contour_min_mm": 3.0899810799999985,
+      "dom": {
+        "status": "pass",
+        "passed": "true",
+        "complete": "true",
+        "verdict": {
+          "text": "screen passed",
+          "cls": "okc"
+        },
+        "flags": {
+          "text": "(passed: true, complete: true)",
+          "cls": "muted small"
+        },
+        "solid": {
+          "text": "pass (0 % thinner)",
+          "cls": "okc"
+        },
+        "connector": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "void": {
+          "text": "pass (0 % narrower)",
+          "cls": "okc"
+        },
+        "tiled_connectivity": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "watertight": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "exported_contour": {
+          "text": "min 3.09 mm (marching_cubes; different representation from binary voxel solid)",
+          "cls": "muted small"
+        },
+        "connector_reason": null
+      }
+    },
+    {
+      "id": "fail_void_only",
+      "passed_all_layers": true,
+      "api_status": "fail",
+      "api_passed": false,
+      "api_complete": true,
+      "api_verdict": "screen failed",
+      "checks": {
+        "connector": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": false,
+          "resolved": true,
+          "status": "fail"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "failed_checks": [
+        "void"
+      ],
+      "unresolved_checks": [],
+      "exported_contour_resolved": true,
+      "exported_contour_min_mm": 3.605768680000001,
+      "dom": {
+        "status": "fail",
+        "passed": "false",
+        "complete": "true",
+        "verdict": {
+          "text": "screen failed",
+          "cls": "badc"
+        },
+        "flags": {
+          "text": "(passed: false, complete: true)",
+          "cls": "muted small"
+        },
+        "solid": {
+          "text": "pass (0.030 % thinner)",
+          "cls": "okc"
+        },
+        "connector": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "void": {
+          "text": "fail (64 % narrower)",
+          "cls": "badc"
+        },
+        "tiled_connectivity": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "watertight": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "exported_contour": {
+          "text": "min 3.61 mm (marching_cubes; different representation from binary voxel solid)",
+          "cls": "muted small"
+        },
+        "connector_reason": null
+      }
+    },
+    {
+      "id": "fail_connector_only",
+      "passed_all_layers": true,
+      "api_status": "fail",
+      "api_passed": false,
+      "api_complete": true,
+      "api_verdict": "screen failed",
+      "checks": {
+        "connector": {
+          "passed": false,
+          "resolved": true,
+          "status": "fail"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "failed_checks": [
+        "connector"
+      ],
+      "unresolved_checks": [],
+      "exported_contour_resolved": true,
+      "exported_contour_min_mm": 0.6107962199999994,
+      "dom": {
+        "status": "fail",
+        "passed": "false",
+        "complete": "true",
+        "verdict": {
+          "text": "screen failed",
+          "cls": "badc"
+        },
+        "flags": {
+          "text": "(passed: false, complete: true)",
+          "cls": "muted small"
+        },
+        "solid": {
+          "text": "pass (0.61 % thinner)",
+          "cls": "okc"
+        },
+        "connector": {
+          "text": "fail",
+          "cls": "badc"
+        },
+        "void": {
+          "text": "pass (0.032 % narrower)",
+          "cls": "okc"
+        },
+        "tiled_connectivity": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "watertight": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "exported_contour": {
+          "text": "min 0.611 mm (marching_cubes; different representation from binary voxel solid)",
+          "cls": "muted small"
+        },
+        "connector_reason": {
+          "text": "envelope upper bound 0.7292 mm lies below limit 0.8500 mm",
+          "cls": "muted small"
+        }
+      }
+    },
+    {
+      "id": "unresolved_straddle_316L",
+      "passed_all_layers": true,
+      "api_status": "unresolved",
+      "api_passed": false,
+      "api_complete": false,
+      "api_verdict": "screen incomplete (connector unresolved)",
+      "checks": {
+        "connector": {
+          "passed": null,
+          "resolved": false,
+          "status": "unresolved"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "failed_checks": [],
+      "unresolved_checks": [
+        "connector"
+      ],
+      "exported_contour_resolved": true,
+      "exported_contour_min_mm": 0.6114125200000009,
+      "dom": {
+        "status": "unresolved",
+        "passed": "false",
+        "complete": "false",
+        "verdict": {
+          "text": "screen incomplete (connector unresolved)",
+          "cls": "warnc"
+        },
+        "flags": {
+          "text": "(passed: false, complete: false)",
+          "cls": "muted small"
+        },
+        "solid": {
+          "text": "pass (0.37 % thinner)",
+          "cls": "okc"
+        },
+        "connector": {
+          "text": "unresolved",
+          "cls": "warnc"
+        },
+        "void": {
+          "text": "pass (0 % narrower)",
+          "cls": "okc"
+        },
+        "tiled_connectivity": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "watertight": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "exported_contour": {
+          "text": "min 0.611 mm (marching_cubes; different representation from binary voxel solid)",
+          "cls": "muted small"
+        },
+        "connector_reason": {
+          "text": "envelope [0.2604, 0.9896] mm straddles limit 0.5000 mm at grids (48, 64); raise resolution for a sharper check",
+          "cls": "muted small"
+        }
+      }
+    },
+    {
+      "id": "unresolved_tpms",
+      "passed_all_layers": true,
+      "api_status": "unresolved",
+      "api_passed": false,
+      "api_complete": false,
+      "api_verdict": "screen incomplete (connector unresolved)",
+      "checks": {
+        "connector": {
+          "passed": null,
+          "resolved": false,
+          "status": "unresolved"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "failed_checks": [],
+      "unresolved_checks": [
+        "connector"
+      ],
+      "exported_contour_resolved": false,
+      "exported_contour_min_mm": null,
+      "dom": {
+        "status": "unresolved",
+        "passed": "false",
+        "complete": "false",
+        "verdict": {
+          "text": "screen incomplete (connector unresolved)",
+          "cls": "warnc"
+        },
+        "flags": {
+          "text": "(passed: false, complete: false)",
+          "cls": "muted small"
+        },
+        "solid": {
+          "text": "pass (0 % thinner)",
+          "cls": "okc"
+        },
+        "connector": {
+          "text": "unresolved",
+          "cls": "warnc"
+        },
+        "void": {
+          "text": "pass (0 % narrower)",
+          "cls": "okc"
+        },
+        "tiled_connectivity": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "watertight": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "exported_contour": {
+          "text": "unresolved (no qualified straight connector span metric for curved TPMS geometry; different representation from binary voxel solid)",
+          "cls": "muted small"
+        },
+        "connector_reason": {
+          "text": "no qualified straight connector span metric for curved TPMS geometry",
+          "cls": "muted small"
+        }
+      }
+    },
+    {
+      "id": "unresolved_missing_cell",
+      "passed_all_layers": true,
+      "api_status": "unresolved",
+      "api_passed": false,
+      "api_complete": false,
+      "api_verdict": "screen incomplete (solid, connector, void unresolved)",
+      "checks": {
+        "connector": {
+          "passed": null,
+          "resolved": false,
+          "status": "unresolved"
+        },
+        "solid": {
+          "passed": null,
+          "resolved": false,
+          "status": "unresolved"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": null,
+          "resolved": false,
+          "status": "unresolved"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "failed_checks": [],
+      "unresolved_checks": [
+        "solid",
+        "connector",
+        "void"
+      ],
+      "exported_contour_resolved": true,
+      "exported_contour_min_mm": null,
+      "dom": {
+        "status": "unresolved",
+        "passed": "false",
+        "complete": "false",
+        "verdict": {
+          "text": "screen incomplete (solid, connector, void unresolved)",
+          "cls": "warnc"
+        },
+        "flags": {
+          "text": "(passed: false, complete: false)",
+          "cls": "muted small"
+        },
+        "solid": {
+          "text": "unresolved",
+          "cls": "warnc"
+        },
+        "connector": {
+          "text": "unresolved",
+          "cls": "warnc"
+        },
+        "void": {
+          "text": "unresolved",
+          "cls": "warnc"
+        },
+        "tiled_connectivity": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "watertight": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "exported_contour": {
+          "text": "min 0.1476 a (marching_cubes; different representation from binary voxel solid)",
+          "cls": "muted small"
+        },
+        "connector_reason": {
+          "text": "needs cell size and printer limit to grade connector envelope",
+          "cls": "muted small"
+        }
+      }
+    },
+    {
+      "id": "unresolved_missing_limit",
+      "passed_all_layers": true,
+      "api_status": "unresolved",
+      "api_passed": false,
+      "api_complete": false,
+      "api_verdict": "screen incomplete (solid, connector, void unresolved)",
+      "checks": {
+        "connector": {
+          "passed": null,
+          "resolved": false,
+          "status": "unresolved"
+        },
+        "solid": {
+          "passed": null,
+          "resolved": false,
+          "status": "unresolved"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": null,
+          "resolved": false,
+          "status": "unresolved"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "failed_checks": [],
+      "unresolved_checks": [
+        "solid",
+        "connector",
+        "void"
+      ],
+      "exported_contour_resolved": true,
+      "exported_contour_min_mm": 2.9519060846227205,
+      "dom": {
+        "status": "unresolved",
+        "passed": "false",
+        "complete": "false",
+        "verdict": {
+          "text": "screen incomplete (solid, connector, void unresolved)",
+          "cls": "warnc"
+        },
+        "flags": {
+          "text": "(passed: false, complete: false)",
+          "cls": "muted small"
+        },
+        "solid": {
+          "text": "unresolved",
+          "cls": "warnc"
+        },
+        "connector": {
+          "text": "unresolved",
+          "cls": "warnc"
+        },
+        "void": {
+          "text": "unresolved",
+          "cls": "warnc"
+        },
+        "tiled_connectivity": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "watertight": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "exported_contour": {
+          "text": "min 2.95 mm (marching_cubes; different representation from binary voxel solid)",
+          "cls": "muted small"
+        },
+        "connector_reason": {
+          "text": "needs cell size and printer limit to grade connector envelope",
+          "cls": "muted small"
+        }
+      }
+    },
+    {
+      "id": "fail_connectivity",
+      "passed_all_layers": true,
+      "api_status": "fail",
+      "api_passed": false,
+      "api_complete": false,
+      "api_verdict": "screen failed (incomplete: connector unresolved)",
+      "checks": {
+        "connector": {
+          "passed": null,
+          "resolved": false,
+          "status": "unresolved"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": false,
+          "resolved": true,
+          "status": "fail"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        }
+      },
+      "failed_checks": [
+        "tiled_connectivity"
+      ],
+      "unresolved_checks": [
+        "connector"
+      ],
+      "exported_contour_resolved": false,
+      "exported_contour_min_mm": null,
+      "dom": {
+        "status": "fail",
+        "passed": "false",
+        "complete": "false",
+        "verdict": {
+          "text": "screen failed (incomplete: connector unresolved)",
+          "cls": "badc"
+        },
+        "flags": {
+          "text": "(passed: false, complete: false)",
+          "cls": "muted small"
+        },
+        "solid": {
+          "text": "pass (0 % thinner)",
+          "cls": "okc"
+        },
+        "connector": {
+          "text": "unresolved",
+          "cls": "warnc"
+        },
+        "void": {
+          "text": "pass (0 % narrower)",
+          "cls": "okc"
+        },
+        "tiled_connectivity": {
+          "text": "fail",
+          "cls": "badc"
+        },
+        "watertight": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "exported_contour": {
+          "text": "unresolved (no qualified straight connector span metric for curved TPMS geometry; different representation from binary voxel solid)",
+          "cls": "muted small"
+        },
+        "connector_reason": {
+          "text": "no qualified straight connector span metric for curved TPMS geometry",
+          "cls": "muted small"
+        }
+      }
+    },
+    {
+      "id": "fail_watertight_only",
+      "passed_all_layers": true,
+      "api_status": "fail",
+      "api_passed": false,
+      "api_complete": true,
+      "api_verdict": "screen failed",
+      "checks": {
+        "connector": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "solid": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "tiled_connectivity": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "void": {
+          "passed": true,
+          "resolved": true,
+          "status": "pass"
+        },
+        "watertight": {
+          "passed": false,
+          "resolved": true,
+          "status": "fail"
+        }
+      },
+      "failed_checks": [
+        "watertight"
+      ],
+      "unresolved_checks": [],
+      "exported_contour_resolved": true,
+      "exported_contour_min_mm": 3.0899810799999985,
+      "dom": {
+        "status": "fail",
+        "passed": "false",
+        "complete": "true",
+        "verdict": {
+          "text": "screen failed",
+          "cls": "badc"
+        },
+        "flags": {
+          "text": "(passed: false, complete: true)",
+          "cls": "muted small"
+        },
+        "solid": {
+          "text": "pass (0 % thinner)",
+          "cls": "okc"
+        },
+        "connector": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "void": {
+          "text": "pass (0 % narrower)",
+          "cls": "okc"
+        },
+        "tiled_connectivity": {
+          "text": "pass",
+          "cls": "okc"
+        },
+        "watertight": {
+          "text": "fail",
+          "cls": "badc"
+        },
+        "exported_contour": {
+          "text": "min 3.09 mm (marching_cubes; different representation from binary voxel solid)",
+          "cls": "muted small"
+        },
+        "connector_reason": null
+      }
+    }
+  ]
+}

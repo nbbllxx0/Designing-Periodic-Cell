@@ -1,0 +1,273 @@
+{
+  "surface_type": "matching_checkout_not_installed_wheel",
+  "checkout_root": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\candidate_src",
+  "web_dist": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\candidate_src\\web\\dist",
+  "browser": "msedge.exe",
+  "r33a_browser_matrix": {
+    "n_passed": 10,
+    "n_total": 10,
+    "all_passed": true,
+    "fixtures": [
+      {
+        "fixture": "thin_bar_onesided_upper_0607",
+        "passed": true,
+        "edge_status": "unresolved",
+        "n_gap_safe_rects": 0,
+        "n_band_polylines": 24,
+        "badge_text": "guarded edges: unresolved (load-path feature 0.0657 a spans 2.63 voxels at n = 40 (< 3): raise the resolution)"
+      },
+      {
+        "fixture": "thin_bar_onesided_lower_0114",
+        "passed": true,
+        "edge_status": "unresolved",
+        "n_gap_safe_rects": 0,
+        "n_band_polylines": 24,
+        "badge_text": "guarded edges: unresolved (load-path feature 0.0667 a spans 2.67 voxels at n = 40 (< 3): raise the resolution)"
+      },
+      {
+        "fixture": "legacy_316L_numeric_feature_failed",
+        "passed": true,
+        "edge_status": "unresolved",
+        "n_gap_safe_rects": 0,
+        "n_band_polylines": 24,
+        "badge_text": "guarded edges: unresolved (load-path feature 0.06 a spans 2.40 voxels at n = 40 (< 3): raise the resolution)"
+      },
+      {
+        "fixture": "missing_convergence_data_resolved_feature",
+        "passed": true,
+        "edge_status": "unresolved",
+        "n_gap_safe_rects": 0,
+        "n_band_polylines": 24,
+        "badge_text": "guarded edges: unresolved (modes inside the claimed interval at every resolution (likely false, not provable))"
+      },
+      {
+        "fixture": "missing_convergence_data_thin_feature",
+        "passed": true,
+        "edge_status": "unresolved",
+        "n_gap_safe_rects": 0,
+        "n_band_polylines": 24,
+        "badge_text": "guarded edges: unresolved (load-path feature 0.0657 a spans 1.97 voxels at n = 30 (< 3): raise the resolution)"
+      },
+      {
+        "fixture": "resolved_control",
+        "passed": true,
+        "edge_status": "resolved",
+        "n_gap_safe_rects": 1,
+        "n_band_polylines": 24,
+        "badge_text": "guarded safe interval 0.349-0.683; margins 0.143 below, 0.0354 above (certified)"
+      },
+      {
+        "fixture": "schwarz_p_M11_raw_tpms_no_feature_meta",
+        "passed": true,
+        "edge_status": "unresolved",
+        "n_gap_safe_rects": 0,
+        "n_band_polylines": 24,
+        "badge_text": "guarded edges: unresolved (load-path feature 0.05661 a spans 2.26 voxels at n = 40 (< 3): raise the resolution)"
+      },
+      {
+        "fixture": "inverted_guard_empty_interval_G09",
+        "passed": true,
+        "edge_status": "empty",
+        "n_gap_safe_rects": 0,
+        "n_band_polylines": 24,
+        "badge_text": "guarded interval: empty (empty guarded interval (inward guards crossed: safe lower 0.198 >= safe upper 0.195))"
+      },
+      {
+        "fixture": "a14_re_evaluated_drift_partial_upper_removed",
+        "passed": true,
+        "edge_status": "partial",
+        "n_gap_safe_rects": 0,
+        "n_band_polylines": 24,
+        "badge_text": "guarded edges (partial): lower 0.206, upper unresolved (no safe upper edge: monotone drift toward the claim without an admissible convergence order)"
+      },
+      {
+        "fixture": "archived_316L_full_session_no_certified_candidate_card",
+        "passed": true,
+        "edge_status": "unresolved",
+        "n_gap_safe_rects": 0,
+        "n_band_polylines": 24,
+        "badge_text": "guarded edges: unresolved (load-path feature 0.06 a spans 2.40 voxels at n = 40 (< 3): raise the resolution)"
+      }
+    ]
+  },
+  "t09_manufacturing_browser_matrix": {
+    "n_passed": 9,
+    "n_total": 9,
+    "all_passed": true,
+    "scenarios": [
+      {
+        "id": "pass_complete",
+        "passed": true,
+        "status": "pass",
+        "api_passed": true,
+        "complete": true,
+        "failed_checks": [],
+        "unresolved_checks": []
+      },
+      {
+        "id": "fail_void_only",
+        "passed": true,
+        "status": "fail",
+        "api_passed": false,
+        "complete": true,
+        "failed_checks": [
+          "void"
+        ],
+        "unresolved_checks": []
+      },
+      {
+        "id": "fail_connector_only",
+        "passed": true,
+        "status": "fail",
+        "api_passed": false,
+        "complete": true,
+        "failed_checks": [
+          "connector"
+        ],
+        "unresolved_checks": []
+      },
+      {
+        "id": "unresolved_straddle_316L",
+        "passed": true,
+        "status": "unresolved",
+        "api_passed": false,
+        "complete": false,
+        "failed_checks": [],
+        "unresolved_checks": [
+          "connector"
+        ]
+      },
+      {
+        "id": "unresolved_tpms",
+        "passed": true,
+        "status": "unresolved",
+        "api_passed": false,
+        "complete": false,
+        "failed_checks": [],
+        "unresolved_checks": [
+          "connector"
+        ]
+      },
+      {
+        "id": "unresolved_missing_cell",
+        "passed": true,
+        "status": "unresolved",
+        "api_passed": false,
+        "complete": false,
+        "failed_checks": [],
+        "unresolved_checks": [
+          "solid",
+          "connector",
+          "void"
+        ]
+      },
+      {
+        "id": "unresolved_missing_limit",
+        "passed": true,
+        "status": "unresolved",
+        "api_passed": false,
+        "complete": false,
+        "failed_checks": [],
+        "unresolved_checks": [
+          "solid",
+          "connector",
+          "void"
+        ]
+      },
+      {
+        "id": "fail_connectivity",
+        "passed": true,
+        "status": "fail",
+        "api_passed": false,
+        "complete": false,
+        "failed_checks": [
+          "tiled_connectivity"
+        ],
+        "unresolved_checks": [
+          "connector"
+        ]
+      },
+      {
+        "id": "fail_watertight_only",
+        "passed": true,
+        "status": "fail",
+        "api_passed": false,
+        "complete": true,
+        "failed_checks": [
+          "watertight"
+        ],
+        "unresolved_checks": []
+      }
+    ]
+  },
+  "r_br1_browser_session_replays": {
+    "n_passed": 3,
+    "n_total": 3,
+    "all_passed": true,
+    "sessions": [
+      {
+        "session": "live-20261108-060337-8729",
+        "n_calls": 13,
+        "api_outcome": "certified_candidate",
+        "dom_outcome_class": "outcomecard oc-certified_candidate",
+        "disk_log_unchanged": true,
+        "passed": true
+      },
+      {
+        "session": "live-20261108-060500-1bed",
+        "n_calls": 6,
+        "api_outcome": "proven_infeasible",
+        "dom_outcome_class": "outcomecard oc-proven_infeasible",
+        "disk_log_unchanged": true,
+        "passed": true
+      },
+      {
+        "session": "session_316L",
+        "n_calls": 14,
+        "api_outcome": "numerically_undetermined",
+        "dom_outcome_class": "outcomecard oc-numerically_undetermined",
+        "disk_log_unchanged": true,
+        "passed": true
+      }
+    ]
+  },
+  "portable_lock_verification": {
+    "passed": true,
+    "help_text_clean": true,
+    "default_relative_lock": {
+      "lock_path": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\AgenticMetamaterials_workspaces\\gpu.lock",
+      "matches_relative_default": true,
+      "stale_pid_cleaned": true,
+      "owner_checked_release": true
+    },
+    "env_override": {
+      "lock_path": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\tmp\\browser_checkout\\lock_tests\\env_override.lock",
+      "acquired_during_solve": [
+        [
+          "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\tmp\\browser_checkout\\lock_tests\\env_override.lock",
+          true
+        ]
+      ],
+      "released_after": true,
+      "default_untouched": true
+    },
+    "cli_override": {
+      "lock_path": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\tmp\\browser_checkout\\lock_tests\\cli_override.lock",
+      "acquired_during_solve": [
+        [
+          "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\tmp\\browser_checkout\\lock_tests\\cli_override.lock",
+          true
+        ]
+      ],
+      "released_after": true,
+      "env_and_default_untouched": true
+    }
+  },
+  "merged_checkout_pytest": {
+    "passed": true,
+    "seconds": 159.1,
+    "summary_line": "86 passed in 157.14s (0:02:37)",
+    "log_file": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\outputs\\checkout_browser\\checkout_merged_pytest.log"
+  },
+  "overall_passed": true
+}

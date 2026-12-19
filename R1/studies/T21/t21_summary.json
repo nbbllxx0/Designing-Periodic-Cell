@@ -1,0 +1,295 @@
+{
+  "task_id": "T21",
+  "plan_sha256": "526cc4d5e32287395d8cdfcc159dd5c4a8d129e1127676616188fed181c3d67f",
+  "plan_sha256_verified": true,
+  "operator_ruling_2026_12_15": {
+    "date": "2026-12-15",
+    "plan_references": [
+      "ANALYSIS_PLAN.md:77",
+      "ANALYSIS_PLAN.md:220"
+    ],
+    "correction_budget_approval": {
+      "original_single_call_stages_0_to_4_cap_s": 52200.0,
+      "active_complex_2N_stage_elapsed_s": {
+        "stage0_verification_s": 1171.15,
+        "stage1_p1_matched_s": 4429.73,
+        "stage2_p1_sdense_s": 18253.19,
+        "stage3_p2a_voxel_s": 18224.18,
+        "stage4_p2b_svox_s": 22056.6
+      },
+      "active_complex_2N_cumulative_stages_0_to_4_s": 64134.85,
+      "excess_over_original_cap_s": 11934.85,
+      "approved_under_correction_budget": true,
+      "reason": "Required to satisfy the frozen 1e-13 Stage 0 cross-check prerequisite without post-hoc relaxation by running 100% of all 592 pencils in the canonical complex-2N formulation.",
+      "confirmatory_standing": "All 4 synchronized Q2 references (256 reference-fit corners, 6 historical negative controls), all 52 matched voxel guard evaluations, and all 12 completed expanded-domain voxel guard evaluations stand as confirmatory; the 10 finest n=60 voxel meshes (2 doubled-sampling phi=0 and 8 off-phase phi in {0.25, 0.5}) remain transparently reported unresolved on the expanded domain (scoped to matched-vertex fixed_k_only)."
+    },
+    "stage5_contract_export_update": {
+      "zero_new_fe_solves": true,
+      "rerun_scope": "run_stage5_compile.py only; all verified Stage 0-4 checkpoints preserved untouched",
+      "exported_complete_S_dense_with_K_dfx_and_ibz_interior_spec": true,
+      "exported_doubled_sampling_ext_excess_uncertainty_intervals": true
+    }
+  },
+  "stage0_summary": {
+    "q_mesh_all_passed": true,
+    "real_fastpath_authorized": false,
+    "governing_solver_formulation": "complex_2N_Hermitian_unconditional",
+    "all_passed_literal_abs_1e13": false,
+    "all_passed_scaled_and_brackets_diagnostic": true,
+    "n_crosschecks_total": 6,
+    "n_crosschecks_passed_literal_abs_1e13": 3,
+    "n_crosschecks_passed_scaled_rel_and_freq_1e13_diagnostic": 6,
+    "n_p1_meshes_audited": 12,
+    "max_abs_dlam_real_vs_2n": 2.389199948993337e-13,
+    "max_rel_dlam_real_vs_2n": 4.843328836428953e-14,
+    "max_abs_df_nonrigid_real_vs_2n": 5.126107871511465e-14,
+    "max_dlam_over_cert_radius_real_vs_2n": 0.021169591778273857,
+    "voxel_n40_partial_parity_bit_identical": true,
+    "fastpath_gate_outcome": {
+      "plan_reference": "ANALYSIS_PLAN.md:119,193,221",
+      "frozen_literal_criterion": "max_abs_dlam <= 1e-13 (unscaled in lambda), identical inertia (odd==0, n_perturbed==0)",
+      "literal_pass_count": "3/6",
+      "literal_exceedances": [
+        {
+          "label": "Q2_ho_cb_c0.6191_m3",
+          "k_name": "Gamma",
+          "max_abs_dlam": 2.389199948993337e-13,
+          "max_rel_dlam": 4.843328836428953e-14
+        },
+        {
+          "label": "Q2_ho_cb_c0.6191_m3",
+          "k_name": "R",
+          "max_abs_dlam": 1.0746958878371515e-13,
+          "max_rel_dlam": 3.7442271505483404e-14
+        },
+        {
+          "label": "Voxel_n40_ph0_hex8i",
+          "k_name": "X",
+          "max_abs_dlam": 1.3500311979441904e-13,
+          "max_rel_dlam": 2.1285466073632314e-14
+        }
+      ],
+      "real_fastpath_authorized": false,
+      "enforced_resolution": "Honored frozen Stage 0 gate strictly without post-hoc threshold substitution: disabled optional real-symmetric N x N fast path completely (use_real_fastpath=False) and executed 100% of T21 real-vertex pencils (all 48 P1 Q2 + all 168 P2a voxel) on the canonical T15-qualified complex-2N solver (PardisoHermitian2NTight + PardisoHermitian2NSPD). Exported unconditional complex-2N to T08.",
+      "diagnostic_scaled_and_bracket_pass_count": "6/6",
+      "diagnostic_physical_and_float64_cause": "On lam ~ 5-6 upper-edge modes (3-fold degenerate triplet on Q2 m_bar=3), the IEEE-754 float64 Rayleigh-quotient SpMV cancellation floor exceeds 1e-13 even within a single solve or between two independent complex-2N runs of the identical solver (see same_solver_float64_repeatability_control).",
+      "same_solver_float64_repeatability_control": {
+        "complex2n_seed7_vs_seed11_max_abs_dlam": 1.1102230246251565e-13,
+        "complex2n_seed7_vs_seed11_max_rel_dlam": 2.7998245442335578e-14,
+        "realN_seed7_vs_seed11_max_abs_dlam": 4.050093593832571e-13,
+        "realN_seed7_vs_seed11_max_rel_dlam": 8.2102526000434e-14,
+        "single_solve_triplet_b789_spread_real": 6.155076448521868e-13,
+        "single_solve_triplet_b789_spread_complex2n": 5.46229728115577e-13,
+        "b7_lam_times_cancel_scale_real": 1.5217300079095962e-11,
+        "b7_comp_backward_err_real": 1.283334140281194e-16,
+        "b7_delta_lam_cert_real": 1.9323532585553263e-11,
+        "b7_delta_lam_cert_complex2n": 2.1749309125820773e-11
+      }
+    }
+  },
+  "disclosed_plan_notes": [
+    {
+      "plan_reference": "ANALYSIS_PLAN.md:119,193,194,196,221",
+      "kind": "fastpath_disabled_canonical_complex_2N_fallback",
+      "detail": "Stage 0 real-N vs complex-2N cross-check satisfied the frozen literal unscaled |dlam| <= 1e-13 prerequisite on 3/6 checks (Voxel n=40 hex8i Gamma, hex8 Gamma, hex8 X) and failed on 3/6 checks (Q2 m=3 Gamma 2.389e-13, Q2 m=3 R 1.075e-13, Voxel n=40 hex8i X 1.350e-13) due to the IEEE-754 float64 Rayleigh-quotient cancellation floor on lam ~ 5-6 modes. Honoring the frozen gate strictly without post-hoc criterion substitution, T21 set real_fastpath_authorized=False, disabled the optional real-symmetric N x N fast path completely, executed 100% of all 592 pencils (including all 48 P1 Q2 and all 168 P2a voxel real-vertex pencils) on the canonical T15-qualified complex-2N formulation, re-verified all Stage 2 and Stage 4 complex-2N inertia exclusions against the complex-2N boundaries, and exported unconditional complex-2N to T08."
+    },
+    {
+      "plan_reference": "ANALYSIS_PLAN.md:87",
+      "kind": "minor_plan_table_typo",
+      "detail": "The frozen plan table listed n=20 default subvoxel sampling as s=6, whereas amm.geometry.supersample(20)=5. Both T03 and T21 used s=5 (nf=100) identically, preserving exact same-pencil identity."
+    },
+    {
+      "plan_reference": "ANALYSIS_PLAN.md:220",
+      "kind": "operator_approved_correction_budget_wall_time",
+      "detail": "Across the active canonical complex-2N correction pass (required to honor the frozen 1e-13 Stage 0 cross-check prerequisite without post-hoc relaxation), cumulative Stage 0-4 wall-clock time totaled 64134.85 s (Stage 0: 1171.15 s, Stage 1: 4429.73 s, Stage 2: 18253.19 s, Stage 3: 18224.18 s, Stage 4: 22056.60 s), exceeding the original single-call 52,200 s (14.5 h) cap. Under the binding operator ruling of 2026-12-15, this 64,134.85 s cumulative correction-pass time is explicitly approved under the correction budget so all 52 matched and 12 completed expanded-domain voxel evaluations stand as confirmatory (with the 10 finest n=60 meshes transparently reported unresolved on the expanded domain)."
+    }
+  ],
+  "pencil_inventory": {
+    "total_solved_pencils": 592,
+    "total_qualified_pencils": 592,
+    "total_complex_2N_pencils": 592,
+    "total_real_N_pencils": 0,
+    "p1_screening_shift_audit": {
+      "n_excluded_checks_verified": 933,
+      "all_complex_2N_and_strictly_valid": true,
+      "min_lo_margin_f": 3.4899998248988373e-06,
+      "min_hi_margin_f": 5.780455790471706e-06
+    },
+    "p2_screening_shift_audit": {
+      "n_excluded_checks_verified": 942,
+      "all_complex_2N_and_strictly_valid": true,
+      "min_lo_margin_f": 5.1799998978113715e-06,
+      "min_hi_margin_f": 1.7344999841961695e-05
+    },
+    "prior_t20_solved_pencils": 15,
+    "prior_t20_inertia_excluded_pencils": 9,
+    "prior_t20_any_coverage_pencils": 24,
+    "zero_prior_t20_coverage_pencils": 568,
+    "newly_eigensolved_pencils": 577,
+    "prior_t20_mesh_k37_membership_pencils": 36,
+    "prior_t20_mesh_k37_no_prior_coverage_pencils": 12,
+    "t20_overlap_by_stage": {
+      "stage1_p1_matched": {
+        "total": 93,
+        "prior_t20_solved": 0,
+        "prior_t20_inertia_excluded": 0,
+        "zero_prior_t20_coverage": 93,
+        "newly_eigensolved": 93,
+        "mesh_k37_membership": 0
+      },
+      "stage2_p1_sdense_promoted": {
+        "total": 153,
+        "prior_t20_solved": 0,
+        "prior_t20_inertia_excluded": 0,
+        "zero_prior_t20_coverage": 153,
+        "newly_eigensolved": 153,
+        "mesh_k37_membership": 0
+      },
+      "stage3_p2a_vertex": {
+        "total": 168,
+        "prior_t20_solved": 14,
+        "prior_t20_inertia_excluded": 0,
+        "zero_prior_t20_coverage": 154,
+        "newly_eigensolved": 154,
+        "mesh_k37_membership": 20
+      },
+      "stage4_p2b_svox_promoted": {
+        "total": 178,
+        "prior_t20_solved": 1,
+        "prior_t20_inertia_excluded": 9,
+        "zero_prior_t20_coverage": 168,
+        "newly_eigensolved": 177,
+        "mesh_k37_membership": 16
+      }
+    },
+    "stage1_p1_matched_pencils": 93,
+    "stage2_p1_promoted_pencils": 153,
+    "stage3_p2a_vertex_pencils": 168,
+    "stage4_p2b_promoted_pencils": 178,
+    "stage3_partial_parity_pairs_verified": 21,
+    "stage3_all_partial_parity_bit_identical": true
+  },
+  "residual_regime_summary": {
+    "n_mode_rows_total": 1184,
+    "all_mode_rows_residual_tol_ok": true,
+    "meaningful_regime": {
+      "criterion": "float64_cancel_scale < 1e-11 -> require rel_res_K <= 1e-11 and backward_err <= 1e-14",
+      "n_rows": 751,
+      "n_passed": 751,
+      "max_rel_res_K": 4.955889209572661e-12,
+      "max_backward_err": 3.6956015005145946e-17,
+      "max_comp_backward_err": 2.349541238662299e-15
+    },
+    "cancel_limited_regime": {
+      "criterion": "float64_cancel_scale >= 1e-11 -> require backward_err <= 1e-14 and comp_backward_err <= 5e-15",
+      "n_rows": 433,
+      "n_passed": 433,
+      "min_float64_cancel_scale": 1.0185106946321969e-11,
+      "max_float64_cancel_scale": 2.1247506071530546e-10,
+      "max_rel_res_K": 1.2257436590361683e-10,
+      "max_backward_err": 3.665410127710906e-18,
+      "max_comp_backward_err": 2.1745357373164e-16
+    },
+    "cancel_limited_subset_exceeding_ordinary_rel_res_K_1e11": {
+      "criterion": "float64_cancel_scale >= 1e-11 and rel_res_K > 1e-11",
+      "n_rows": 276,
+      "n_passed": 276,
+      "min_float64_cancel_scale": 1.2600282033128737e-11,
+      "max_rel_res_K": 1.2257436590361683e-10,
+      "max_backward_err": 3.665410127710906e-18,
+      "max_comp_backward_err": 2.1745357373164e-16
+    }
+  },
+  "p1_fixed_k_summary": {
+    "n_pencils": 93,
+    "n_qualified": 93,
+    "max_abs_df_lo": 2.330843851261477e-13,
+    "max_abs_df_hi": 5.430100813441641e-13,
+    "max_u_idx_lo": 9.590519350899385e-12,
+    "max_u_idx_hi": 4.770434047784988e-12,
+    "max_u_idx_overall": 9.590519350899385e-12,
+    "max_rel_res_K_all_p1": 1.023854019362522e-10,
+    "max_backward_err_all_p1": 1.1502292498530786e-17
+  },
+  "p1_domain_and_qualification_summary": {
+    "all_4_cells_all_3_levels_S_dense_resolved": true,
+    "n_new_sync_q2_qualified": 4,
+    "n_new_sync_q2_evaluated": 4,
+    "n_historical_negative_controls_disqualified": 6,
+    "max_delta_domain_lo": 0.0,
+    "max_delta_domain_hi": 0.0,
+    "all_32_fits_branch_invariant": true,
+    "all_32_fits_match_t03_class": true,
+    "all_grades_invariant_and_match_t03": true,
+    "all_claim_decisions_invariant_and_match_t03": true,
+    "worst_combined_over_tau_p1_fits": 1.0664280281204166e-06,
+    "worst_combined_over_tau_p1_grades": 3.975651453874539e-06,
+    "worst_combined_over_tau_p1_claims": 1.2554877073258119e-05,
+    "per_cell_qualification": [
+      {
+        "case": "ho_cb_c0.6191_w0.0657_nu0.3",
+        "status": "qualified",
+        "reason": "all_five_gates_passed",
+        "max_delta_domain": 0.0,
+        "max_edge_combined_over_tau": 6.831833924241589e-07,
+        "max_claim_combined_over_tau": 6.831833924241589e-07,
+        "max_combined_over_tau": 6.831833924241589e-07,
+        "n_promoted_union": 8
+      },
+      {
+        "case": "ho_cb_c0.639_w0.0667_nu0.3",
+        "status": "qualified",
+        "reason": "all_five_gates_passed",
+        "max_delta_domain": 0.0,
+        "max_edge_combined_over_tau": 6.057592607760635e-07,
+        "max_claim_combined_over_tau": 1.2091777212494704e-06,
+        "max_combined_over_tau": 1.2091777212494704e-06,
+        "n_promoted_union": 8
+      },
+      {
+        "case": "ho_cb_c0.4759_w0.0613_nu0.3",
+        "status": "qualified",
+        "reason": "all_five_gates_passed",
+        "max_delta_domain": 0.0,
+        "max_edge_combined_over_tau": 1.0664280281204166e-06,
+        "max_claim_combined_over_tau": 1.25088980344548e-06,
+        "max_combined_over_tau": 1.25088980344548e-06,
+        "n_promoted_union": 10
+      },
+      {
+        "case": "eng_316L_cb_c0.787_w0.06",
+        "status": "qualified",
+        "reason": "all_five_gates_passed",
+        "max_delta_domain": 0.0,
+        "max_edge_combined_over_tau": 3.975651453874539e-06,
+        "max_claim_combined_over_tau": 1.2554877073258119e-05,
+        "max_combined_over_tau": 1.2554877073258119e-05,
+        "n_promoted_union": 25
+      }
+    ]
+  },
+  "p2_voxel_and_guard_summary": {
+    "n_vertex_pencils_qualified": 168,
+    "n_vertex_pencils_total": 168,
+    "max_abs_df_lo_vertex": 3.4133113002710047e-13,
+    "max_abs_df_hi_vertex": 1.965094753586527e-14,
+    "s_vox_meshes_complete": 32,
+    "s_vox_meshes_total": 42,
+    "s_vox_prio1_complete": 30,
+    "s_vox_prio2_complete": 2,
+    "s_vox_prio3_complete": 0,
+    "n_p2_matched_guard_evals": 52,
+    "n_p2_matched_guard_branch_invariant": 52,
+    "n_p2_matched_guard_branch_matches_t03": 52,
+    "n_p2_svox_guard_evals": 16,
+    "n_p2_svox_guard_resolved": 12,
+    "n_p2_svox_guard_branch_invariant": 16,
+    "n_p2_svox_guard_branch_matches_t03": 16,
+    "max_combined_over_tau_p2_guards": 4.952154213671382e-08,
+    "max_u_idx_prop_phase_spread": 3.6065109232374937e-12,
+    "max_u_idx_prop_factorial": 2.784716901516049e-12,
+    "n_p2_svox_domain_extremizer_changes": 0,
+    "max_abs_delta_domain_p2_svox_resolved": 0.0
+  },
+  "elapsed_stage5_s": 0.45
+}

@@ -1,0 +1,2966 @@
+[
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.09344907341262282,
+    "old_size": 0.10907407341262282,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.369,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.7379629365049127,
+        "old_passed": true,
+        "old_voxels": 4.362962936504912
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.606944404757369,
+        "old_passed": true,
+        "old_voxels": 6.544444404757369
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.98074069840786,
+        "old_passed": true,
+        "old_voxels": 6.98074069840786
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.4759258730098255,
+        "old_passed": true,
+        "old_voxels": 8.725925873009825
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.97111104761179,
+        "old_passed": true,
+        "old_voxels": 10.47111104761179
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.12197849785809492,
+    "old_size": 0.13760349785809492,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.28,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.879139914323797,
+        "old_passed": true,
+        "old_voxels": 5.504139914323797
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.318709871485695,
+        "old_passed": true,
+        "old_voxels": 8.256209871485694
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.806623862918075,
+        "old_passed": true,
+        "old_voxels": 8.806623862918075
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 9.758279828647593,
+        "old_passed": true,
+        "old_voxels": 11.008279828647593
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 11.709935794377113,
+        "old_passed": true,
+        "old_voxels": 13.209935794377113
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.0546875,
+    "old_size": 0.0703125,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "diamond",
+      "params": {
+        "density": 0.24,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 2.1875,
+        "old_passed": false,
+        "old_voxels": 2.8125
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.28125,
+        "old_passed": true,
+        "old_voxels": 4.21875
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.5,
+        "old_passed": true,
+        "old_voxels": 4.5
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.375,
+        "old_passed": true,
+        "old_voxels": 5.625
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.25,
+        "old_passed": true,
+        "old_voxels": 6.75
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.13624288214520136,
+    "old_size": 0.15186788214520136,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.309,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.449715285808054,
+        "old_passed": true,
+        "old_voxels": 6.074715285808054
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.174572928712081,
+        "old_passed": true,
+        "old_voxels": 9.112072928712081
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.719544457292887,
+        "old_passed": true,
+        "old_voxels": 9.719544457292887
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 10.899430571616108,
+        "old_passed": true,
+        "old_voxels": 12.149430571616108
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 13.07931668593933,
+        "old_passed": true,
+        "old_voxels": 14.57931668593933
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.09344907341262282,
+    "old_size": 0.10907407341262282,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.3695,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.7379629365049127,
+        "old_passed": true,
+        "old_voxels": 4.362962936504912
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.606944404757369,
+        "old_passed": true,
+        "old_voxels": 6.544444404757369
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.98074069840786,
+        "old_passed": true,
+        "old_voxels": 6.98074069840786
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.4759258730098255,
+        "old_passed": true,
+        "old_voxels": 8.725925873009825
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.97111104761179,
+        "old_passed": true,
+        "old_voxels": 10.47111104761179
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.0390625,
+    "old_size": 0.0546875,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "diamond",
+      "params": {
+        "density": 0.1695,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 1.5625,
+        "old_passed": false,
+        "old_voxels": 2.1875
+      },
+      "60": {
+        "flipped": true,
+        "new_passed": false,
+        "new_voxels": 2.34375,
+        "old_passed": true,
+        "old_voxels": 3.28125
+      },
+      "64": {
+        "flipped": true,
+        "new_passed": false,
+        "new_voxels": 2.5,
+        "old_passed": true,
+        "old_voxels": 3.5
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.125,
+        "old_passed": true,
+        "old_voxels": 4.375
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.75,
+        "old_passed": true,
+        "old_voxels": 5.25
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.10267293456039805,
+    "old_size": 0.11829793456039805,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.38,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.106917382415922,
+        "old_passed": true,
+        "old_voxels": 4.731917382415922
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 6.160376073623883,
+        "old_passed": true,
+        "old_voxels": 7.097876073623883
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 6.5710678118654755,
+        "old_passed": true,
+        "old_voxels": 7.5710678118654755
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.213834764831844,
+        "old_passed": true,
+        "old_voxels": 9.463834764831844
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 9.856601717798213,
+        "old_passed": true,
+        "old_voxels": 11.356601717798213
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.07633070011147662,
+    "old_size": 0.09195570011147662,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.1895,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.053228004459065,
+        "old_passed": true,
+        "old_voxels": 3.678228004459065
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.579842006688597,
+        "old_passed": true,
+        "old_voxels": 5.517342006688597
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.885164807134504,
+        "old_passed": true,
+        "old_voxels": 5.885164807134504
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 6.10645600891813,
+        "old_passed": true,
+        "old_voxels": 7.35645600891813
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.327747210701755,
+        "old_passed": true,
+        "old_voxels": 8.827747210701755
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.13624288214520136,
+    "old_size": 0.15186788214520136,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.3095,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.449715285808054,
+        "old_passed": true,
+        "old_voxels": 6.074715285808054
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.174572928712081,
+        "old_passed": true,
+        "old_voxels": 9.112072928712081
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.719544457292887,
+        "old_passed": true,
+        "old_voxels": 9.719544457292887
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 10.899430571616108,
+        "old_passed": true,
+        "old_voxels": 12.149430571616108
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 13.07931668593933,
+        "old_passed": true,
+        "old_voxels": 14.57931668593933
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.03638167382415922,
+    "old_size": 0.05200667382415922,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.1,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 1.4552669529663689,
+        "old_passed": false,
+        "old_voxels": 2.080266952966369
+      },
+      "60": {
+        "flipped": true,
+        "new_passed": false,
+        "new_voxels": 2.1829004294495533,
+        "old_passed": true,
+        "old_voxels": 3.1204004294495533
+      },
+      "64": {
+        "flipped": true,
+        "new_passed": false,
+        "new_voxels": 2.3284271247461903,
+        "old_passed": true,
+        "old_voxels": 3.3284271247461903
+      },
+      "80": {
+        "flipped": true,
+        "new_passed": false,
+        "new_voxels": 2.9105339059327378,
+        "old_passed": true,
+        "old_voxels": 4.160533905932738
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.4926406871192857,
+        "old_passed": true,
+        "old_voxels": 4.992640687119286
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.058478760736238825,
+    "old_size": 0.07410376073623882,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.148784,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 2.339150429449553,
+        "old_passed": false,
+        "old_voxels": 2.964150429449553
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.5087256441743295,
+        "old_passed": true,
+        "old_voxels": 4.446225644174329
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.7426406871192848,
+        "old_passed": true,
+        "old_voxels": 4.742640687119285
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.678300858899106,
+        "old_passed": true,
+        "old_voxels": 5.928300858899106
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.613961030678928,
+        "old_passed": true,
+        "old_voxels": 7.113961030678928
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.12929631855300192,
+    "old_size": 0.14492131855300192,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.3,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.171852742120077,
+        "old_passed": true,
+        "old_voxels": 5.796852742120077
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.757779113180115,
+        "old_passed": true,
+        "old_voxels": 8.695279113180115
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.274964387392123,
+        "old_passed": true,
+        "old_voxels": 9.274964387392123
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 10.343705484240154,
+        "old_passed": true,
+        "old_voxels": 11.593705484240154
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 12.412446581088183,
+        "old_passed": true,
+        "old_voxels": 13.912446581088183
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.06029529599282303,
+    "old_size": 0.07592029599282303,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.16,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": true,
+        "new_passed": false,
+        "new_voxels": 2.411811839712921,
+        "old_passed": true,
+        "old_voxels": 3.036811839712921
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.617717759569382,
+        "old_passed": true,
+        "old_voxels": 4.5552177595693815
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.858898943540674,
+        "old_passed": true,
+        "old_voxels": 4.858898943540674
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.823623679425842,
+        "old_passed": true,
+        "old_voxels": 6.073623679425842
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.788348415311011,
+        "old_passed": true,
+        "old_voxels": 7.288348415311011
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.12477002147247765,
+    "old_size": 0.14039502147247765,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.289,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.990800858899106,
+        "old_passed": true,
+        "old_voxels": 5.615800858899106
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.486201288348659,
+        "old_passed": true,
+        "old_voxels": 8.423701288348658
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.9852813742385695,
+        "old_passed": true,
+        "old_voxels": 8.98528137423857
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 9.981601717798211,
+        "old_passed": true,
+        "old_voxels": 11.231601717798211
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 11.977922061357855,
+        "old_passed": true,
+        "old_voxels": 13.477922061357855
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.12477002147247765,
+    "old_size": 0.14039502147247765,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.29,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.990800858899106,
+        "old_passed": true,
+        "old_voxels": 5.615800858899106
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.486201288348659,
+        "old_passed": true,
+        "old_voxels": 8.423701288348658
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.9852813742385695,
+        "old_passed": true,
+        "old_voxels": 8.98528137423857
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 9.981601717798211,
+        "old_passed": true,
+        "old_voxels": 11.231601717798211
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 11.977922061357855,
+        "old_passed": true,
+        "old_voxels": 13.477922061357855
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.12477002147247765,
+    "old_size": 0.14039502147247765,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.284253,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.990800858899106,
+        "old_passed": true,
+        "old_voxels": 5.615800858899106
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.486201288348659,
+        "old_passed": true,
+        "old_voxels": 8.423701288348658
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.9852813742385695,
+        "old_passed": true,
+        "old_voxels": 8.98528137423857
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 9.981601717798211,
+        "old_passed": true,
+        "old_voxels": 11.231601717798211
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 11.977922061357855,
+        "old_passed": true,
+        "old_voxels": 13.477922061357855
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.13708778899212037,
+    "old_size": 0.15271278899212037,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.32,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.483511559684815,
+        "old_passed": true,
+        "old_voxels": 6.108511559684815
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.225267339527223,
+        "old_passed": true,
+        "old_voxels": 9.162767339527223
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.773618495495704,
+        "old_passed": true,
+        "old_voxels": 9.773618495495704
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 10.96702311936963,
+        "old_passed": true,
+        "old_voxels": 12.21702311936963
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 13.160427743243556,
+        "old_passed": true,
+        "old_voxels": 14.660427743243556
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.25223932776708186,
+    "old_size": 0.26786432776708186,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.3295,
+        "mode": "network"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 10.089573110683274,
+        "old_passed": true,
+        "old_voxels": 10.714573110683274
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 15.134359666024912,
+        "old_passed": true,
+        "old_voxels": 16.07185966602491
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 16.14331697709324,
+        "old_passed": true,
+        "old_voxels": 17.14331697709324
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 20.179146221366548,
+        "old_passed": true,
+        "old_voxels": 21.429146221366548
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 24.21497546563986,
+        "old_passed": true,
+        "old_voxels": 25.71497546563986
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.12477002147247765,
+    "old_size": 0.14039502147247765,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.2895,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.990800858899106,
+        "old_passed": true,
+        "old_voxels": 5.615800858899106
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.486201288348659,
+        "old_passed": true,
+        "old_voxels": 8.423701288348658
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.9852813742385695,
+        "old_passed": true,
+        "old_voxels": 8.98528137423857
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 9.981601717798211,
+        "old_passed": true,
+        "old_voxels": 11.231601717798211
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 11.977922061357855,
+        "old_passed": true,
+        "old_voxels": 13.477922061357855
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.25223932776708186,
+    "old_size": 0.26786432776708186,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.327053,
+        "mode": "network"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 10.089573110683274,
+        "old_passed": true,
+        "old_voxels": 10.714573110683274
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 15.134359666024912,
+        "old_passed": true,
+        "old_voxels": 16.07185966602491
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 16.14331697709324,
+        "old_passed": true,
+        "old_voxels": 17.14331697709324
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 20.179146221366548,
+        "old_passed": true,
+        "old_voxels": 21.429146221366548
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 24.21497546563986,
+        "old_passed": true,
+        "old_voxels": 25.71497546563986
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.10700733169296148,
+    "old_size": 0.12263233169296148,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.26,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.280293267718459,
+        "old_passed": true,
+        "old_voxels": 4.905293267718459
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 6.420439901577689,
+        "old_passed": true,
+        "old_voxels": 7.357939901577689
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 6.8484692283495345,
+        "old_passed": true,
+        "old_voxels": 7.8484692283495345
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.560586535436919,
+        "old_passed": true,
+        "old_voxels": 9.810586535436919
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 10.272703842524301,
+        "old_passed": true,
+        "old_voxels": 11.772703842524301
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.10377231919598204,
+    "old_size": 0.11939731919598204,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.255,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.150892767839282,
+        "old_passed": true,
+        "old_voxels": 4.775892767839282
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 6.226339151758922,
+        "old_passed": true,
+        "old_voxels": 7.163839151758922
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 6.64142842854285,
+        "old_passed": true,
+        "old_voxels": 7.64142842854285
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.301785535678563,
+        "old_passed": true,
+        "old_voxels": 9.551785535678563
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 9.962142642814275,
+        "old_passed": true,
+        "old_voxels": 11.462142642814275
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.10700733169296148,
+    "old_size": 0.12263233169296148,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.259,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.280293267718459,
+        "old_passed": true,
+        "old_voxels": 4.905293267718459
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 6.420439901577689,
+        "old_passed": true,
+        "old_voxels": 7.357939901577689
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 6.8484692283495345,
+        "old_passed": true,
+        "old_voxels": 7.8484692283495345
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.560586535436919,
+        "old_passed": true,
+        "old_voxels": 9.810586535436919
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 10.272703842524301,
+        "old_passed": true,
+        "old_voxels": 11.772703842524301
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.14607590315306412,
+    "old_size": 0.16170090315306412,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.25,
+        "mode": "network"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.8430361261225645,
+        "old_passed": true,
+        "old_voxels": 6.4680361261225645
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.764554189183848,
+        "old_passed": true,
+        "old_voxels": 9.702054189183848
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 9.348857801796104,
+        "old_passed": true,
+        "old_voxels": 10.348857801796104
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 11.686072252245129,
+        "old_passed": true,
+        "old_voxels": 12.936072252245129
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 14.023286702694156,
+        "old_passed": true,
+        "old_voxels": 15.523286702694156
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.05661102540027595,
+    "old_size": 0.07223602540027595,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.221072,
+        "mode": "network"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 2.264441016011038,
+        "old_passed": false,
+        "old_voxels": 2.889441016011038
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.3966615240165567,
+        "old_passed": true,
+        "old_voxels": 4.334161524016557
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.6231056256176606,
+        "old_passed": true,
+        "old_voxels": 4.623105625617661
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.528882032022076,
+        "old_passed": true,
+        "old_voxels": 5.778882032022076
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.43465843842649,
+        "old_passed": true,
+        "old_voxels": 6.93465843842649
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.2686219689524083,
+    "old_size": 0.2842469689524083,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.355267,
+        "mode": "network"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 10.744878758096332,
+        "old_passed": true,
+        "old_voxels": 11.369878758096332
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 16.117318137144498,
+        "old_passed": true,
+        "old_voxels": 17.054818137144498
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 17.19180601295413,
+        "old_passed": true,
+        "old_voxels": 18.19180601295413
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 21.489757516192665,
+        "old_passed": true,
+        "old_voxels": 22.739757516192665
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 25.787709019431198,
+        "old_passed": true,
+        "old_voxels": 27.287709019431198
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.27387119339562416,
+    "old_size": 0.28949619339562416,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.3642,
+        "mode": "network"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 10.954847735824966,
+        "old_passed": true,
+        "old_voxels": 11.579847735824966
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 16.432271603737448,
+        "old_passed": true,
+        "old_voxels": 17.369771603737448
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 17.527756377319946,
+        "old_passed": true,
+        "old_voxels": 18.527756377319946
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 21.909695471649933,
+        "old_passed": true,
+        "old_voxels": 23.159695471649933
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 26.29163456597992,
+        "old_passed": true,
+        "old_voxels": 27.79163456597992
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.27387119339562416,
+    "old_size": 0.28949619339562416,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.362466,
+        "mode": "network"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 10.954847735824966,
+        "old_passed": true,
+        "old_voxels": 11.579847735824966
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 16.432271603737448,
+        "old_passed": true,
+        "old_voxels": 17.369771603737448
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 17.527756377319946,
+        "old_passed": true,
+        "old_voxels": 18.527756377319946
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 21.909695471649933,
+        "old_passed": true,
+        "old_voxels": 23.159695471649933
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 26.29163456597992,
+        "old_passed": true,
+        "old_voxels": 27.79163456597992
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.2703827158557009,
+    "old_size": 0.2860077158557009,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.36,
+        "mode": "network"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 10.815308634228035,
+        "old_passed": true,
+        "old_voxels": 11.440308634228035
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 16.222962951342055,
+        "old_passed": true,
+        "old_voxels": 17.160462951342055
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 17.304493814764857,
+        "old_passed": true,
+        "old_voxels": 18.304493814764857
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 21.63061726845607,
+        "old_passed": true,
+        "old_voxels": 22.88061726845607
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 25.956740722147288,
+        "old_passed": true,
+        "old_voxels": 27.456740722147288
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.09223631620988826,
+    "old_size": 0.10786131620988826,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.225754,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.6894526483955303,
+        "old_passed": true,
+        "old_voxels": 4.31445264839553
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.5341789725932955,
+        "old_passed": true,
+        "old_voxels": 6.4716789725932955
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.9031242374328485,
+        "old_passed": true,
+        "old_voxels": 6.9031242374328485
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.378905296791061,
+        "old_passed": true,
+        "old_voxels": 8.62890529679106
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.854686356149273,
+        "old_passed": true,
+        "old_voxels": 10.354686356149273
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.06029529599282303,
+    "old_size": 0.07592029599282303,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "gyroid",
+      "params": {
+        "density": 0.215133,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": true,
+        "new_passed": false,
+        "new_voxels": 2.411811839712921,
+        "old_passed": true,
+        "old_voxels": 3.036811839712921
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.617717759569382,
+        "old_passed": true,
+        "old_voxels": 4.5552177595693815
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.858898943540674,
+        "old_passed": true,
+        "old_voxels": 4.858898943540674
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.823623679425842,
+        "old_passed": true,
+        "old_voxels": 6.073623679425842
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.788348415311011,
+        "old_passed": true,
+        "old_voxels": 7.288348415311011
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.09223631620988826,
+    "old_size": 0.10786131620988826,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.22,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.6894526483955303,
+        "old_passed": true,
+        "old_voxels": 4.31445264839553
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.5341789725932955,
+        "old_passed": true,
+        "old_voxels": 6.4716789725932955
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.9031242374328485,
+        "old_passed": true,
+        "old_voxels": 6.9031242374328485
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.378905296791061,
+        "old_passed": true,
+        "old_voxels": 8.62890529679106
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.854686356149273,
+        "old_passed": true,
+        "old_voxels": 10.354686356149273
+      }
+    }
+  },
+  {
+    "delta": -0.015625000000000007,
+    "n_grid": 128,
+    "new_size": 0.04852423867912483,
+    "old_size": 0.06414923867912484,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "diamond",
+      "params": {
+        "density": 0.207638,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 1.9409695471649933,
+        "old_passed": false,
+        "old_voxels": 2.5659695471649933
+      },
+      "60": {
+        "flipped": true,
+        "new_passed": false,
+        "new_voxels": 2.91145432074749,
+        "old_passed": true,
+        "old_voxels": 3.8489543207474903
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.105551275463989,
+        "old_passed": true,
+        "old_voxels": 4.10555127546399
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.8819390943299865,
+        "old_passed": true,
+        "old_voxels": 5.1319390943299865
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.6583269131959835,
+        "old_passed": true,
+        "old_voxels": 6.158326913195984
+      }
+    }
+  },
+  {
+    "delta": -0.015625000000000007,
+    "n_grid": 128,
+    "new_size": 0.04852423867912483,
+    "old_size": 0.06414923867912484,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "diamond",
+      "params": {
+        "density": 0.213436,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 1.9409695471649933,
+        "old_passed": false,
+        "old_voxels": 2.5659695471649933
+      },
+      "60": {
+        "flipped": true,
+        "new_passed": false,
+        "new_voxels": 2.91145432074749,
+        "old_passed": true,
+        "old_voxels": 3.8489543207474903
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.105551275463989,
+        "old_passed": true,
+        "old_voxels": 4.10555127546399
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.8819390943299865,
+        "old_passed": true,
+        "old_voxels": 5.1319390943299865
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.6583269131959835,
+        "old_passed": true,
+        "old_voxels": 6.158326913195984
+      }
+    }
+  },
+  {
+    "delta": -0.015624999999999993,
+    "n_grid": 128,
+    "new_size": 0.05065089666834283,
+    "old_size": 0.06627589666834283,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "gyroid",
+      "params": {
+        "density": 0.18561,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 2.0260358667337135,
+        "old_passed": false,
+        "old_voxels": 2.651035866733713
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.03905380010057,
+        "old_passed": true,
+        "old_voxels": 3.97655380010057
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.2416573867739413,
+        "old_passed": true,
+        "old_voxels": 4.241657386773941
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.052071733467427,
+        "old_passed": true,
+        "old_voxels": 5.302071733467426
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.862486080160912,
+        "old_passed": true,
+        "old_voxels": 6.362486080160911
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.0819462913521567,
+    "old_size": 0.0975712913521567,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.326546,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.277851654086268,
+        "old_passed": true,
+        "old_voxels": 3.902851654086268
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.916777481129402,
+        "old_passed": true,
+        "old_voxels": 5.854277481129402
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.244562646538029,
+        "old_passed": true,
+        "old_voxels": 6.244562646538029
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 6.555703308172536,
+        "old_passed": true,
+        "old_voxels": 7.805703308172536
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.866843969807043,
+        "old_passed": true,
+        "old_voxels": 9.366843969807043
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.2573525429449553,
+    "old_size": 0.2729775429449553,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.335583,
+        "mode": "network"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 10.294101717798211,
+        "old_passed": true,
+        "old_voxels": 10.919101717798211
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 15.441152576697318,
+        "old_passed": true,
+        "old_voxels": 16.378652576697316
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 16.47056274847714,
+        "old_passed": true,
+        "old_voxels": 17.47056274847714
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 20.588203435596423,
+        "old_passed": true,
+        "old_voxels": 21.838203435596423
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 24.70584412271571,
+        "old_passed": true,
+        "old_voxels": 26.20584412271571
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.24413305463432966,
+    "old_size": 0.25975805463432966,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.316558,
+        "mode": "network"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 9.765322185373186,
+        "old_passed": true,
+        "old_voxels": 10.390322185373186
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 14.64798327805978,
+        "old_passed": true,
+        "old_voxels": 15.58548327805978
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 15.624515496597098,
+        "old_passed": true,
+        "old_voxels": 16.6245154965971
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 19.530644370746373,
+        "old_passed": true,
+        "old_voxels": 20.780644370746373
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 23.436773244895647,
+        "old_passed": true,
+        "old_voxels": 24.936773244895647
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.10267293456039805,
+    "old_size": 0.11829793456039805,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.380292,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.106917382415922,
+        "old_passed": true,
+        "old_voxels": 4.731917382415922
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 6.160376073623883,
+        "old_passed": true,
+        "old_voxels": 7.097876073623883
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 6.5710678118654755,
+        "old_passed": true,
+        "old_voxels": 7.5710678118654755
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.213834764831844,
+        "old_passed": true,
+        "old_voxels": 9.463834764831844
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 9.856601717798213,
+        "old_passed": true,
+        "old_voxels": 11.356601717798213
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.2686219689524083,
+    "old_size": 0.2842469689524083,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.355413,
+        "mode": "network"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 10.744878758096332,
+        "old_passed": true,
+        "old_voxels": 11.369878758096332
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 16.117318137144498,
+        "old_passed": true,
+        "old_voxels": 17.054818137144498
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 17.19180601295413,
+        "old_passed": true,
+        "old_voxels": 18.19180601295413
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 21.489757516192665,
+        "old_passed": true,
+        "old_voxels": 22.739757516192665
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 25.787709019431198,
+        "old_passed": true,
+        "old_voxels": 27.287709019431198
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.09223631620988826,
+    "old_size": 0.10786131620988826,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.362466,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.6894526483955303,
+        "old_passed": true,
+        "old_voxels": 4.31445264839553
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.5341789725932955,
+        "old_passed": true,
+        "old_voxels": 6.4716789725932955
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.9031242374328485,
+        "old_passed": true,
+        "old_voxels": 6.9031242374328485
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.378905296791061,
+        "old_passed": true,
+        "old_voxels": 8.62890529679106
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.854686356149273,
+        "old_passed": true,
+        "old_voxels": 10.354686356149273
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.07185967989988726,
+    "old_size": 0.08748467989988726,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.186215,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": true,
+        "new_passed": false,
+        "new_voxels": 2.8743871959954905,
+        "old_passed": true,
+        "old_voxels": 3.4993871959954905
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.311580793993236,
+        "old_passed": true,
+        "old_voxels": 5.249080793993236
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.5990195135927845,
+        "old_passed": true,
+        "old_voxels": 5.5990195135927845
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.748774391990981,
+        "old_passed": true,
+        "old_voxels": 6.998774391990981
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 6.898529270389177,
+        "old_passed": true,
+        "old_voxels": 8.398529270389176
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.0703125,
+    "old_size": 0.0859375,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.18,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": true,
+        "new_passed": false,
+        "new_voxels": 2.8125,
+        "old_passed": true,
+        "old_voxels": 3.4375
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.21875,
+        "old_passed": true,
+        "old_voxels": 5.15625
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.5,
+        "old_passed": true,
+        "old_voxels": 5.5
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.625,
+        "old_passed": true,
+        "old_voxels": 6.875
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 6.75,
+        "old_passed": true,
+        "old_voxels": 8.25
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.12750396934131855,
+    "old_size": 0.14312896934131855,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.299185,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.100158773652742,
+        "old_passed": true,
+        "old_voxels": 5.725158773652742
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.650238160479113,
+        "old_passed": true,
+        "old_voxels": 8.587738160479113
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.160254037844387,
+        "old_passed": true,
+        "old_voxels": 9.160254037844387
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 10.200317547305485,
+        "old_passed": true,
+        "old_voxels": 11.450317547305485
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 12.24038105676658,
+        "old_passed": true,
+        "old_voxels": 13.74038105676658
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.07185967989988726,
+    "old_size": 0.08748467989988726,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "diamond",
+      "params": {
+        "density": 0.305441,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": true,
+        "new_passed": false,
+        "new_voxels": 2.8743871959954905,
+        "old_passed": true,
+        "old_voxels": 3.4993871959954905
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.311580793993236,
+        "old_passed": true,
+        "old_voxels": 5.249080793993236
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.5990195135927845,
+        "old_passed": true,
+        "old_voxels": 5.5990195135927845
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.748774391990981,
+        "old_passed": true,
+        "old_voxels": 6.998774391990981
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 6.898529270389177,
+        "old_passed": true,
+        "old_voxels": 8.398529270389176
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.22288786031614688,
+    "old_size": 0.23851286031614688,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.285786,
+        "mode": "network"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.915514412645875,
+        "old_passed": true,
+        "old_voxels": 9.540514412645875
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 13.373271618968813,
+        "old_passed": true,
+        "old_voxels": 14.310771618968813
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 14.2648230602334,
+        "old_passed": true,
+        "old_voxels": 15.2648230602334
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 17.83102882529175,
+        "old_passed": true,
+        "old_voxels": 19.08102882529175
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 21.397234590350102,
+        "old_passed": true,
+        "old_voxels": 22.897234590350102
+      }
+    }
+  },
+  {
+    "delta": -0.015624999999999993,
+    "n_grid": 128,
+    "new_size": 0.05065089666834283,
+    "old_size": 0.06627589666834283,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.14,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 2.0260358667337135,
+        "old_passed": false,
+        "old_voxels": 2.651035866733713
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.03905380010057,
+        "old_passed": true,
+        "old_voxels": 3.97655380010057
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.2416573867739413,
+        "old_passed": true,
+        "old_voxels": 4.241657386773941
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.052071733467427,
+        "old_passed": true,
+        "old_voxels": 5.302071733467426
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.862486080160912,
+        "old_passed": true,
+        "old_voxels": 6.362486080160911
+      }
+    }
+  },
+  {
+    "delta": -0.015624999999999993,
+    "n_grid": 128,
+    "new_size": 0.05065089666834283,
+    "old_size": 0.06627589666834283,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.139276,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 2.0260358667337135,
+        "old_passed": false,
+        "old_voxels": 2.651035866733713
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.03905380010057,
+        "old_passed": true,
+        "old_voxels": 3.97655380010057
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.2416573867739413,
+        "old_passed": true,
+        "old_voxels": 4.241657386773941
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.052071733467427,
+        "old_passed": true,
+        "old_voxels": 5.302071733467426
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.862486080160912,
+        "old_passed": true,
+        "old_voxels": 6.362486080160911
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.0819462913521567,
+    "old_size": 0.0975712913521567,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "gyroid",
+      "params": {
+        "density": 0.28,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.277851654086268,
+        "old_passed": true,
+        "old_voxels": 3.902851654086268
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.916777481129402,
+        "old_passed": true,
+        "old_voxels": 5.854277481129402
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.244562646538029,
+        "old_passed": true,
+        "old_voxels": 6.244562646538029
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 6.555703308172536,
+        "old_passed": true,
+        "old_voxels": 7.805703308172536
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.866843969807043,
+        "old_passed": true,
+        "old_voxels": 9.366843969807043
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.11816027731716483,
+    "old_size": 0.13378527731716483,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.276607,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.726411092686593,
+        "old_passed": true,
+        "old_voxels": 5.351411092686593
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.08961663902989,
+        "old_passed": true,
+        "old_voxels": 8.02711663902989
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.562257748298549,
+        "old_passed": true,
+        "old_voxels": 8.56225774829855
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 9.452822185373186,
+        "old_passed": true,
+        "old_voxels": 10.702822185373186
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 11.343386622447824,
+        "old_passed": true,
+        "old_voxels": 12.843386622447824
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.0777691496101822,
+    "old_size": 0.0933941496101822,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "diamond",
+      "params": {
+        "density": 0.316558,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.1107659844072884,
+        "old_passed": true,
+        "old_voxels": 3.7357659844072884
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.666148976610932,
+        "old_passed": true,
+        "old_voxels": 5.603648976610932
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.977225575051661,
+        "old_passed": true,
+        "old_voxels": 5.977225575051661
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 6.221531968814577,
+        "old_passed": true,
+        "old_voxels": 7.471531968814577
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.465838362577491,
+        "old_passed": true,
+        "old_voxels": 8.965838362577491
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.07337738160479113,
+    "old_size": 0.08900238160479113,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "diamond",
+      "params": {
+        "density": 0.312406,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": true,
+        "new_passed": false,
+        "new_voxels": 2.935095264191645,
+        "old_passed": true,
+        "old_voxels": 3.560095264191645
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.4026428962874675,
+        "old_passed": true,
+        "old_voxels": 5.3401428962874675
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 4.696152422706632,
+        "old_passed": true,
+        "old_voxels": 5.696152422706632
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.87019052838329,
+        "old_passed": true,
+        "old_voxels": 7.12019052838329
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.044228634059948,
+        "old_passed": true,
+        "old_voxels": 8.544228634059948
+      }
+    }
+  },
+  {
+    "delta": -0.015625,
+    "n_grid": 128,
+    "new_size": 0.09100867688026186,
+    "old_size": 0.10663367688026186,
+    "percolates": true,
+    "spec": {
+      "family": "tpms",
+      "kind": "gyroid",
+      "params": {
+        "density": 0.297885,
+        "mode": "sheet"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 3.6403470752104745,
+        "old_passed": true,
+        "old_voxels": 4.2653470752104745
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.460520612815712,
+        "old_passed": true,
+        "old_voxels": 6.398020612815712
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 5.824555320336759,
+        "old_passed": true,
+        "old_voxels": 6.824555320336759
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 7.280694150420949,
+        "old_passed": true,
+        "old_voxels": 8.530694150420949
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": true,
+        "new_voxels": 8.736832980505138,
+        "old_passed": true,
+        "old_voxels": 10.236832980505138
+      }
+    }
+  },
+  {
+    "delta": 0.0,
+    "n_grid": 128,
+    "new_size": 0.0,
+    "old_size": 0.0,
+    "percolates": false,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.1,
+        "mode": "network"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 0.0,
+        "old_passed": false,
+        "old_voxels": 0.0
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 0.0,
+        "old_passed": false,
+        "old_voxels": 0.0
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 0.0,
+        "old_passed": false,
+        "old_voxels": 0.0
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 0.0,
+        "old_passed": false,
+        "old_voxels": 0.0
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 0.0,
+        "old_passed": false,
+        "old_voxels": 0.0
+      }
+    }
+  },
+  {
+    "delta": 0.0,
+    "n_grid": 128,
+    "new_size": 0.0,
+    "old_size": 0.0,
+    "percolates": false,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.08,
+        "mode": "network"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 0.0,
+        "old_passed": false,
+        "old_voxels": 0.0
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 0.0,
+        "old_passed": false,
+        "old_voxels": 0.0
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 0.0,
+        "old_passed": false,
+        "old_voxels": 0.0
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 0.0,
+        "old_passed": false,
+        "old_voxels": 0.0
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 0.0,
+        "old_passed": false,
+        "old_voxels": 0.0
+      }
+    }
+  },
+  {
+    "delta": 0.0,
+    "n_grid": 128,
+    "new_size": 0.0,
+    "old_size": 0.0,
+    "percolates": false,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.06,
+        "mode": "network"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 0.0,
+        "old_passed": false,
+        "old_voxels": 0.0
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 0.0,
+        "old_passed": false,
+        "old_voxels": 0.0
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 0.0,
+        "old_passed": false,
+        "old_voxels": 0.0
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 0.0,
+        "old_passed": false,
+        "old_voxels": 0.0
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 0.0,
+        "old_passed": false,
+        "old_voxels": 0.0
+      }
+    }
+  },
+  {
+    "delta": 0.0,
+    "n_grid": 128,
+    "new_size": 0.0,
+    "old_size": 0.0,
+    "percolates": false,
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.12,
+        "mode": "network"
+      }
+    },
+    "voxels_by_n": {
+      "40": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 0.0,
+        "old_passed": false,
+        "old_voxels": 0.0
+      },
+      "60": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 0.0,
+        "old_passed": false,
+        "old_voxels": 0.0
+      },
+      "64": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 0.0,
+        "old_passed": false,
+        "old_voxels": 0.0
+      },
+      "80": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 0.0,
+        "old_passed": false,
+        "old_voxels": 0.0
+      },
+      "96": {
+        "flipped": false,
+        "new_passed": false,
+        "new_voxels": 0.0,
+        "old_passed": false,
+        "old_voxels": 0.0
+      }
+    }
+  }
+]

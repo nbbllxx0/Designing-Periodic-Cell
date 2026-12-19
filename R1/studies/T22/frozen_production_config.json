@@ -1,0 +1,297 @@
+{
+  "schema_version": "1.0",
+  "task_id": "T22",
+  "freeze_status": "LOCKED_FOR_T08_AND_T12",
+  "path_mode": "FULL_PATH_QUALIFIED_WITH_EXPLICIT_SCOPE_NARROWINGS",
+  "executable_identity": {
+    "frozen_code_root": "tasks/T22/frozen_code",
+    "checker_hash": "1eec0718a004752a",
+    "checker_hash_sha256": "1eec0718a004752ab26070f4e537ad9c309f65c2abe5d4340289cd3fa31b554e",
+    "checker_files": [
+      "__init__.py",
+      "_runtime.py",
+      "bloch.py",
+      "certify.py",
+      "edge_projection.py",
+      "fem.py",
+      "geometry.py",
+      "homog.py",
+      "pardiso.py",
+      "progress.py",
+      "units.py"
+    ],
+    "code_tree_sha256": "e785b9e3b3fc197a815c668fe8470a52d227fc7b0970ce7b59616b200265084c",
+    "manifest_path": "tasks/T22/frozen_code_manifest.json",
+    "baseline_v020_checker_hash": "f99ce2b2f65d7630",
+    "changes_from_v020_summary": [
+      "amm/geometry.py: fixed halfway-interface periodic EDT sign in _bottleneck (+0.5 -> -0.5; -0.015625a on 128^3 grid)",
+      "amm/edge_projection.py (new, in CHECKER_FILES closure): central feature-resolution prerequisite and edge-status projection",
+      "amm/certify.py, amm/tools.py: integrated central projection on live certification, rescoring, and tool contract",
+      "app/{backend,mockdata,outcomes,server}.py and web/src/{components/BandDiagram.tsx,components/EvidencePanel.tsx,types.ts} (+ web/vite.config.ts cacheDir and rebuilt web/dist): enforced identical projection across HTTP, SSE, legacy/current exports, release gate, and browser UI",
+      "tests/{conftest.py,test_v3_rules.py,test_bottleneck_fix.py,test_edge_projection_fullstack.py}: added and updated automated regression tests covering bottleneck and full-stack projection"
+    ],
+    "silent_changes_permitted": false
+  },
+  "feature_rule": {
+    "FEATURE_MIN_VOXELS": 3.0,
+    "applied_at_resolution": "finest resolution of the block (max(used_rung) for static; max(res_bloch + edge_res) = 40 for default Bloch)",
+    "family_definitions": {
+      "resonator": "parameter w (bar/ligament width)",
+      "struts": "parameter 2r (strut diameter)",
+      "tpms": "load-path bottleneck on 128^3 grid using corrected halfway-interface periodic EDT 2*(r_perc - 0.5)/n"
+    },
+    "prerequisite_semantics": {
+      "required_for_public_guarded_endpoints": true,
+      "required_for_guarded_margins": true,
+      "required_for_certification": true,
+      "required_for_fit_based_refutation": true,
+      "preserves_independent_bound_refutations": true,
+      "preserves_independent_geometry_refutations": [
+        "invalid_geometry",
+        "empty geometry"
+      ],
+      "static_ladder_behavior": "skip rung while a finer rung remains; withhold on final rung",
+      "bloch_behavior": "set safe_interval=[None, None], margins=None, edge_status='unresolved', explicit edge_reason, verdict='undetermined'"
+    }
+  },
+  "k_sets": {
+    "bloch_counted_set": {
+      "name": "K37",
+      "SC_PATH": [
+        "G",
+        "X",
+        "M",
+        "G",
+        "R",
+        "X"
+      ],
+      "n_path": 4,
+      "n_path_points": 21,
+      "n_interior": 10,
+      "interior_seed": 0,
+      "adversarial_n": 10,
+      "adversarial_n_interior": 200,
+      "adversarial_top_per_edge": 3,
+      "adversarial_rounds": 6,
+      "adversarial_seed": 11,
+      "n_adversarial_points": 6,
+      "total_sampled_k": 37
+    },
+    "bloch_edge_screening_and_reuse": {
+      "start_vertices_first_counted_mesh": [
+        "G",
+        "X",
+        "M",
+        "R"
+      ],
+      "screening_relative_probe": 1e-06,
+      "kept_k_per_edge_for_edge_res_and_phases": 2,
+      "known_caveats_documented_in_scope": [
+        "T02 reused-k phase_edges caveat: evaluating only the phase-0 top-2 kept k at off-phase grids can miss an in-wedge extremizer switch (observed +9.97e-4 X->R on cb_06875_n30 at phase=0.25).",
+        "T20 flat-band competing-k caveat: 1e-6 relative screening probe can omit near-degenerate competing k on ultra-flat bands (observed on thin-bar band 7 along Gamma-X)."
+      ]
+    }
+  },
+  "phases": {
+    "static_extra_phases": [
+      0.125,
+      0.25,
+      0.375,
+      0.5
+    ],
+    "static_full_phase_set": [
+      0.0,
+      0.125,
+      0.25,
+      0.375,
+      0.5
+    ],
+    "static_phase_application": "every resolution of the active rung",
+    "bloch_extra_phases": [
+      0.25,
+      0.5
+    ],
+    "bloch_full_phase_set": [
+      0.0,
+      0.25,
+      0.5
+    ],
+    "bloch_phase_application": "finest counted resolution (default n=30) at kept edge k"
+  },
+  "rungs": {
+    "static_ladder": [
+      [
+        32,
+        48,
+        64
+      ],
+      [
+        48,
+        64,
+        80
+      ],
+      [
+        64,
+        80,
+        96
+      ]
+    ],
+    "bloch_counted_resolutions": [
+      20,
+      30
+    ],
+    "bloch_edge_only_resolutions": [
+      40
+    ],
+    "bloch_finest_resolution": 40,
+    "bloch_density_spread_max": 0.01,
+    "as_built_robustness_flag": {
+      "required_for_release": false,
+      "offset": 0.01,
+      "n_static": "min(used_static_rung)",
+      "n_bloch": "min(res_bloch) = 20",
+      "n_path": 2,
+      "n_interior": 4
+    }
+  },
+  "caps_and_guard_rules": {
+    "static": {
+      "STATIC_SAFETY": 2.0,
+      "STATIC_P_MAX": 1.0,
+      "P_MIN": 0.25,
+      "order_search_upper_bound": 8.0,
+      "tol_static": 0.05,
+      "flat": 0.001,
+      "FCM_ALPHA": 1e-08,
+      "STATIC_QUANTITIES": [
+        "density",
+        "E100",
+        "G",
+        "bulk",
+        "nu100"
+      ],
+      "FROM_ABOVE": [
+        "E100",
+        "G",
+        "bulk"
+      ],
+      "numerics_gates": {
+        "max_residual_max": 1e-10,
+        "asymmetry_max": 1e-10,
+        "min_eig_gt": 1e-08,
+        "factor_perturbed_eq": 0,
+        "removed_fraction_max": 0.01,
+        "percolates_all_3_axes": true
+      },
+      "non_adopted_development_alternatives": [
+        "p_max=1.5",
+        "feature_min_voxels=4",
+        "3ph",
+        "1ph",
+        "safety in {1, 1.25, 3}"
+      ]
+    },
+    "bloch_gap": {
+      "CONVERGENCE_SAFETY": 2.0,
+      "P_MAX": 2.0,
+      "P_MIN": 0.25,
+      "order_search_upper_bound": 8.0,
+      "raw_step_gate_removed": true,
+      "drift_toward_claim_fail_closed": true,
+      "phase_noise_admission_rule": "P > 0 and |d12| <= safety*P and |d23| <= safety*P and NOT drift_toward_claim",
+      "zero_tol_f": 0.001,
+      "gamma_rigid_mode_count_required": 3,
+      "require_zero_odd_and_zero_perturbed_pivots": true,
+      "element_formulation": "hex8i with finite-cell partial voxels (subvoxel integration)",
+      "non_adopted_development_alternatives": [
+        "P_MAX=1.0 (evaluated in T06: 0 soundness gain on development sets, +1.02x2u exact-FE min margin, -1/10 benchmark and -6/35 witness gap certs; does not rescue under-resolved features without mv>=3)",
+        "5ph_{0,0.125,0.25,0.375,0.5} (0 verdict/grade changes across 137 parametric rows vs 3ph)",
+        "feature_min_voxels=2 (unsound exact-FE thin-bar edge at every safety factor)",
+        "feature_min_voxels=4 (0 soundness gain, blocks verified finer 316L)",
+        "1ph_{0} and safety in {1.0, 1.25, 3.0} (ruled out by T06)"
+      ]
+    }
+  },
+  "output_projection": {
+    "module": "amm/edge_projection.py",
+    "in_checker_hash_closure": true,
+    "edge_status_values": [
+      "resolved",
+      "empty",
+      "partial",
+      "unresolved"
+    ],
+    "feature_failed_contract": {
+      "safe_interval": [
+        null,
+        null
+      ],
+      "margins": null,
+      "edge_status": "unresolved",
+      "edge_reason_required": true,
+      "verdict_on_fit_based_pass_or_refute": "undetermined"
+    },
+    "crossed_guard_contract": {
+      "condition": "safe_lo >= safe_hi on feature-resolved block",
+      "safe_interval": [
+        null,
+        null
+      ],
+      "margins": null,
+      "edge_status": "empty"
+    },
+    "raw_diagnostics_preserved": [
+      "convergence.edges",
+      "convergence.phase_edges",
+      "convergence.edge_search",
+      "adversarial.search_edges"
+    ],
+    "historical_files_on_disk_immutable": true,
+    "enforced_surfaces": [
+      "Python API (certify.bloch_block, certify.certify, certify.rescore_bloch, certify.rescore_certificate)",
+      "Python Session tool contract (amm.tools.Session certify/export)",
+      "CLI (amm.cli)",
+      "MCP server (amm.mcp_server)",
+      "HTTP REST endpoints (/api/details, /api/session, POST /api/tools/get_session, /api/session/record/{seq}, /api/jobs, /api/jobs/{id}, release gate)",
+      "SSE event stream (/api/events record and certify/export job events)",
+      "Exports (preview zip, legacy preview-export report.json + embedded evidence cards, session export zip, /api/session-files/.../report.json with self-consistent size/checksum)",
+      "Browser UI (BandDiagram.tsx, EvidencePanel.tsx, built web/dist bundle)"
+    ]
+  },
+  "stated_scope_and_downstream_handoff": {
+    "prospective_validation_T08": {
+      "unlocked": true,
+      "scope": "12 new cube-and-bar cells straddling the frozen 3-voxel feature boundary (gap rules only; static changes remain development evidence)",
+      "required_executable": "tasks/T22/frozen_code (checker_hash 1eec0718a004752a)",
+      "required_reference_contract": "tasks/T21/t08_frozen_reference_thresholds.json",
+      "required_reference_contract_sha256": "7de903a55a4116e878a2b0d83d4109b701302aed9073e0ca8a8e6130da2bd0c9",
+      "must_include_adjudicable_above_threshold_false_challenge_hitting_edge_rule": true,
+      "keep_conforming_m4_upper_bound_check_separate_from_continuum_extrapolation": true,
+      "no_population_error_rate_claim": true,
+      "no_retuning_on_prospective_cells": true
+    },
+    "packaging_and_replay_T12": {
+      "unlocked": true,
+      "historical_v020_checker_hash": "f99ce2b2f65d7630",
+      "frozen_revision_checker_hash": "1eec0718a004752a",
+      "mandatory_distinctions": [
+        "Distinguish historical v0.2.0 archived-wheel/earlier-build results from frozen revision candidate (1eec0718a004752a) wheel and matching browser checkout results.",
+        "Do not overwrite immutable historical CSVs or historical replay counts; restore omitted probe strata (1/3 additional probes exact, 0/5 older probes exact without recorded numeric/decision changes alongside 170/170 main sessions)."
+      ]
+    },
+    "explicit_scope_limitations": [
+      "Discrete wave-vector sampling (K37 and nested wedge grids) never proves continuous Brillouin-zone band-gap closure.",
+      "tpms_schwarzp at n=20 is strictly unqualified/inconclusive in T02 due to perturbed pivots on its zero-slack lower guard; unconditional 4-case n=20 qualification and lower-guard buffer claims on that cell are withdrawn.",
+      "Single-cell n=30 quarter-phase outside-wedge confirmation (cb_06875_n30) is not a general symmetry-invariance theorem across all geometries.",
+      "Historical S=20 dense-scan tally excludes mismatched rounded row thin_sl_c0.357_w0.109_nu0.3 (11 matched rows, 19,481 k-points).",
+      "TPMS -0.5 bottleneck correction is exact for the discrete 128^3 periodic EDT estimator, not a conservatism proof on continuous curved surfaces.",
+      "Feature-resolution endpoint suppression is a reporting/gating fix, not independent validation of resolved-edge accuracy.",
+      "T06 sensitivity sweeps are development evidence only, not prospective validation.",
+      "Unmatched voxel-vs-Q2 raw excess on the historical thin-bar case remains explicitly unresolved rather than forced onto a single mechanism; 10 n=60 thin-bar voxel meshes are scoped to fixed_k_only.",
+      "Historical Table 2 numbers, the literal weak Q1 identity grade, and T20's unresolved competing-k classification on the two flat-band thin-bar checker upper edges remain preserved intact.",
+      "Unexecuted curved-geometry tasks (T17/T18/T19) are explicitly recorded as unavailable and never assumed passed."
+    ]
+  },
+  "config_identity_sha256": "89159c375c33779771a27f589eda9a024ddf7e0be32c5a2b2d381335115dbcf6",
+  "config_identity_short16": "89159c375c337797"
+}

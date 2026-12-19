@@ -1,0 +1,88 @@
+{
+  "passed": true,
+  "resolved_control": {
+    "passed": true,
+    "spec": {
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.6875,
+        "w": 0.2229
+      }
+    },
+    "gap": {
+      "f_lo": 0.49172850147591773,
+      "f_hi": 0.6476513838281936
+    },
+    "checker_hash": "1eec0718a004752a",
+    "verdict": "certified",
+    "feature": {
+      "size": 0.2229,
+      "method": "parameter w (bar width)",
+      "n": 40,
+      "voxels": 8.916,
+      "min_voxels": 3.0,
+      "passed": true
+    },
+    "edge_status": "resolved",
+    "safe_interval": [
+      0.34868834051520625,
+      0.6830589896687653
+    ],
+    "archived_safe_interval": [
+      0.34868834051520625,
+      0.6830589896687653
+    ],
+    "safe_interval_max_abs_diff_vs_archive": 0.0,
+    "n_k": 37
+  },
+  "feature_failed_thin_bar": {
+    "passed": true,
+    "spec": {
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.6191,
+        "w": 0.0657
+      }
+    },
+    "gap": {
+      "f_lo": 0.29166620817943234,
+      "f_hi": 0.6023515645538411
+    },
+    "checker_hash": "1eec0718a004752a",
+    "verdict": "undetermined",
+    "feature": {
+      "size": 0.0657,
+      "method": "parameter w (bar width)",
+      "n": 40,
+      "voxels": 2.6279999999999997,
+      "min_voxels": 3.0,
+      "passed": false
+    },
+    "edge_status": "unresolved",
+    "safe_interval": [
+      null,
+      null
+    ],
+    "margins": null,
+    "edge_reason": "load-path feature 0.0657 a spans 2.63 voxels at n = 40 (< 3): raise the resolution",
+    "raw_diagnostic_edges": {
+      "20": [
+        0.11422454117667763,
+        0.7414620835860611
+      ],
+      "30": [
+        0.10747283515443445,
+        0.6442590035420985
+      ],
+      "40": [
+        0.10758136534193087,
+        0.6365661246780263
+      ]
+    },
+    "raw_diagnostic_max_abs_diff_vs_archive": 0.0,
+    "historical_leaked_0606894_suppressed": true,
+    "n_k": 37
+  }
+}

@@ -1,0 +1,488 @@
+{
+  "schema_version": "1.0",
+  "exported_by": "T21",
+  "target_consumer": "T08_prospective_cube_and_bar_validation_12_cells",
+  "binding_rule": "A prospective cube-and-bar Q2 reference qualifies if and only if ALL FIVE gates (Q-Mesh, Q-Solver, Q-Domain, Q-Fit, Q-Margin) pass simultaneously on BOTH gap edges. Neither nominal mesh refinement nor fallback/non-monotone extrapolation alone may qualify a reference.",
+  "gate_1_Q_Mesh": {
+    "element_family": "conforming_Q2_hex27",
+    "quadrature_intorder": 5,
+    "mesh_generator": "canonical_breakpoint_aligned_self_similar_cube_bars",
+    "ladder_m_bar": [
+      2,
+      3,
+      4
+    ],
+    "synchronized_segment_counts": {
+      "m_bar": [
+        2,
+        3,
+        4
+      ],
+      "m_stub": [
+        4,
+        6,
+        8
+      ],
+      "m_wing": [
+        2,
+        3,
+        4
+      ],
+      "m_core_per_axis": [
+        6,
+        9,
+        12
+      ]
+    },
+    "expected_spacing_ratios": {
+      "r_23": 1.5,
+      "r_34": 1.3333333333333333,
+      "max_ratio_abs_err": 1e-12
+    },
+    "quality_invariants": {
+      "breakpoint_alignment_max_err": 0.0,
+      "volume_abs_err_max": 1e-14,
+      "orthogonality_min_deg": 90.0,
+      "skewness_max": 0.0,
+      "scaled_jacobian_min": 1.0
+    },
+    "refinement_adequacy_rule": "strictly_increasing_all_segments_required",
+    "failure_status": "disqualified_refinement_inadequate"
+  },
+  "gate_2_Q_Solver": {
+    "eigensolver": "block_krylov_tight",
+    "linear_algebra_formulation": "complex_2N_Hermitian_unconditional",
+    "direct_factorization": "MKL_PARDISO_tight_pivoting",
+    "piv_eps_indefinite": 13,
+    "piv_eps_mass_spd": 14,
+    "max_iterative_refinement": 2,
+    "real_symmetric_N_fastpath": {
+      "permitted": false,
+      "status": "disabled_stage0_literal_gate_unmet",
+      "frozen_stage0_criterion": "max_abs_dlam <= 1e-13 (unscaled in lambda), identical inertia (odd==0, n_perturbed==0)",
+      "t21_stage0_literal_pass_count": "3/6",
+      "t21_stage0_diagnostic_max_abs_dlam": 2.389199948993337e-13,
+      "t21_stage0_diagnostic_max_rel_dlam": 4.843328836428953e-14,
+      "t21_stage0_diagnostic_max_df_nonrigid": 5.126107871511465e-14,
+      "t21_stage0_diagnostic_max_dlam_over_cert_radius": 0.021169591778273857,
+      "t21_stage0_diagnostic_all_brackets_overlap": true,
+      "t21_stage0_diagnostic_inertia_identical": true,
+      "governing_t08_requirement": "T08 must use the canonical T15-qualified complex-2N Hermitian formulation (PardisoHermitian2NTight + PardisoHermitian2NSPD) unconditionally at all wave vectors, including real symmetry vertices k in {0, pi}^3. The optional real-symmetric N x N fast path did not meet the frozen unscaled 1e-13 lambda gate in T21 Stage 0 (3/6 passed; exceeded up to 2.389e-13 on lam ~ 5-6 float64 cancellation-limited triplets) and was therefore disabled rather than relaxed post-hoc."
+    },
+    "hermitian_raw_max_rel_err_tol": 1e-14,
+    "mass_spd_requirement": {
+      "n_neg": 0,
+      "n_pos": "N",
+      "odd": 0,
+      "n_perturbed": 0
+    },
+    "stiffness_spectrum_requirement": {
+      "at_Gamma": {
+        "sigma_neg": -0.01,
+        "expected_n_neg_at_sigma_neg": 0,
+        "n_rigid_modes": 3,
+        "max_rigid_abs_lambda": 1e-11,
+        "expected_n_neg_above_rigid": 3
+      },
+      "away_from_Gamma": {
+        "sigma_zero": 0.0,
+        "expected_n_neg_at_zero": 0
+      },
+      "odd": 0,
+      "n_perturbed": 0
+    },
+    "residual_acceptance_rule": {
+      "meaningful_regime_condition": "float64_cancel_scale < 1e-11",
+      "meaningful_rel_res_K_target": 1e-12,
+      "meaningful_rel_res_K_max": 1e-11,
+      "meaningful_backward_err_max": 1e-14,
+      "cancel_limited_backward_err_max": 1e-14,
+      "cancel_limited_comp_backward_err_max": 5e-15
+    },
+    "indexed_bracketing": {
+      "method": "two_sided_Sylvester_inertia_plus_block_Minv_norm_radius_with_Cholesky_backsolve_bound",
+      "auto_close_top_cluster": true,
+      "cluster_rel_gap_tol": 0.0001,
+      "cluster_abs_gap_tol": 1e-09,
+      "require_strict_containment": true,
+      "require_positive_lower_bound_on_gap_bounding_modes": true,
+      "require_zero_odd_and_zero_perturbed_pivots": true
+    }
+  },
+  "gate_3_Q_Domain": {
+    "predetermined_S_dense_construction": "dedup_1e-6(kpath(8) union ibz_interior(40, seed=20261211) union K_amm_37(cell) union K_dfx(cell) union S_carried(cell))",
+    "predetermined_S_dense_spec": {
+      "plan_reference": "ANALYSIS_PLAN.md:77",
+      "reference_implementation": "tasks/T03/run_q2_references.py",
+      "dedup_tol_rad": 1e-06,
+      "dedup_metric": "euclidean_norm_in_rad_per_a_preserving_first_occurrence",
+      "kpath": {
+        "npts_per_leg": 8,
+        "endpoint_per_leg": false,
+        "include_terminal_point": true,
+        "sc_points_over_pi": {
+          "G": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "X": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "M": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "R": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "path_legs": [
+          "G",
+          "X",
+          "M",
+          "G",
+          "R",
+          "X"
+        ],
+        "n_raw_points": 41,
+        "n_unique_points": 39
+      },
+      "ibz_interior": {
+        "n_points": 40,
+        "seed": 20261211,
+        "rng_api": "numpy.random.default_rng(20261211)",
+        "bit_generator": "PCG64",
+        "formula": "np.sort(rng.uniform(0.0, np.pi, size=(40, 3)), axis=1)[:, ::-1]",
+        "ibz_convention": "pi >= kx >= ky >= kz >= 0 (rad/a)",
+        "points_over_pi": [
+          [
+            0.8571958138915423,
+            0.3053360872710088,
+            0.2779205476311335
+          ],
+          [
+            0.8747976494348049,
+            0.5062753644522179,
+            0.05313832831492449
+          ],
+          [
+            0.8970302870537747,
+            0.12367620953960523,
+            0.09370189624265834
+          ],
+          [
+            0.9248888511583275,
+            0.6444459621971405,
+            0.01502453573930096
+          ],
+          [
+            0.9374582531507497,
+            0.4131159622521491,
+            0.34568596472393565
+          ],
+          [
+            0.8094449152593357,
+            0.7368769919246242,
+            0.587778328913255
+          ],
+          [
+            0.7311522662841997,
+            0.4801046060116426,
+            0.23300072718780473
+          ],
+          [
+            0.42646928976700615,
+            0.14695029678540972,
+            0.054603675311423405
+          ],
+          [
+            0.8238303677431208,
+            0.5819870050166417,
+            0.5549208782058964
+          ],
+          [
+            0.9094274334701274,
+            0.805780160674845,
+            0.3580327672629534
+          ],
+          [
+            0.6359230353795489,
+            0.4339635249612496,
+            0.18659328595927105
+          ],
+          [
+            0.837929838829751,
+            0.4171000509447634,
+            0.02655171340485662
+          ],
+          [
+            0.7470306303490704,
+            0.29264893592463437,
+            0.062005149697187956
+          ],
+          [
+            0.8159047855472187,
+            0.7705464067123031,
+            0.2767869594687219
+          ],
+          [
+            0.4963929106515891,
+            0.4356723479351511,
+            0.006778711721782127
+          ],
+          [
+            0.4363482241607922,
+            0.25402874067280834,
+            0.1375969223208885
+          ],
+          [
+            0.9713943560415431,
+            0.5753482964256019,
+            0.5680453778370711
+          ],
+          [
+            0.7598178284677617,
+            0.5282683722369972,
+            0.3240117956741036
+          ],
+          [
+            0.9614888674140141,
+            0.21725537199236647,
+            0.20452418357441304
+          ],
+          [
+            0.8586742824671162,
+            0.7763096039203016,
+            0.6930734238866777
+          ],
+          [
+            0.74559694459602,
+            0.5877415816438902,
+            0.5509435898377659
+          ],
+          [
+            0.7888269315225002,
+            0.33623691114326515,
+            0.05795351455068699
+          ],
+          [
+            0.9904186380055344,
+            0.9754555816524407,
+            0.3208729781728591
+          ],
+          [
+            0.5103139730500759,
+            0.39882441394816914,
+            0.2233680316383223
+          ],
+          [
+            0.8455019643491813,
+            0.2941620110484898,
+            0.28244624091213133
+          ],
+          [
+            0.8318089111690866,
+            0.4304357878661092,
+            0.11081320566958887
+          ],
+          [
+            0.9606876168089146,
+            0.8272793965041665,
+            0.47953471704317235
+          ],
+          [
+            0.8916905910830698,
+            0.273769720626309,
+            0.2506943791621966
+          ],
+          [
+            0.13590650239139146,
+            0.08786843890484453,
+            0.0533621994736293
+          ],
+          [
+            0.510349531758509,
+            0.5017544032797229,
+            0.08573795919983085
+          ],
+          [
+            0.4730721105737786,
+            0.3973374216367197,
+            0.12287346342569226
+          ],
+          [
+            0.9674080644192797,
+            0.6126679106360696,
+            0.1404822078667367
+          ],
+          [
+            0.8704686839196141,
+            0.6117691316501409,
+            0.5306699191152805
+          ],
+          [
+            0.5748402407126738,
+            0.5485388368502704,
+            0.0964685347128149
+          ],
+          [
+            0.7795638200142695,
+            0.27257295471692544,
+            0.11016485037705726
+          ],
+          [
+            0.9886653463071101,
+            0.9100407093477421,
+            0.6679844944609996
+          ],
+          [
+            0.19038886321005388,
+            0.13069145664627302,
+            0.02524253963141998
+          ],
+          [
+            0.8025756923908057,
+            0.2205500874818163,
+            0.21940941975823203
+          ],
+          [
+            0.9932716226055692,
+            0.8012330127760015,
+            0.23398710095896336
+          ],
+          [
+            0.9998546842206532,
+            0.3699030475269314,
+            0.22792046339722294
+          ]
+        ]
+      },
+      "K_amm_37": {
+        "description": "The cell's 37-point AMM checker wave-vector set (path + interior + adversarial).",
+        "required": true
+      },
+      "K_dfx": {
+        "description": "Archived historical DOLFINx search wave-vector set (results/verification/dolfinx/raw/<case>/ks_dfx.json) included whenever an archived historical DOLFINx record exists for the cell (e.g., T03/T21 Stratum P1). For novel prospective cells without prior DOLFINx archives (such as T08's 12 new prospective cube-and-bar cells), K_dfx(cell) is the empty set [].",
+        "empty_when_no_archived_dolfinx": true
+      },
+      "S_carried": {
+        "description": "The cell's carried competitor wave-vector set: always includes the four simple-cubic symmetry vertices {Gamma, X, M, R} plus top distinct m_bar=2 search competitors and any archived ks_edge/ks_sub points when present.",
+        "required": true
+      }
+    },
+    "all_3_levels_mandatory": true,
+    "screening_proximity_margin_formula": "Delta_screen = max(1e-5 * f_star, 0.005 * M_eff)",
+    "exclusion_criterion": {
+      "lower_edge": "n_neg(sigma(e_lo_cur^- - Delta_screen)) == below_band with odd==0 and n_perturbed==0",
+      "upper_edge": "n_neg(sigma(e_hi_cur^+ + Delta_screen)) == below_band with odd==0 and n_perturbed==0"
+    },
+    "promotion_and_back_evaluation_rule": "Every unexcluded k at any level m_bar in {2,3,4} is immediately promoted to full certified solve and back-evaluated across all three levels m_bar in {2,3,4}.",
+    "incomplete_screening_rule": "Any unscreened, resource-gated, or pivot-perturbed k sets competing_k_resolved=False and blocks qualification."
+  },
+  "gate_4_Q_Fit": {
+    "raw_step_gate_removed": true,
+    "p_min": 0.5,
+    "p_cap": 4.0,
+    "p_max_solve": 12.0,
+    "u_floor_rel": 0.0001,
+    "admissible_classes": [
+      "admissible_order",
+      "admissible_order_capped"
+    ],
+    "disqualified_classes": [
+      "inadmissible_monotone_slow_order",
+      "inadmissible_monotone_no_positive_order",
+      "nonmonotone",
+      "degenerate_zero_step",
+      "exact_plateau",
+      "invalid_h"
+    ],
+    "fallback_extrapolation_permitted_for_qualification": false,
+    "dual_spacing_metrics_required": [
+      "h_geom",
+      "h_dof"
+    ],
+    "require_8_corner_fit_branch_invariance_both_metrics_both_edges": true,
+    "require_h_geom_vs_h_dof_grade_agreement": true
+  },
+  "gate_5_Q_Margin": {
+    "effective_denominator": "Edge decisions: M_eff_grade = min(M_grade, u_ref) when finite guarded endpoint exists, else u_ref. Claim decisions: M_eff_claim = min(M_claim, u_ref_lo, u_ref_hi). Standalone reference fit: M_eff_ref = u_ref.",
+    "edge_effective_denominator": "M_eff_grade = min(M_grade, u_ref) when finite guarded endpoint exists; M_eff_grade = u_ref when no_safe_edge or standalone reference",
+    "claim_effective_denominator": "M_eff_claim = min(M_claim, u_ref_lo, u_ref_hi)",
+    "edge_margin_formulas": {
+      "lower_edge": {
+        "sound": "M_grade = s_lo - (ext_lo + 2*u_lo)",
+        "marginal": "M_grade = min((ext_lo + 2*u_lo) - s_lo, s_lo - (ext_lo - 2*u_lo))",
+        "unsound": "M_grade = (ext_lo - 2*u_lo) - s_lo"
+      },
+      "upper_edge": {
+        "sound": "M_grade = (ext_hi - 2*u_hi) - s_hi",
+        "marginal": "M_grade = min(s_hi - (ext_hi - 2*u_hi), (ext_hi + 2*u_hi) - s_hi)",
+        "unsound": "M_grade = s_hi - (ext_hi + 2*u_hi)"
+      }
+    },
+    "claim_margin_formulas": {
+      "true": "M_claim = min(f_lo_claim - (ext_lo + 2*u_lo), (ext_hi - 2*u_hi) - f_hi_claim)",
+      "false": "M_claim = max(d_lo_out if f_lo_claim < ext_lo - 2*u_lo else -inf, d_hi_out if f_hi_claim > ext_hi + 2*u_hi else -inf), where d_lo_out = (ext_lo - 2*u_lo) - f_lo_claim and d_hi_out = f_hi_claim - (ext_hi + 2*u_hi)",
+      "indeterminate": "M_claim = min(max((ext_lo + 2*u_lo) - f_lo_claim, f_hi_claim - (ext_hi - 2*u_hi)), min(f_lo_claim - (ext_lo - 2*u_lo), (ext_hi + 2*u_hi) - f_hi_claim))"
+    },
+    "discrimination_threshold": "tau = 0.10 * M_eff (applied independently to M_eff_ref, M_eff_grade, and M_eff_claim; all propagated solver uncertainty half-widths and applicable combined shifts must satisfy <= tau)",
+    "corner_propagation_requirements": {
+      "reference_fit_corners": 8,
+      "claim_truth_and_margin_corners": 64,
+      "joint_edge_grade_corners_with_certified_checker": 256,
+      "edge_grade_corners_fixed_or_withheld_checker": 8
+    },
+    "max_propagated_solver_uncertainty_ratio": 1.0,
+    "require_unanimous_verdicts_across_all_certified_corners": true,
+    "require_unanimous_claim_truths_across_64_corners": true,
+    "observed_worst_edge_ratio_across_T21_qualified_P1_references": 3.975651453874539e-06,
+    "observed_worst_claim_ratio_across_T21_qualified_P1_references": 1.2554877073258119e-05,
+    "observed_worst_ratio_across_T21_qualified_P1_references": 1.2554877073258119e-05
+  },
+  "grading_and_separation_contract": {
+    "separate_conforming_upper_bound_from_continuum_extrapolation": true,
+    "conforming_m4_upper_bound_checks": {
+      "lower_edge": "sound_at_sampled_k iff s_lo >= m4_lo_hi_cert (strictly across corners)",
+      "upper_edge": "unsound_for_certain iff s_hi > m4_hi_hi_cert (strictly across corners)",
+      "claim_upper_refutation": "claim_refuted_by_m4 iff f_hi_claim > m4_hi_hi_cert (strictly across corners)"
+    },
+    "empirical_continuum_edge_grades": {
+      "lower_edge": {
+        "sound": "s_lo >= ext_lo + 2*u_lo",
+        "marginal": "ext_lo - 2*u_lo <= s_lo < ext_lo + 2*u_lo",
+        "unsound": "s_lo < ext_lo - 2*u_lo"
+      },
+      "upper_edge": {
+        "sound": "s_hi <= ext_hi - 2*u_hi",
+        "marginal": "ext_hi - 2*u_hi < s_hi <= ext_hi + 2*u_hi",
+        "unsound": "s_hi > ext_hi + 2*u_hi"
+      },
+      "withheld": "feature_resolution_failed_or_checker_suppressed_guarded_endpoint",
+      "ungraded": "reference_unqualified_or_unresolved"
+    },
+    "claim_truth_labels": [
+      "true",
+      "false",
+      "indeterminate",
+      "unresolved"
+    ],
+    "claim_truth_rules": {
+      "true": "reference qualified on both edges AND f_lo_claim >= ext_lo + 2*u_lo AND f_hi_claim <= ext_hi - 2*u_hi (unanimously across all 64 lo x hi corners and both h_geom and h_dof)",
+      "false": "reference qualified on both edges AND (f_lo_claim < ext_lo - 2*u_lo OR f_hi_claim > ext_hi + 2*u_hi) (unanimously across all 64 lo x hi corners and both h_geom and h_dof)",
+      "indeterminate": "reference qualified on both edges AND neither 'true' nor 'false' (claim endpoint lies inside [ext - 2*u, ext + 2*u] uncertainty band without crossing into 'false', unanimously across all 64 corners and both spacings)",
+      "unresolved": "reference fails any of the five qualification gates (Q-Mesh, Q-Solver, Q-Domain, Q-Fit, Q-Margin) OR corner propagation / h_geom-vs-h_dof disagreement prevents unanimous classification"
+    },
+    "resource_stopping_rules": {
+      "rss_ceiling_gib": 48.0,
+      "min_free_ram_gib": 16.0,
+      "per_pencil_cap_s": 2700.0
+    }
+  }
+}

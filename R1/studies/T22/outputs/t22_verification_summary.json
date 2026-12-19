@@ -1,0 +1,75 @@
+{
+  "task_id": "T22",
+  "all_checks_passed": true,
+  "identity_and_config": {
+    "passed": true,
+    "manifest_file_count": 83,
+    "extra_files": [],
+    "missing_files": [],
+    "hash_mismatches": [],
+    "code_tree_sha256_verified": true,
+    "config_identity_sha256_verified": true,
+    "t21_contract_sha256_verified": true,
+    "isolation_violations": [],
+    "loaded_frozen_modules_count": 12,
+    "runtime_assertions_passed": 42,
+    "runtime_assertions_total": 42,
+    "failed_assertions": [],
+    "tamper_detection": {
+      "passed": true,
+      "original_checker_hash": "1eec0718a004752a",
+      "tampered_bloch_hash": "d3023464dcc98c5a",
+      "tampered_edge_projection_hash": "83b06ba969331a94",
+      "tampered_geometry_hash": "2bc1a264e8941145"
+    }
+  },
+  "pytest_suite": {
+    "returncode": 0,
+    "passed": true,
+    "n_passed": 121,
+    "n_failed": 0,
+    "n_skipped": 0,
+    "log_file": "tasks/T22/outputs/pytest_frozen.log"
+  },
+  "archive_427_regression": {
+    "passed": true,
+    "total_certificates_audited": 427,
+    "checker_hash_used": "1eec0718a004752a",
+    "leaks_in_rescore": 0,
+    "leaks_in_certificate_view_raw": 0,
+    "leaks_in_certificate_view_rescored": 0,
+    "view_raw_vs_rescore_mismatches": 0,
+    "bloch_edge_status_counts_rescored": {
+      "resolved": 73,
+      "empty": 3,
+      "partial": 45,
+      "unresolved": 102
+    },
+    "bloch_edge_status_counts_view_raw": {
+      "resolved": 73,
+      "empty": 3,
+      "partial": 45,
+      "unresolved": 102
+    },
+    "raw_diagnostics_preserved": "190/190",
+    "exact_parity_with_T05_audit": true
+  },
+  "live_certification_smoke": {
+    "passed": true,
+    "resolved_control_passed": true,
+    "resolved_control_checker_hash": "1eec0718a004752a",
+    "resolved_control_safe_interval": [
+      0.34868834051520625,
+      0.6830589896687653
+    ],
+    "resolved_control_max_abs_diff": 0.0,
+    "thin_bar_passed": true,
+    "thin_bar_checker_hash": "1eec0718a004752a",
+    "thin_bar_edge_status": "unresolved",
+    "thin_bar_safe_interval": [
+      null,
+      null
+    ],
+    "thin_bar_raw_edge_max_abs_diff": 0.0
+  }
+}

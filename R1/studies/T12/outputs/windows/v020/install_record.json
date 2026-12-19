@@ -1,0 +1,29 @@
+{
+  "artifact": "v020",
+  "platform": "windows",
+  "base_python": "C:\\Users\\nbbll\\anaconda3\\python.exe",
+  "venv_dir": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\envs\\win_v020",
+  "venv_python": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\envs\\win_v020\\Scripts\\python.exe",
+  "wheel": "C:\\AI\\AgenticMetamaterials\\release\\dist\\amm-0.2.0-py3-none-any.whl",
+  "venv_command": [
+    "C:\\Users\\nbbll\\anaconda3\\python.exe",
+    "-B",
+    "-m",
+    "venv",
+    "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\envs\\win_v020"
+  ],
+  "pip_command": [
+    "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\envs\\win_v020\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "pip",
+    "install",
+    "--no-cache-dir",
+    "C:\\AI\\AgenticMetamaterials\\release\\dist\\amm-0.2.0-py3-none-any.whl[all]",
+    "pytest>=9.0"
+  ],
+  "venv_seconds": 6.17,
+  "pip_seconds": 103.45,
+  "pip_exit": 0,
+  "packages_count": 71
+}

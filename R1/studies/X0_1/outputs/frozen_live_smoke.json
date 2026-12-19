@@ -1,0 +1,88 @@
+{
+  "P12_thick_resolved": {
+    "verdict": {
+      "verdict": "certified"
+    },
+    "edge_status": "resolved",
+    "mode": "three-resolution-phase-averaged",
+    "safe_interval": [
+      0.3013470362544551,
+      0.6212675837730042
+    ],
+    "margins": {
+      "lower": 0.08425096374554492,
+      "upper": 0.09817858377300415
+    },
+    "q2_m4_hi": 0.6292688944286711,
+    "clearance_below_m4": 0.008001310655666893,
+    "upper_edge": {
+      "p": 1.8037769985660514,
+      "p_used": 1.8037769985660514,
+      "extrapolated": 0.6301155417476879,
+      "remaining": 0.0044239789873418735,
+      "fit_remaining": 0.0020990037441524535,
+      "phase_spread": 0.00232497524318942,
+      "phase_spread_noise": 0.0012847828212204648,
+      "phase_spreads_by_res": [
+        0.002209919891431489,
+        0.00232497524318942,
+        0.0012847828212204648
+      ],
+      "phase_means": [
+        0.6374438578709368,
+        0.6336422930273057,
+        0.6322145454918404
+      ],
+      "branch": "order-fit",
+      "noise": false,
+      "drift_toward_claim": true
+    },
+    "lower_edge": {
+      "p": 2.1836538980726417,
+      "p_used": 2.0,
+      "extrapolated": 0.2817989253686544,
+      "remaining": 0.008665087110678352,
+      "fit_remaining": 0.004075572010769338,
+      "phase_spread": 0.004589515099909014,
+      "phase_spread_noise": 0.004589515099909014,
+      "phase_spreads_by_res": [
+        0.007758193064723362,
+        0.004342313028765532,
+        0.004589515099909014
+      ],
+      "phase_means": [
+        0.2981012134117318,
+        0.2888913995054205,
+        0.2858744973794238
+      ],
+      "branch": "order-fit",
+      "noise": false,
+      "drift_toward_claim": false
+    },
+    "elapsed_s": 634.9
+  },
+  "P01_below_threshold": {
+    "verdict": {
+      "verdict": "undetermined",
+      "reason": "load-path feature 0.0672 a spans 2.69 voxels at n = 40 (< 3): raise the resolution",
+      "feature": {
+        "size": 0.0672,
+        "method": "parameter w (bar width)",
+        "n": 40,
+        "voxels": 2.6879999999999997,
+        "min_voxels": 3.0,
+        "passed": false
+      },
+      "edge_status": "unresolved",
+      "edge_reason": "load-path feature 0.0672 a spans 2.69 voxels at n = 40 (< 3): raise the resolution"
+    },
+    "edge_status": "unresolved",
+    "safe_interval": [
+      null,
+      null
+    ],
+    "margins": null,
+    "has_phase_edges_by_res": true,
+    "elapsed_s": 470.7
+  }
+}

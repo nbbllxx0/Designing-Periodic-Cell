@@ -1,0 +1,1141 @@
+{
+  "n_tests": 18,
+  "n_passed": 18,
+  "all_passed": true,
+  "tests": [
+    {
+      "name": "mfg_equal_step_15_20_30_p0.5_decreasing",
+      "h": [
+        0.06666666666666667,
+        0.05,
+        0.03333333333333333
+      ],
+      "E": [
+        0.5809838667696594,
+        0.5768328157299976,
+        0.5719089023002066
+      ],
+      "refinement_ok": true,
+      "expected_revised_status": "admissible_order",
+      "expected_old_mode": "non-monotone",
+      "old_fit": {
+        "mode": "non-monotone",
+        "p": null,
+        "p_used": null,
+        "ext": 0.5719089023002066,
+        "u": 0.004923913429790927,
+        "seq": [
+          0.5809838667696594,
+          0.5768328157299976,
+          0.5719089023002066
+        ],
+        "h": [
+          0.06666666666666667,
+          0.05,
+          0.03333333333333333
+        ]
+      },
+      "revised_fit": {
+        "status": "admissible_order",
+        "sequence_class": "admissible_order",
+        "extrapolation_valid": true,
+        "refinement_ok": true,
+        "refinement_note": null,
+        "h": [
+          0.06666666666666667,
+          0.05,
+          0.03333333333333333
+        ],
+        "seq": [
+          0.5809838667696594,
+          0.5768328157299976,
+          0.5719089023002066
+        ],
+        "d12": -0.004151051039661846,
+        "d23": -0.004923913429790927,
+        "step_ratio": 1.1861847476084129,
+        "ratio_p0_limit": 1.4094208396532095,
+        "ratio_pmin": 1.1861847476083873,
+        "p_algebraic": 0.5,
+        "p_above_solve_bound": false,
+        "p_used": 0.5,
+        "ext": 0.5499999999999996,
+        "u": 0.02190890230020706
+      },
+      "p_abs_err": 0.0,
+      "ext_abs_err": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "name": "mfg_equal_step_30_40_60_p0.5_increasing",
+      "h": [
+        0.03333333333333333,
+        0.025,
+        0.016666666666666666
+      ],
+      "E": [
+        0.09087129070824723,
+        0.09209430584957906,
+        0.09354502775632098
+      ],
+      "refinement_ok": true,
+      "expected_revised_status": "admissible_order",
+      "expected_old_mode": "non-monotone",
+      "old_fit": {
+        "mode": "non-monotone",
+        "p": null,
+        "p_used": null,
+        "ext": 0.09354502775632098,
+        "u": 0.0014507219067419197,
+        "seq": [
+          0.09087129070824723,
+          0.09209430584957906,
+          0.09354502775632098
+        ],
+        "h": [
+          0.03333333333333333,
+          0.025,
+          0.016666666666666666
+        ]
+      },
+      "revised_fit": {
+        "status": "admissible_order",
+        "sequence_class": "admissible_order",
+        "extrapolation_valid": true,
+        "refinement_ok": true,
+        "refinement_note": null,
+        "h": [
+          0.03333333333333333,
+          0.025,
+          0.016666666666666666
+        ],
+        "seq": [
+          0.09087129070824723,
+          0.09209430584957906,
+          0.09354502775632098
+        ],
+        "d12": 0.001223015141331829,
+        "d23": 0.0014507219067419197,
+        "step_ratio": 1.1861847476083773,
+        "ratio_p0_limit": 1.4094208396532095,
+        "ratio_pmin": 1.186184747608388,
+        "p_algebraic": 0.5,
+        "p_above_solve_bound": false,
+        "p_used": 0.5,
+        "ext": 0.1,
+        "u": 0.006454972243679022
+      },
+      "p_abs_err": 0.0,
+      "ext_abs_err": 0.0,
+      "passed": true
+    },
+    {
+      "name": "mfg_equal_step_15_20_30_p1.0_boundary",
+      "h": [
+        0.06666666666666667,
+        0.05,
+        0.03333333333333333
+      ],
+      "E": [
+        0.4166666666666667,
+        0.41250000000000003,
+        0.4083333333333334
+      ],
+      "refinement_ok": true,
+      "expected_revised_status": "admissible_order",
+      "expected_old_mode": "non-monotone",
+      "old_fit": {
+        "mode": "non-monotone",
+        "p": null,
+        "p_used": null,
+        "ext": 0.4083333333333334,
+        "u": 0.004166666666666652,
+        "seq": [
+          0.4166666666666667,
+          0.41250000000000003,
+          0.4083333333333334
+        ],
+        "h": [
+          0.06666666666666667,
+          0.05,
+          0.03333333333333333
+        ]
+      },
+      "revised_fit": {
+        "status": "admissible_order",
+        "sequence_class": "admissible_order",
+        "extrapolation_valid": true,
+        "refinement_ok": true,
+        "refinement_note": null,
+        "h": [
+          0.06666666666666667,
+          0.05,
+          0.03333333333333333
+        ],
+        "seq": [
+          0.4166666666666667,
+          0.41250000000000003,
+          0.4083333333333334
+        ],
+        "d12": -0.004166666666666652,
+        "d23": -0.004166666666666652,
+        "step_ratio": 1.0,
+        "ratio_p0_limit": 1.4094208396532095,
+        "ratio_pmin": 1.1861847476083873,
+        "p_algebraic": 1.0000000000003006,
+        "p_above_solve_bound": false,
+        "p_used": 1.0000000000003006,
+        "ext": 0.40000000000000313,
+        "u": 0.008333333333330256
+      },
+      "p_abs_err": 3.006483950684924e-13,
+      "ext_abs_err": 3.1086244689504383e-15,
+      "passed": true
+    },
+    {
+      "name": "mfg_equal_step_15_20_30_p2.0",
+      "h": [
+        0.06666666666666667,
+        0.05,
+        0.03333333333333333
+      ],
+      "E": [
+        0.6066666666666667,
+        0.60375,
+        0.6016666666666667
+      ],
+      "refinement_ok": true,
+      "expected_revised_status": "admissible_order",
+      "expected_old_mode": "order-fit",
+      "old_fit": {
+        "mode": "order-fit",
+        "p": 1.999999999999551,
+        "p_used": 1.999999999999551,
+        "ext": 0.5999999999999994,
+        "u": 0.0016666666666672067,
+        "seq": [
+          0.6066666666666667,
+          0.60375,
+          0.6016666666666667
+        ],
+        "h": [
+          0.06666666666666667,
+          0.05,
+          0.03333333333333333
+        ]
+      },
+      "revised_fit": {
+        "status": "admissible_order",
+        "sequence_class": "admissible_order",
+        "extrapolation_valid": true,
+        "refinement_ok": true,
+        "refinement_note": null,
+        "h": [
+          0.06666666666666667,
+          0.05,
+          0.03333333333333333
+        ],
+        "seq": [
+          0.6066666666666667,
+          0.60375,
+          0.6016666666666667
+        ],
+        "d12": -0.0029166666666666785,
+        "d23": -0.002083333333333326,
+        "step_ratio": 0.7142857142857089,
+        "ratio_p0_limit": 1.4094208396532095,
+        "ratio_pmin": 1.1861847476083873,
+        "p_algebraic": 2.0000000000000244,
+        "p_above_solve_bound": false,
+        "p_used": 2.0000000000000244,
+        "ext": 0.6000000000000001,
+        "u": 0.0016666666666666303
+      },
+      "p_abs_err": 2.4424906541753444e-14,
+      "ext_abs_err": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "name": "mfg_sync_2_3_4_p0.5",
+      "h": [
+        0.5,
+        0.3333333333333333,
+        0.25
+      ],
+      "E": [
+        0.5565685424949238,
+        0.5461880215351701,
+        0.54
+      ],
+      "refinement_ok": true,
+      "expected_revised_status": "admissible_order",
+      "expected_old_mode": "order-fit",
+      "old_fit": {
+        "mode": "order-fit",
+        "p": 0.5000000000000232,
+        "p_used": 0.5000000000000232,
+        "ext": 0.500000000000002,
+        "u": 0.039999999999997995,
+        "seq": [
+          0.5565685424949238,
+          0.5461880215351701,
+          0.54
+        ],
+        "h": [
+          0.5,
+          0.3333333333333333,
+          0.25
+        ]
+      },
+      "revised_fit": {
+        "status": "admissible_order",
+        "sequence_class": "admissible_order",
+        "extrapolation_valid": true,
+        "refinement_ok": true,
+        "refinement_note": null,
+        "h": [
+          0.5,
+          0.3333333333333333,
+          0.25
+        ],
+        "seq": [
+          0.5565685424949238,
+          0.5461880215351701,
+          0.54
+        ],
+        "d12": -0.010380520959753725,
+        "d23": -0.006188021535170063,
+        "step_ratio": 0.5961185916546593,
+        "ratio_p0_limit": 0.7095112913514545,
+        "ratio_pmin": 0.5961185916546576,
+        "p_algebraic": 0.5,
+        "p_above_solve_bound": false,
+        "p_used": 0.5,
+        "ext": 0.5,
+        "u": 0.04000000000000003
+      },
+      "p_abs_err": 0.0,
+      "ext_abs_err": 0.0,
+      "passed": true
+    },
+    {
+      "name": "mfg_sync_2_3_4_p2.0",
+      "h": [
+        0.5,
+        0.3333333333333333,
+        0.25
+      ],
+      "E": [
+        0.52,
+        0.5088888888888888,
+        0.505
+      ],
+      "refinement_ok": true,
+      "expected_revised_status": "admissible_order",
+      "expected_old_mode": "order-fit",
+      "old_fit": {
+        "mode": "order-fit",
+        "p": 2.0000000000000706,
+        "p_used": 2.0000000000000706,
+        "ext": 0.5000000000000003,
+        "u": 0.004999999999999695,
+        "seq": [
+          0.52,
+          0.5088888888888888,
+          0.505
+        ],
+        "h": [
+          0.5,
+          0.3333333333333333,
+          0.25
+        ]
+      },
+      "revised_fit": {
+        "status": "admissible_order",
+        "sequence_class": "admissible_order",
+        "extrapolation_valid": true,
+        "refinement_ok": true,
+        "refinement_note": null,
+        "h": [
+          0.5,
+          0.3333333333333333,
+          0.25
+        ],
+        "seq": [
+          0.52,
+          0.5088888888888888,
+          0.505
+        ],
+        "d12": -0.011111111111111183,
+        "d23": -0.0038888888888888307,
+        "step_ratio": 0.3499999999999925,
+        "ratio_p0_limit": 0.7095112913514545,
+        "ratio_pmin": 0.5961185916546576,
+        "p_algebraic": 1.9999999999998943,
+        "p_above_solve_bound": false,
+        "p_used": 1.9999999999998943,
+        "ext": 0.4999999999999997,
+        "u": 0.005000000000000274
+      },
+      "p_abs_err": 1.056932319443149e-13,
+      "ext_abs_err": 2.7755575615628914e-16,
+      "passed": true
+    },
+    {
+      "name": "mfg_sync_2_3_4_p4.0",
+      "h": [
+        0.5,
+        0.3333333333333333,
+        0.25
+      ],
+      "E": [
+        0.505,
+        0.5009876543209877,
+        0.5003125
+      ],
+      "refinement_ok": true,
+      "expected_revised_status": "admissible_order",
+      "expected_old_mode": "order-fit",
+      "old_fit": {
+        "mode": "order-fit",
+        "p": 4.0000000000000515,
+        "p_used": 4.0,
+        "ext": 0.5000000000000001,
+        "u": 0.0003124999999999918,
+        "seq": [
+          0.505,
+          0.5009876543209877,
+          0.5003125
+        ],
+        "h": [
+          0.5,
+          0.3333333333333333,
+          0.25
+        ]
+      },
+      "revised_fit": {
+        "status": "admissible_order",
+        "sequence_class": "admissible_order",
+        "extrapolation_valid": true,
+        "refinement_ok": true,
+        "refinement_note": null,
+        "h": [
+          0.5,
+          0.3333333333333333,
+          0.25
+        ],
+        "seq": [
+          0.505,
+          0.5009876543209877,
+          0.5003125
+        ],
+        "d12": -0.004012345679012319,
+        "d23": -0.0006751543209876365,
+        "step_ratio": 0.16826923076922745,
+        "ratio_p0_limit": 0.7095112913514545,
+        "ratio_pmin": 0.5961185916546576,
+        "p_algebraic": 4.000000000000068,
+        "p_above_solve_bound": false,
+        "p_used": 4.0,
+        "ext": 0.5000000000000001,
+        "u": 0.0003124999999999918
+      },
+      "p_abs_err": 6.838973831690964e-14,
+      "ext_abs_err": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "name": "mfg_sync_2_3_4_p5.5_capped_at_4",
+      "h": [
+        0.5,
+        0.3333333333333333,
+        0.25
+      ],
+      "E": [
+        0.5017677669529663,
+        0.5001900741626961,
+        0.5000390625
+      ],
+      "refinement_ok": true,
+      "expected_revised_status": "admissible_order_capped",
+      "expected_old_mode": "order-fit",
+      "old_fit": {
+        "mode": "order-fit",
+        "p": 5.500000000000335,
+        "p_used": 4.0,
+        "ext": 0.4999691656732663,
+        "u": 6.989682673364863e-05,
+        "seq": [
+          0.5017677669529663,
+          0.5001900741626961,
+          0.5000390625
+        ],
+        "h": [
+          0.5,
+          0.3333333333333333,
+          0.25
+        ]
+      },
+      "revised_fit": {
+        "status": "admissible_order_capped",
+        "sequence_class": "admissible_order_capped",
+        "extrapolation_valid": true,
+        "refinement_ok": true,
+        "refinement_note": null,
+        "h": [
+          0.5,
+          0.3333333333333333,
+          0.25
+        ],
+        "seq": [
+          0.5017677669529663,
+          0.5001900741626961,
+          0.5000390625
+        ],
+        "d12": -0.001577692790270202,
+        "d23": -0.0001510116626961544,
+        "step_ratio": 0.09571677301655891,
+        "ratio_p0_limit": 0.7095112913514545,
+        "ratio_pmin": 0.5961185916546576,
+        "p_algebraic": 5.500000000000342,
+        "p_above_solve_bound": false,
+        "p_used": 4.0,
+        "ext": 0.4999691656732663,
+        "u": 6.989682673364863e-05
+      },
+      "p_abs_err": 3.419486915845482e-13,
+      "ext_abs_err": null,
+      "passed": true
+    },
+    {
+      "name": "ctrl_monotone_slow_order_p0.2_equal_step",
+      "h": [
+        0.06666666666666667,
+        0.05,
+        0.03333333333333333
+      ],
+      "E": [
+        0.5581810759152688,
+        0.5549280271653059,
+        0.5506495684112118
+      ],
+      "refinement_ok": true,
+      "expected_revised_status": "unresolved_inadmissible_monotone_slow_order",
+      "expected_old_mode": "non-monotone",
+      "old_fit": {
+        "mode": "non-monotone",
+        "p": null,
+        "p_used": null,
+        "ext": 0.5506495684112118,
+        "u": 0.00427845875409405,
+        "seq": [
+          0.5581810759152688,
+          0.5549280271653059,
+          0.5506495684112118
+        ],
+        "h": [
+          0.06666666666666667,
+          0.05,
+          0.03333333333333333
+        ]
+      },
+      "revised_fit": {
+        "status": "unresolved_inadmissible_monotone_slow_order",
+        "sequence_class": "inadmissible_monotone_slow_order",
+        "extrapolation_valid": false,
+        "refinement_ok": true,
+        "refinement_note": null,
+        "h": [
+          0.06666666666666667,
+          0.05,
+          0.03333333333333333
+        ],
+        "seq": [
+          0.5581810759152688,
+          0.5549280271653059,
+          0.5506495684112118
+        ],
+        "d12": -0.0032530487499629057,
+        "d23": -0.00427845875409405,
+        "step_ratio": 1.3152150745182767,
+        "ratio_p0_limit": 1.4094208396532095,
+        "ratio_pmin": 1.1861847476083873,
+        "p_algebraic": 0.19999999999999774,
+        "p_above_solve_bound": false,
+        "p_used": null,
+        "ext": null,
+        "u": null
+      },
+      "p_abs_err": 2.275957200481571e-15,
+      "ext_abs_err": null,
+      "passed": true
+    },
+    {
+      "name": "ctrl_monotone_slow_order_p0.2_sync_234",
+      "h": [
+        0.5,
+        0.3333333333333333,
+        0.25
+      ],
+      "E": [
+        0.5870550563296124,
+        0.5802741561760231,
+        0.5757858283255199
+      ],
+      "refinement_ok": true,
+      "expected_revised_status": "unresolved_inadmissible_monotone_slow_order",
+      "expected_old_mode": "order-fit",
+      "old_fit": {
+        "mode": "order-fit",
+        "p": 0.19999999999986123,
+        "p_used": 0.5,
+        "ext": 0.5467728210178149,
+        "u": 0.02901300730770504,
+        "seq": [
+          0.5870550563296124,
+          0.5802741561760231,
+          0.5757858283255199
+        ],
+        "h": [
+          0.5,
+          0.3333333333333333,
+          0.25
+        ]
+      },
+      "revised_fit": {
+        "status": "unresolved_inadmissible_monotone_slow_order",
+        "sequence_class": "inadmissible_monotone_slow_order",
+        "extrapolation_valid": false,
+        "refinement_ok": true,
+        "refinement_note": null,
+        "h": [
+          0.5,
+          0.3333333333333333,
+          0.25
+        ],
+        "seq": [
+          0.5870550563296124,
+          0.5802741561760231,
+          0.5757858283255199
+        ],
+        "d12": -0.006780900153589342,
+        "d23": -0.0044883278505031265,
+        "step_ratio": 0.6619073793804964,
+        "ratio_p0_limit": 0.7095112913514545,
+        "ratio_pmin": 0.5961185916546576,
+        "p_algebraic": 0.2000000000000164,
+        "p_above_solve_bound": false,
+        "p_used": null,
+        "ext": null,
+        "u": null
+      },
+      "p_abs_err": 1.637578961322106e-14,
+      "ext_abs_err": null,
+      "passed": true
+    },
+    {
+      "name": "ctrl_monotone_no_positive_order_ratio_2.066_equal_step",
+      "h": [
+        0.06666666666666667,
+        0.05,
+        0.03333333333333333
+      ],
+      "E": [
+        0.640979,
+        0.632346,
+        0.6145102219999999
+      ],
+      "refinement_ok": true,
+      "expected_revised_status": "unresolved_inadmissible_monotone_no_positive_order",
+      "expected_old_mode": "non-monotone",
+      "old_fit": {
+        "mode": "non-monotone",
+        "p": null,
+        "p_used": null,
+        "ext": 0.6145102219999999,
+        "u": 0.017835778000000024,
+        "seq": [
+          0.640979,
+          0.632346,
+          0.6145102219999999
+        ],
+        "h": [
+          0.06666666666666667,
+          0.05,
+          0.03333333333333333
+        ]
+      },
+      "revised_fit": {
+        "status": "unresolved_inadmissible_monotone_no_positive_order",
+        "sequence_class": "inadmissible_monotone_no_positive_order",
+        "extrapolation_valid": false,
+        "refinement_ok": true,
+        "refinement_note": null,
+        "h": [
+          0.06666666666666667,
+          0.05,
+          0.03333333333333333
+        ],
+        "seq": [
+          0.640979,
+          0.632346,
+          0.6145102219999999
+        ],
+        "d12": -0.008633000000000002,
+        "d23": -0.017835778000000024,
+        "step_ratio": 2.0660000000000025,
+        "ratio_p0_limit": 1.4094208396532095,
+        "ratio_pmin": 1.1861847476083873,
+        "p_algebraic": null,
+        "p_above_solve_bound": false,
+        "p_used": null,
+        "ext": null,
+        "u": null
+      },
+      "p_abs_err": null,
+      "ext_abs_err": null,
+      "passed": true
+    },
+    {
+      "name": "ctrl_monotone_no_positive_order_ratio_1.50_equal_step",
+      "h": [
+        0.06666666666666667,
+        0.05,
+        0.03333333333333333
+      ],
+      "E": [
+        0.6,
+        0.59,
+        0.575
+      ],
+      "refinement_ok": true,
+      "expected_revised_status": "unresolved_inadmissible_monotone_no_positive_order",
+      "expected_old_mode": "non-monotone",
+      "old_fit": {
+        "mode": "non-monotone",
+        "p": null,
+        "p_used": null,
+        "ext": 0.575,
+        "u": 0.015000000000000013,
+        "seq": [
+          0.6,
+          0.59,
+          0.575
+        ],
+        "h": [
+          0.06666666666666667,
+          0.05,
+          0.03333333333333333
+        ]
+      },
+      "revised_fit": {
+        "status": "unresolved_inadmissible_monotone_no_positive_order",
+        "sequence_class": "inadmissible_monotone_no_positive_order",
+        "extrapolation_valid": false,
+        "refinement_ok": true,
+        "refinement_note": null,
+        "h": [
+          0.06666666666666667,
+          0.05,
+          0.03333333333333333
+        ],
+        "seq": [
+          0.6,
+          0.59,
+          0.575
+        ],
+        "d12": -0.010000000000000009,
+        "d23": -0.015000000000000013,
+        "step_ratio": 1.5,
+        "ratio_p0_limit": 1.4094208396532095,
+        "ratio_pmin": 1.1861847476083873,
+        "p_algebraic": null,
+        "p_above_solve_bound": false,
+        "p_used": null,
+        "ext": null,
+        "u": null
+      },
+      "p_abs_err": null,
+      "ext_abs_err": null,
+      "passed": true
+    },
+    {
+      "name": "ctrl_monotone_no_positive_order_sync_234_ratio_0.80",
+      "h": [
+        0.5,
+        0.3333333333333333,
+        0.25
+      ],
+      "E": [
+        0.6,
+        0.59,
+        0.582
+      ],
+      "refinement_ok": true,
+      "expected_revised_status": "unresolved_inadmissible_monotone_no_positive_order",
+      "expected_old_mode": "non-monotone",
+      "old_fit": {
+        "mode": "non-monotone",
+        "p": null,
+        "p_used": null,
+        "ext": 0.582,
+        "u": 0.010000000000000009,
+        "seq": [
+          0.6,
+          0.59,
+          0.582
+        ],
+        "h": [
+          0.5,
+          0.3333333333333333,
+          0.25
+        ]
+      },
+      "revised_fit": {
+        "status": "unresolved_inadmissible_monotone_no_positive_order",
+        "sequence_class": "inadmissible_monotone_no_positive_order",
+        "extrapolation_valid": false,
+        "refinement_ok": true,
+        "refinement_note": null,
+        "h": [
+          0.5,
+          0.3333333333333333,
+          0.25
+        ],
+        "seq": [
+          0.6,
+          0.59,
+          0.582
+        ],
+        "d12": -0.010000000000000009,
+        "d23": -0.008000000000000007,
+        "step_ratio": 0.8,
+        "ratio_p0_limit": 0.7095112913514545,
+        "ratio_pmin": 0.5961185916546576,
+        "p_algebraic": null,
+        "p_above_solve_bound": false,
+        "p_used": null,
+        "ext": null,
+        "u": null
+      },
+      "p_abs_err": null,
+      "ext_abs_err": null,
+      "passed": true
+    },
+    {
+      "name": "ctrl_nonmonotone_down_then_up",
+      "h": [
+        0.06666666666666667,
+        0.05,
+        0.03333333333333333
+      ],
+      "E": [
+        0.6,
+        0.58,
+        0.59
+      ],
+      "refinement_ok": true,
+      "expected_revised_status": "unresolved_nonmonotone",
+      "expected_old_mode": "non-monotone",
+      "old_fit": {
+        "mode": "non-monotone",
+        "p": null,
+        "p_used": null,
+        "ext": 0.59,
+        "u": 0.020000000000000018,
+        "seq": [
+          0.6,
+          0.58,
+          0.59
+        ],
+        "h": [
+          0.06666666666666667,
+          0.05,
+          0.03333333333333333
+        ]
+      },
+      "revised_fit": {
+        "status": "unresolved_nonmonotone",
+        "sequence_class": "nonmonotone",
+        "extrapolation_valid": false,
+        "refinement_ok": true,
+        "refinement_note": null,
+        "h": [
+          0.06666666666666667,
+          0.05,
+          0.03333333333333333
+        ],
+        "seq": [
+          0.6,
+          0.58,
+          0.59
+        ],
+        "d12": -0.020000000000000018,
+        "d23": 0.010000000000000009,
+        "step_ratio": -0.5,
+        "ratio_p0_limit": 1.4094208396532095,
+        "ratio_pmin": 1.1861847476083873,
+        "p_algebraic": null,
+        "p_above_solve_bound": false,
+        "p_used": null,
+        "ext": null,
+        "u": null
+      },
+      "p_abs_err": null,
+      "ext_abs_err": null,
+      "passed": true
+    },
+    {
+      "name": "ctrl_nonmonotone_up_then_down",
+      "h": [
+        0.5,
+        0.3333333333333333,
+        0.25
+      ],
+      "E": [
+        0.5,
+        0.515,
+        0.508
+      ],
+      "refinement_ok": true,
+      "expected_revised_status": "unresolved_nonmonotone",
+      "expected_old_mode": "non-monotone",
+      "old_fit": {
+        "mode": "non-monotone",
+        "p": null,
+        "p_used": null,
+        "ext": 0.508,
+        "u": 0.015000000000000013,
+        "seq": [
+          0.5,
+          0.515,
+          0.508
+        ],
+        "h": [
+          0.5,
+          0.3333333333333333,
+          0.25
+        ]
+      },
+      "revised_fit": {
+        "status": "unresolved_nonmonotone",
+        "sequence_class": "nonmonotone",
+        "extrapolation_valid": false,
+        "refinement_ok": true,
+        "refinement_note": null,
+        "h": [
+          0.5,
+          0.3333333333333333,
+          0.25
+        ],
+        "seq": [
+          0.5,
+          0.515,
+          0.508
+        ],
+        "d12": 0.015000000000000013,
+        "d23": -0.007000000000000006,
+        "step_ratio": -0.4666666666666667,
+        "ratio_p0_limit": 0.7095112913514545,
+        "ratio_pmin": 0.5961185916546576,
+        "p_algebraic": null,
+        "p_above_solve_bound": false,
+        "p_used": null,
+        "ext": null,
+        "u": null
+      },
+      "p_abs_err": null,
+      "ext_abs_err": null,
+      "passed": true
+    },
+    {
+      "name": "ctrl_unresolved_refinement_inadequate_despite_admissible_ratio",
+      "h": [
+        0.06666666666666667,
+        0.05,
+        0.03333333333333333
+      ],
+      "E": [
+        0.10133333333333334,
+        0.101,
+        0.10066666666666667
+      ],
+      "refinement_ok": false,
+      "expected_revised_status": "unresolved_refinement_inadequate",
+      "expected_old_mode": "non-monotone",
+      "old_fit": {
+        "mode": "non-monotone",
+        "p": null,
+        "p_used": null,
+        "ext": 0.10066666666666667,
+        "u": 0.00033333333333333826,
+        "seq": [
+          0.10133333333333334,
+          0.101,
+          0.10066666666666667
+        ],
+        "h": [
+          0.06666666666666667,
+          0.05,
+          0.03333333333333333
+        ]
+      },
+      "revised_fit": {
+        "status": "unresolved_refinement_inadequate",
+        "sequence_class": "admissible_order",
+        "extrapolation_valid": false,
+        "refinement_ok": false,
+        "refinement_note": null,
+        "h": [
+          0.06666666666666667,
+          0.05,
+          0.03333333333333333
+        ],
+        "seq": [
+          0.10133333333333334,
+          0.101,
+          0.10066666666666667
+        ],
+        "d12": -0.00033333333333333826,
+        "d23": -0.00033333333333333826,
+        "step_ratio": 1.0,
+        "ratio_p0_limit": 1.4094208396532095,
+        "ratio_pmin": 1.1861847476083873,
+        "p_algebraic": 1.0000000000003006,
+        "p_above_solve_bound": false,
+        "p_used": 1.0000000000003006,
+        "ext": null,
+        "u": null
+      },
+      "p_abs_err": 3.006483950684924e-13,
+      "ext_abs_err": null,
+      "passed": true
+    },
+    {
+      "name": "ctrl_degenerate_zero_first_step",
+      "h": [
+        0.5,
+        0.3333333333333333,
+        0.25
+      ],
+      "E": [
+        0.5,
+        0.5,
+        0.495
+      ],
+      "refinement_ok": true,
+      "expected_revised_status": "unresolved_degenerate_zero_step",
+      "expected_old_mode": "non-monotone",
+      "old_fit": {
+        "mode": "non-monotone",
+        "p": null,
+        "p_used": null,
+        "ext": 0.495,
+        "u": 0.0050000000000000044,
+        "seq": [
+          0.5,
+          0.5,
+          0.495
+        ],
+        "h": [
+          0.5,
+          0.3333333333333333,
+          0.25
+        ]
+      },
+      "revised_fit": {
+        "status": "unresolved_degenerate_zero_step",
+        "sequence_class": "degenerate_zero_step",
+        "extrapolation_valid": false,
+        "refinement_ok": true,
+        "refinement_note": null,
+        "h": [
+          0.5,
+          0.3333333333333333,
+          0.25
+        ],
+        "seq": [
+          0.5,
+          0.5,
+          0.495
+        ],
+        "d12": 0.0,
+        "d23": -0.0050000000000000044,
+        "step_ratio": null,
+        "ratio_p0_limit": 0.7095112913514545,
+        "ratio_pmin": 0.5961185916546576,
+        "p_algebraic": null,
+        "p_above_solve_bound": false,
+        "p_used": null,
+        "ext": null,
+        "u": null
+      },
+      "p_abs_err": null,
+      "ext_abs_err": null,
+      "passed": true
+    },
+    {
+      "name": "ctrl_exact_plateau",
+      "h": [
+        0.5,
+        0.3333333333333333,
+        0.25
+      ],
+      "E": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "refinement_ok": true,
+      "expected_revised_status": "unresolved_exact_plateau",
+      "expected_old_mode": "non-monotone",
+      "old_fit": {
+        "mode": "non-monotone",
+        "p": null,
+        "p_used": null,
+        "ext": 0.5,
+        "u": 5e-05,
+        "seq": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "h": [
+          0.5,
+          0.3333333333333333,
+          0.25
+        ]
+      },
+      "revised_fit": {
+        "status": "unresolved_exact_plateau",
+        "sequence_class": "exact_plateau",
+        "extrapolation_valid": false,
+        "refinement_ok": true,
+        "refinement_note": null,
+        "h": [
+          0.5,
+          0.3333333333333333,
+          0.25
+        ],
+        "seq": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "d12": 0.0,
+        "d23": 0.0,
+        "step_ratio": null,
+        "ratio_p0_limit": 0.7095112913514545,
+        "ratio_pmin": 0.5961185916546576,
+        "p_algebraic": null,
+        "p_above_solve_bound": false,
+        "p_used": null,
+        "ext": null,
+        "u": null
+      },
+      "p_abs_err": null,
+      "ext_abs_err": null,
+      "passed": true
+    }
+  ]
+}

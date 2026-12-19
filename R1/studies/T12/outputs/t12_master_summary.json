@@ -1,0 +1,869 @@
+{
+  "task_id": "T12",
+  "analysis_plan_sha256_verified": "f4e4e43dd19b3f349681666a6216037f50383b10e404d7bd095476db8501c359",
+  "outcome": "contradicts",
+  "outcome_triggers": [
+    "windows_v020: 2 replay case(s) classified unexplained_difference under locked ANALYSIS_PLAN \u00a73.2 (T64=1e-8, T32=1e-3, FLOOR=1e-6), triggering \u00a76.2(1).",
+    "windows_cand: 2 replay case(s) classified unexplained_difference under locked ANALYSIS_PLAN \u00a73.2 (T64=1e-8, T32=1e-3, FLOOR=1e-6), triggering \u00a76.2(1).",
+    "linux_v020: 2 replay case(s) classified unexplained_difference under locked ANALYSIS_PLAN \u00a73.2 (T64=1e-8, T32=1e-3, FLOOR=1e-6), triggering \u00a76.2(1).",
+    "linux_cand: 2 replay case(s) classified unexplained_difference under locked ANALYSIS_PLAN \u00a73.2 (T64=1e-8, T32=1e-3, FLOOR=1e-6), triggering \u00a76.2(1)."
+  ],
+  "outcome_rationale": "Under the strictly locked confirmatory decision rules in ANALYSIS_PLAN.md \u00a76.2(1) (no post-hoc threshold edits or exemptions), the programmatic outcome is 'contradicts' because two replay sessions in every (artifact, platform) cell recorded unexplained_difference against the locked V10 tolerance formula (T64=1e-8, T32=1e-3, FLOOR=1e-6): (1) GPU-logged vs. CPU-replayed R-G1_S13_combined secondary complex64 search-tier gap ratio .results[0].gaps[1].rel shifted from 0.187445 (GPU) to 0.187219 (CPU across all 4 cells), rel = 1.2062e-03..1.2062e-03 > T32 = 1e-3 (while the float64 certificate safe_interval matched logged [0.2532920708676051, 0.4688636377464755] within 1.622e-14 to 1.977e-14 relative, comfortably within T64=1e-8, with 0 decision changes); and (2) cubic symmetry-zero off-diagonal stiffness entries C_MPa (max magnitude 6.1105e-11 MPa vs C11_MPa > 1e4 MPa) in R-BR1_8729 (max rel 1.2085e-06 Win, 1.1415e-06 Linux) and R-G1_S13_combined (1.2259e-06 Win, 3.6232e-07 Linux) exceeded T64=1e-8 under the fixed dimensionless FLOOR=1e-6 (not exempted). Independently, all software packaging, neutral clean-install site-packages isolation, candidate checker identity (1eec0718a004752a), Python API/CLI/MCP contract checks, full CPU pytest suites (120/120 archived v0.2.0 and 172/172 revised candidate on both Windows 11 and WSL2 Ubuntu-24.04 with torch==2.15.0+cpu), R3.3a unresolved-edge suppression (v0.2.0 [null, 0.606894] confirmed vs. candidate [null, null] with 0 leaks), EC-6 unchanged bulk opening/connectivity/watertightness/STL parity across R-EX1, R-BR1_8729, and R-G1_S13_combined, matching-checkout browser/API/SSE/ZIP/portable-lock verification (10/10 R3.3a, 9/9 T09, 3/3 R-BR1, 86 checkout tests), and historical Table S6 / B7 reconciliation passed completely with 0 software defects, 0 decision changes, and 0 aggregate timeout violations (all 60/60 runs freshly enforced by isolated child-process caps <= 300 s / 1,500 s, including CLI replays on R-ST1, R-EX1, R-RF1_X01, R-RF1_N02, and R-RF2). Unverified paths explicitly labeled: native bare-metal Linux, macOS, unpinned torch==2.16.0+cpu [search] extra (upstream linear_operator==0.6.1 incompatibility), and live CPU Bloch certify via CLI and MCP on the two heavy fixtures R-G2 and R-UE1 (where running all 3 interfaces in one case exceeds the frozen 1,500 s per-case CPU cap; Python API verified on both Windows and WSL2 Linux in 649-946 s).",
+  "s13_certificate_accuracy": {
+    "logged_safe_interval": [
+      0.2532920708676051,
+      0.4688636377464755
+    ],
+    "per_cell": {
+      "windows_v020": {
+        "logged_safe_interval": [
+          0.2532920708676051,
+          0.4688636377464755
+        ],
+        "replayed_safe_interval": [
+          0.2532920708676053,
+          0.46886363774646733
+        ],
+        "rel_err_lo": 8.766346461792446e-16,
+        "rel_err_hi": 1.7404077804402612e-14,
+        "max_rel_err": 1.7404077804402612e-14
+      },
+      "windows_cand": {
+        "logged_safe_interval": [
+          0.2532920708676051,
+          0.4688636377464755
+        ],
+        "replayed_safe_interval": [
+          0.2532920708676053,
+          0.4688636377464679
+        ],
+        "rel_err_lo": 8.766346461792446e-16,
+        "rel_err_hi": 1.6220126933354814e-14,
+        "max_rel_err": 1.6220126933354814e-14
+      },
+      "linux_v020": {
+        "logged_safe_interval": [
+          0.2532920708676051,
+          0.4688636377464755
+        ],
+        "replayed_safe_interval": [
+          0.2532920708676054,
+          0.46886363774648476
+        ],
+        "rel_err_lo": 1.3149519692688662e-15,
+        "rel_err_hi": 1.9771979546497813e-14,
+        "max_rel_err": 1.9771979546497813e-14
+      },
+      "linux_cand": {
+        "logged_safe_interval": [
+          0.2532920708676051,
+          0.4688636377464755
+        ],
+        "replayed_safe_interval": [
+          0.2532920708676054,
+          0.46886363774648465
+        ],
+        "rel_err_lo": 1.3149519692688662e-15,
+        "rel_err_hi": 1.9535189372288263e-14,
+        "max_rel_err": 1.9535189372288263e-14
+      }
+    },
+    "rel_err_hi_min": 1.6220126933354814e-14,
+    "rel_err_hi_max": 1.9771979546497813e-14
+  },
+  "s13_t32_exceedance": {
+    "per_cell": {
+      "windows_v020": {
+        "n_t32_over_tol": 1,
+        "max_entry": {
+          "seq": 5,
+          "tool": "evaluate",
+          "path": ".results[0].gaps[1].rel",
+          "log": 0.1874454785621597,
+          "replay": 0.1872193795033043,
+          "rel": 0.0012062123908762213,
+          "tol": 0.001
+        },
+        "max_rel_T32_detail": {
+          "seq": 5,
+          "tool": "evaluate",
+          "path": ".results[0].gaps[1].rel",
+          "log": 0.1874454785621597,
+          "replay": 0.1872193795033043,
+          "rel": 0.0012062123908762213,
+          "tol": 0.001
+        }
+      },
+      "windows_cand": {
+        "n_t32_over_tol": 1,
+        "max_entry": {
+          "seq": 5,
+          "tool": "evaluate",
+          "path": ".results[0].gaps[1].rel",
+          "log": 0.1874454785621597,
+          "replay": 0.1872193795033043,
+          "rel": 0.0012062123908762213,
+          "tol": 0.001
+        },
+        "max_rel_T32_detail": {
+          "seq": 5,
+          "tool": "evaluate",
+          "path": ".results[0].gaps[1].rel",
+          "log": 0.1874454785621597,
+          "replay": 0.1872193795033043,
+          "rel": 0.0012062123908762213,
+          "tol": 0.001
+        }
+      },
+      "linux_v020": {
+        "n_t32_over_tol": 1,
+        "max_entry": {
+          "seq": 5,
+          "tool": "evaluate",
+          "path": ".results[0].gaps[1].rel",
+          "log": 0.1874454785621597,
+          "replay": 0.1872193795033043,
+          "rel": 0.0012062123908762213,
+          "tol": 0.001
+        },
+        "max_rel_T32_detail": {
+          "seq": 5,
+          "tool": "evaluate",
+          "path": ".results[0].gaps[1].rel",
+          "log": 0.1874454785621597,
+          "replay": 0.1872193795033043,
+          "rel": 0.0012062123908762213,
+          "tol": 0.001
+        }
+      },
+      "linux_cand": {
+        "n_t32_over_tol": 1,
+        "max_entry": {
+          "seq": 5,
+          "tool": "evaluate",
+          "path": ".results[0].gaps[1].rel",
+          "log": 0.1874454785621597,
+          "replay": 0.1872193795033043,
+          "rel": 0.0012062123908762213,
+          "tol": 0.001
+        },
+        "max_rel_T32_detail": {
+          "seq": 5,
+          "tool": "evaluate",
+          "path": ".results[0].gaps[1].rel",
+          "log": 0.1874454785621597,
+          "replay": 0.1872193795033043,
+          "rel": 0.0012062123908762213,
+          "tol": 0.001
+        }
+      }
+    },
+    "rel_min": 0.0012062123908762213,
+    "rel_max": 0.0012062123908762213
+  },
+  "mpa_symmetry_zero_exceedance": {
+    "max_abs_mpa_overall": {
+      "cell": "linux_v020",
+      "case_id": "R-BR1_8729",
+      "abs_mpa": 6.110477072823872e-11,
+      "entry": {
+        "seq": 9,
+        "tool": "evaluate",
+        "path": ".results[0].C_MPa[3][4]",
+        "log": -6.080083933804216e-11,
+        "replay": -6.110477072823872e-11,
+        "rel": 3.039313901965683e-07,
+        "tol": 1e-08
+      }
+    },
+    "per_cell": {
+      "windows_v020": {
+        "R-BR1_8729": {
+          "n_entries": 24,
+          "max_rel_T64": 1.2085470049483588e-06,
+          "max_rel_entry": {
+            "seq": 9,
+            "tool": "evaluate",
+            "path": ".results[0].C_MPa[1][3]",
+            "log": 5.070685717883083e-12,
+            "replay": 6.2792327228314415e-12,
+            "rel": 1.2085470049483588e-06,
+            "tol": 1e-08
+          },
+          "max_abs_mpa": 6.080083933804216e-11,
+          "max_abs_entry": {
+            "seq": 9,
+            "tool": "evaluate",
+            "path": ".results[0].C_MPa[3][4]",
+            "log": -6.080083933804216e-11,
+            "replay": -6.047961574706633e-11,
+            "rel": 3.21223590975822e-07,
+            "tol": 1e-08
+          }
+        },
+        "R-G1_S13_combined": {
+          "n_entries": 24,
+          "max_rel_T64": 1.2259406407147808e-06,
+          "max_rel_entry": {
+            "seq": 5,
+            "tool": "evaluate",
+            "path": ".results[0].C_MPa[3][4]",
+            "log": -3.9602747159764623e-11,
+            "replay": -3.837680651904984e-11,
+            "rel": 1.2259406407147808e-06,
+            "tol": 1e-08
+          },
+          "max_abs_mpa": 3.9602747159764623e-11,
+          "max_abs_entry": {
+            "seq": 5,
+            "tool": "evaluate",
+            "path": ".results[0].C_MPa[3][4]",
+            "log": -3.9602747159764623e-11,
+            "replay": -3.837680651904984e-11,
+            "rel": 1.2259406407147808e-06,
+            "tol": 1e-08
+          }
+        }
+      },
+      "windows_cand": {
+        "R-BR1_8729": {
+          "n_entries": 24,
+          "max_rel_T64": 1.2085470049483588e-06,
+          "max_rel_entry": {
+            "seq": 9,
+            "tool": "evaluate",
+            "path": ".results[0].C_MPa[1][3]",
+            "log": 5.070685717883083e-12,
+            "replay": 6.2792327228314415e-12,
+            "rel": 1.2085470049483588e-06,
+            "tol": 1e-08
+          },
+          "max_abs_mpa": 6.080083933804216e-11,
+          "max_abs_entry": {
+            "seq": 9,
+            "tool": "evaluate",
+            "path": ".results[0].C_MPa[3][4]",
+            "log": -6.080083933804216e-11,
+            "replay": -6.047961574706633e-11,
+            "rel": 3.21223590975822e-07,
+            "tol": 1e-08
+          }
+        },
+        "R-G1_S13_combined": {
+          "n_entries": 24,
+          "max_rel_T64": 1.2259406407147808e-06,
+          "max_rel_entry": {
+            "seq": 5,
+            "tool": "evaluate",
+            "path": ".results[0].C_MPa[3][4]",
+            "log": -3.9602747159764623e-11,
+            "replay": -3.837680651904984e-11,
+            "rel": 1.2259406407147808e-06,
+            "tol": 1e-08
+          },
+          "max_abs_mpa": 3.9602747159764623e-11,
+          "max_abs_entry": {
+            "seq": 5,
+            "tool": "evaluate",
+            "path": ".results[0].C_MPa[3][4]",
+            "log": -3.9602747159764623e-11,
+            "replay": -3.837680651904984e-11,
+            "rel": 1.2259406407147808e-06,
+            "tol": 1e-08
+          }
+        }
+      },
+      "linux_v020": {
+        "R-BR1_8729": {
+          "n_entries": 24,
+          "max_rel_T64": 1.1414806579612084e-06,
+          "max_rel_entry": {
+            "seq": 9,
+            "tool": "evaluate",
+            "path": ".results[0].C_MPa[1][5]",
+            "log": -7.401171769871038e-12,
+            "replay": -6.2596911119098294e-12,
+            "rel": 1.1414806579612084e-06,
+            "tol": 1e-08
+          },
+          "max_abs_mpa": 6.110477072823872e-11,
+          "max_abs_entry": {
+            "seq": 9,
+            "tool": "evaluate",
+            "path": ".results[0].C_MPa[3][4]",
+            "log": -6.080083933804216e-11,
+            "replay": -6.110477072823872e-11,
+            "rel": 3.039313901965683e-07,
+            "tol": 1e-08
+          }
+        },
+        "R-G1_S13_combined": {
+          "n_entries": 22,
+          "max_rel_T64": 3.62317056004521e-07,
+          "max_rel_entry": {
+            "seq": 5,
+            "tool": "evaluate",
+            "path": ".results[0].C_MPa[3][4]",
+            "log": -3.9602747159764623e-11,
+            "replay": -3.92404301037601e-11,
+            "rel": 3.62317056004521e-07,
+            "tol": 1e-08
+          },
+          "max_abs_mpa": 3.9602747159764623e-11,
+          "max_abs_entry": {
+            "seq": 5,
+            "tool": "evaluate",
+            "path": ".results[0].C_MPa[3][4]",
+            "log": -3.9602747159764623e-11,
+            "replay": -3.92404301037601e-11,
+            "rel": 3.62317056004521e-07,
+            "tol": 1e-08
+          }
+        }
+      },
+      "linux_cand": {
+        "R-BR1_8729": {
+          "n_entries": 24,
+          "max_rel_T64": 1.1414806579612084e-06,
+          "max_rel_entry": {
+            "seq": 9,
+            "tool": "evaluate",
+            "path": ".results[0].C_MPa[1][5]",
+            "log": -7.401171769871038e-12,
+            "replay": -6.2596911119098294e-12,
+            "rel": 1.1414806579612084e-06,
+            "tol": 1e-08
+          },
+          "max_abs_mpa": 6.110477072823872e-11,
+          "max_abs_entry": {
+            "seq": 9,
+            "tool": "evaluate",
+            "path": ".results[0].C_MPa[3][4]",
+            "log": -6.080083933804216e-11,
+            "replay": -6.110477072823872e-11,
+            "rel": 3.039313901965683e-07,
+            "tol": 1e-08
+          }
+        },
+        "R-G1_S13_combined": {
+          "n_entries": 22,
+          "max_rel_T64": 3.62317056004521e-07,
+          "max_rel_entry": {
+            "seq": 5,
+            "tool": "evaluate",
+            "path": ".results[0].C_MPa[3][4]",
+            "log": -3.9602747159764623e-11,
+            "replay": -3.92404301037601e-11,
+            "rel": 3.62317056004521e-07,
+            "tol": 1e-08
+          },
+          "max_abs_mpa": 3.9602747159764623e-11,
+          "max_abs_entry": {
+            "seq": 5,
+            "tool": "evaluate",
+            "path": ".results[0].C_MPa[3][4]",
+            "log": -3.9602747159764623e-11,
+            "replay": -3.92404301037601e-11,
+            "rel": 3.62317056004521e-07,
+            "tol": 1e-08
+          }
+        }
+      }
+    }
+  },
+  "candidate_wheel": {
+    "filename": "amm-0.2.0-py3-none-any.whl",
+    "bytes": 138268,
+    "sha256": "fbf7d0fb06743dab53639ed43487e4a67b1aa7c257bba0df4c29c8960ee53617",
+    "member_count": 32,
+    "code_hash": "0830f186b1a0cd9d",
+    "checker_hash": "1eec0718a004752a",
+    "checker_files_exact_match_t22": true,
+    "web_dist_files": [
+      "dist/assets/index-D4vTY7j5.css",
+      "dist/assets/index-DKRIzd85.js",
+      "dist/index.html"
+    ],
+    "author_machine_path_hits": {
+      "app/server.py": {
+        "C:/AI": 0,
+        "C:\\AI": 0,
+        "nbbll": 0
+      },
+      "app/live.py": {
+        "C:/AI": 0,
+        "C:\\AI": 0,
+        "nbbll": 0
+      },
+      "docs/install.md": {
+        "C:/AI": 0,
+        "C:\\AI": 0,
+        "nbbll": 0
+      },
+      "docs/limitations.md": {
+        "C:/AI": 0,
+        "C:\\AI": 0,
+        "nbbll": 0
+      }
+    }
+  },
+  "archived_v020_wheel": {
+    "filename": "amm-0.2.0-py3-none-any.whl",
+    "bytes": 114328,
+    "sha256": "4a300c5e3a2ffc78586d29d78b261a771e420be27056ff3a8140f0827078b31a",
+    "code_hash": "bb1a90cdc52b7f93",
+    "checker_hash": "f99ce2b2f65d7630"
+  },
+  "installed_wheel_matrix": {
+    "windows_v020": {
+      "platform": "windows",
+      "artifact": "v020",
+      "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+      "torch_version": "2.15.0+cpu",
+      "cuda_available": false,
+      "mkl_cbwr_status": "65538",
+      "code_hash": "bb1a90cdc52b7f93",
+      "checker_hash": "f99ce2b2f65d7630",
+      "import_isolation_passed": true,
+      "data_verify_ok": true,
+      "missing_data_error_ok": true,
+      "python_api_passed": true,
+      "cli_passed": true,
+      "mcp_passed": true,
+      "pytest_counts": {
+        "passed": 120,
+        "failed": 0,
+        "skipped": 3,
+        "deselected": 1
+      },
+      "pytest_command": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\envs\\win_v020\\Scripts\\python.exe -I -m pytest -q -m not gpu -rs --durations=10 -p no:cacheprovider tests",
+      "pytest_seconds": 451.9,
+      "tpms_bottleneck_M11": 0.07223602540027595,
+      "contract_overall_passed": true,
+      "replay_class_counts": {
+        "exact": 5,
+        "within_tolerance": 4,
+        "expected_change": 4,
+        "unexplained_difference": 2,
+        "unverified": 0
+      },
+      "replay_total_cases": 15,
+      "replay_all_explained": false,
+      "replay_all_enforced_by_worker_timeout": true,
+      "replay_enforced_caps_seconds": {
+        "bloch": 1500,
+        "fast": 300
+      },
+      "r_rf2_cli_replay_exact": true,
+      "r_rf2_cli_parity_ok": true,
+      "r_g2_surfaces_tested": [
+        "python_api"
+      ],
+      "r_g2_unverified_surfaces": [
+        "cli",
+        "mcp"
+      ],
+      "r_g2_max_rel_T64": 7.959995328383656e-16,
+      "r_g2_seconds": 931.78,
+      "r_ue1_surfaces_tested": [
+        "python_api"
+      ],
+      "r_ue1_unverified_surfaces": [
+        "cli",
+        "mcp"
+      ],
+      "r_ue1_safe_interval": [
+        null,
+        0.6068935919165972
+      ],
+      "r_ue1_edge_status": null,
+      "r_ue1_seconds": 670.29,
+      "r_g1_s13_max_rel_T64": 1.2259406407147808e-06,
+      "r_g1_s13_max_rel_T32": 0.0012062123908762213,
+      "r_g1_s13_max_rel_T32_detail": {
+        "seq": 5,
+        "tool": "evaluate",
+        "path": ".results[0].gaps[1].rel",
+        "log": 0.1874454785621597,
+        "replay": 0.1872193795033043,
+        "rel": 0.0012062123908762213,
+        "tol": 0.001
+      },
+      "r_g1_s13_certify_safe_interval": [
+        0.2532920708676053,
+        0.46886363774646733
+      ],
+      "r_g1_s13_certify_rel_err": 1.7404077804402612e-14,
+      "r_g1_s13_decision_changes": [],
+      "r_br1_8729_classification": "unexplained_difference",
+      "r_br1_8729_max_rel_T64": 1.2085470049483588e-06,
+      "r_br1_8729_all_over_tol_mpa_sym_zeros": true,
+      "ec6_unchanged_parity_cases": {}
+    },
+    "windows_cand": {
+      "platform": "windows",
+      "artifact": "cand",
+      "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+      "torch_version": "2.15.0+cpu",
+      "cuda_available": false,
+      "mkl_cbwr_status": "65538",
+      "code_hash": "0830f186b1a0cd9d",
+      "checker_hash": "1eec0718a004752a",
+      "import_isolation_passed": true,
+      "data_verify_ok": true,
+      "missing_data_error_ok": true,
+      "python_api_passed": true,
+      "cli_passed": true,
+      "mcp_passed": true,
+      "pytest_counts": {
+        "passed": 172,
+        "failed": 0,
+        "skipped": 4,
+        "deselected": 1
+      },
+      "pytest_command": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\envs\\win_cand\\Scripts\\python.exe -I -m pytest -q -m not gpu -rs --durations=10 -p no:cacheprovider tests",
+      "pytest_seconds": 549.65,
+      "tpms_bottleneck_M11": 0.05661102540027595,
+      "contract_overall_passed": true,
+      "replay_class_counts": {
+        "exact": 4,
+        "within_tolerance": 2,
+        "expected_change": 7,
+        "unexplained_difference": 2,
+        "unverified": 0
+      },
+      "replay_total_cases": 15,
+      "replay_all_explained": false,
+      "replay_all_enforced_by_worker_timeout": true,
+      "replay_enforced_caps_seconds": {
+        "bloch": 1500,
+        "fast": 300
+      },
+      "r_rf2_cli_replay_exact": true,
+      "r_rf2_cli_parity_ok": true,
+      "r_g2_surfaces_tested": [
+        "python_api"
+      ],
+      "r_g2_unverified_surfaces": [
+        "cli",
+        "mcp"
+      ],
+      "r_g2_max_rel_T64": 7.959995328383656e-16,
+      "r_g2_seconds": 946.21,
+      "r_ue1_surfaces_tested": [
+        "python_api"
+      ],
+      "r_ue1_unverified_surfaces": [
+        "cli",
+        "mcp"
+      ],
+      "r_ue1_safe_interval": [
+        null,
+        null
+      ],
+      "r_ue1_edge_status": "unresolved",
+      "r_ue1_seconds": 654.9,
+      "r_g1_s13_max_rel_T64": 1.2259406407147808e-06,
+      "r_g1_s13_max_rel_T32": 0.0012062123908762213,
+      "r_g1_s13_max_rel_T32_detail": {
+        "seq": 5,
+        "tool": "evaluate",
+        "path": ".results[0].gaps[1].rel",
+        "log": 0.1874454785621597,
+        "replay": 0.1872193795033043,
+        "rel": 0.0012062123908762213,
+        "tol": 0.001
+      },
+      "r_g1_s13_certify_safe_interval": [
+        0.2532920708676053,
+        0.4688636377464679
+      ],
+      "r_g1_s13_certify_rel_err": 1.6220126933354814e-14,
+      "r_g1_s13_decision_changes": [],
+      "r_br1_8729_classification": "unexplained_difference",
+      "r_br1_8729_max_rel_T64": 1.2085470049483588e-06,
+      "r_br1_8729_all_over_tol_mpa_sym_zeros": true,
+      "ec6_unchanged_parity_cases": {
+        "R-EX1": true,
+        "R-BR1_8729": true,
+        "R-G1_S13_combined": true
+      }
+    },
+    "linux_v020": {
+      "platform": "linux",
+      "artifact": "v020",
+      "python": "3.12.3 (main, Jul 15 2026, 23:46:41) [GCC 13.3.0]",
+      "torch_version": "2.15.0+cpu",
+      "cuda_available": false,
+      "mkl_cbwr_status": "65538",
+      "code_hash": "bb1a90cdc52b7f93",
+      "checker_hash": "f99ce2b2f65d7630",
+      "import_isolation_passed": true,
+      "data_verify_ok": true,
+      "missing_data_error_ok": true,
+      "python_api_passed": true,
+      "cli_passed": true,
+      "mcp_passed": true,
+      "pytest_counts": {
+        "passed": 120,
+        "failed": 0,
+        "skipped": 3,
+        "deselected": 1
+      },
+      "pytest_command": "/tmp/amm_t12_v020/bin/python -I -m pytest -q -m not gpu -rs --durations=10 -p no:cacheprovider tests",
+      "pytest_seconds": 426.08,
+      "tpms_bottleneck_M11": 0.07223602540027595,
+      "contract_overall_passed": true,
+      "replay_class_counts": {
+        "exact": 5,
+        "within_tolerance": 4,
+        "expected_change": 4,
+        "unexplained_difference": 2,
+        "unverified": 0
+      },
+      "replay_total_cases": 15,
+      "replay_all_explained": false,
+      "replay_all_enforced_by_worker_timeout": true,
+      "replay_enforced_caps_seconds": {
+        "bloch": 1500,
+        "fast": 300
+      },
+      "r_rf2_cli_replay_exact": true,
+      "r_rf2_cli_parity_ok": true,
+      "r_g2_surfaces_tested": [
+        "python_api"
+      ],
+      "r_g2_unverified_surfaces": [
+        "cli",
+        "mcp"
+      ],
+      "r_g2_max_rel_T64": 5.571996729868528e-15,
+      "r_g2_seconds": 938.82,
+      "r_ue1_surfaces_tested": [
+        "python_api"
+      ],
+      "r_ue1_unverified_surfaces": [
+        "cli",
+        "mcp"
+      ],
+      "r_ue1_safe_interval": [
+        null,
+        0.6068935919166044
+      ],
+      "r_ue1_edge_status": null,
+      "r_ue1_seconds": 648.68,
+      "r_g1_s13_max_rel_T64": 3.62317056004521e-07,
+      "r_g1_s13_max_rel_T32": 0.0012062123908762213,
+      "r_g1_s13_max_rel_T32_detail": {
+        "seq": 5,
+        "tool": "evaluate",
+        "path": ".results[0].gaps[1].rel",
+        "log": 0.1874454785621597,
+        "replay": 0.1872193795033043,
+        "rel": 0.0012062123908762213,
+        "tol": 0.001
+      },
+      "r_g1_s13_certify_safe_interval": [
+        0.2532920708676054,
+        0.46886363774648476
+      ],
+      "r_g1_s13_certify_rel_err": 1.9771979546497813e-14,
+      "r_g1_s13_decision_changes": [],
+      "r_br1_8729_classification": "unexplained_difference",
+      "r_br1_8729_max_rel_T64": 1.1414806579612084e-06,
+      "r_br1_8729_all_over_tol_mpa_sym_zeros": true,
+      "ec6_unchanged_parity_cases": {}
+    },
+    "linux_cand": {
+      "platform": "linux",
+      "artifact": "cand",
+      "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+      "torch_version": "2.15.0+cpu",
+      "cuda_available": false,
+      "mkl_cbwr_status": "65538",
+      "code_hash": "0830f186b1a0cd9d",
+      "checker_hash": "1eec0718a004752a",
+      "import_isolation_passed": true,
+      "data_verify_ok": true,
+      "missing_data_error_ok": true,
+      "python_api_passed": true,
+      "cli_passed": true,
+      "mcp_passed": true,
+      "pytest_counts": {
+        "passed": 172,
+        "failed": 0,
+        "skipped": 4,
+        "deselected": 1
+      },
+      "pytest_command": "/tmp/amm_t12_cand/bin/python -I -m pytest -q -m not gpu -rs --durations=10 -p no:cacheprovider tests",
+      "pytest_seconds": 493.21,
+      "tpms_bottleneck_M11": 0.05661102540027595,
+      "contract_overall_passed": true,
+      "replay_class_counts": {
+        "exact": 4,
+        "within_tolerance": 2,
+        "expected_change": 7,
+        "unexplained_difference": 2,
+        "unverified": 0
+      },
+      "replay_total_cases": 15,
+      "replay_all_explained": false,
+      "replay_all_enforced_by_worker_timeout": true,
+      "replay_enforced_caps_seconds": {
+        "bloch": 1500,
+        "fast": 300
+      },
+      "r_rf2_cli_replay_exact": true,
+      "r_rf2_cli_parity_ok": true,
+      "r_g2_surfaces_tested": [
+        "python_api"
+      ],
+      "r_g2_unverified_surfaces": [
+        "cli",
+        "mcp"
+      ],
+      "r_g2_max_rel_T64": 5.571996729868528e-15,
+      "r_g2_seconds": 926.68,
+      "r_ue1_surfaces_tested": [
+        "python_api"
+      ],
+      "r_ue1_unverified_surfaces": [
+        "cli",
+        "mcp"
+      ],
+      "r_ue1_safe_interval": [
+        null,
+        null
+      ],
+      "r_ue1_edge_status": "unresolved",
+      "r_ue1_seconds": 650.4,
+      "r_g1_s13_max_rel_T64": 3.62317056004521e-07,
+      "r_g1_s13_max_rel_T32": 0.0012062123908762213,
+      "r_g1_s13_max_rel_T32_detail": {
+        "seq": 5,
+        "tool": "evaluate",
+        "path": ".results[0].gaps[1].rel",
+        "log": 0.1874454785621597,
+        "replay": 0.1872193795033043,
+        "rel": 0.0012062123908762213,
+        "tol": 0.001
+      },
+      "r_g1_s13_certify_safe_interval": [
+        0.2532920708676054,
+        0.46886363774648465
+      ],
+      "r_g1_s13_certify_rel_err": 1.9535189372288263e-14,
+      "r_g1_s13_decision_changes": [],
+      "r_br1_8729_classification": "unexplained_difference",
+      "r_br1_8729_max_rel_T64": 1.1414806579612084e-06,
+      "r_br1_8729_all_over_tol_mpa_sym_zeros": true,
+      "ec6_unchanged_parity_cases": {
+        "R-EX1": true,
+        "R-BR1_8729": true,
+        "R-G1_S13_combined": true
+      }
+    }
+  },
+  "unpinned_linux_torch216_finding": {
+    "finding": "Unpinned Linux CPU install resolved torch==2.16.0+cpu from https://download.pytorch.org/whl/cpu, which removed torch.jit.script and broke upstream linear_operator==0.6.1 (required by optional [search] extra gpytorch==1.15.2 / botorch==0.18.1) during pytest collection of tests/test_search.py.",
+    "core_contract_status_on_torch216": "import_isolation=True, identity=True, python_api=True, cli=True, mcp=True on BOTH v020 and cand wheels.",
+    "remediation_tested_separately": "Clean Linux WSL2 installs re-executed with torch==2.15.0 (from https://download.pytorch.org/whl/cpu, matching Windows torch==2.15.0 and historical B6/B7 torch==2.15.0+cpu) without modifying either wheel."
+  },
+  "matching_checkout_browser_verification": {
+    "surface_type": "matching_checkout_not_installed_wheel",
+    "browser": "msedge.exe",
+    "r33a_passed": "10/10",
+    "t09_passed": "9/9",
+    "r_br1_passed": "3/3",
+    "portable_lock_passed": true,
+    "merged_checkout_pytest": "86 passed in 157.14s (0:02:37)",
+    "overall_passed": true
+  },
+  "historical_reconciliation_summary": {
+    "submitted_table_s6_rows": 7,
+    "reconciled_strata_count": 11,
+    "omitted_strata_restored": [
+      "v2_main_sessions",
+      "v2_additional_probes",
+      "probe_old",
+      "release_reference"
+    ],
+    "v2_main": {
+      "total": 170,
+      "exact": 170,
+      "calls": 937
+    },
+    "v2_additional_probes": {
+      "total": 3,
+      "exact": 1,
+      "differing": 2
+    },
+    "probe_old": {
+      "total": 5,
+      "exact": 0,
+      "calls": 58,
+      "numeric_differences": 0,
+      "decision_changes": 0
+    },
+    "b6_vs_b7_vs_v020_reconciled": true
+  },
+  "platform_availability": {
+    "windows_clean_venv": {
+      "status": "available",
+      "base_python": "C:\\Users\\nbbll\\anaconda3\\python.exe (Python 3.11.5)",
+      "os": "Windows 11 x86-64",
+      "gpu_mode": "CPU-only (CUDA_VISIBLE_DEVICES=-1, torch CPU wheel)"
+    },
+    "docker_linux_container": {
+      "status": "unavailable",
+      "probe_command": "docker info",
+      "probe_exit": 1,
+      "diagnostic": "Docker CLI 29.9.2 installed, but Docker Desktop daemon is stopped (failed to connect to npipe:////./pipe/dockerDesktopLinuxEngine; wsl -l -v reports docker-desktop Stopped). Per ANALYSIS_PLAN Section 4.2 step 2, fell back cleanly to WSL2 Ubuntu-24.04."
+    },
+    "wsl2_ubuntu_24_04": {
+      "status": "available",
+      "probe_command": "wsl -d Ubuntu-24.04 -- uname -a; python3 --version",
+      "kernel": "Linux YSL 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC x86_64 GNU/Linux",
+      "python": "Python 3.12.3",
+      "venv_bootstrap": "System python3-venv/python3-pip apt packages absent; clean isolated throwaway venvs created strictly under /tmp/amm_t12_<artifact> via `python3 -m venv --without-pip` + `get-pip.py` (zero host OS or /usr modifications), deleted after copying outputs.",
+      "gpu_mode": "CPU-only (CUDA_VISIBLE_DEVICES=-1, torch from https://download.pytorch.org/whl/cpu)"
+    },
+    "native_bare_metal_linux": {
+      "status": "unverified",
+      "reason": "Not present on this workstation; WSL2 Ubuntu-24.04 is transparently labeled as WSL2 Linux, never native bare-metal Linux."
+    },
+    "macos": {
+      "status": "unverified",
+      "reason": "Not present on this workstation (and Intel MKL x86-64 requirement excludes Apple silicon)."
+    }
+  },
+  "immutable_parent_files_verified_untouched": {
+    "C:\\AI\\AgenticMetamaterials\\results\\software\\b7\\T14_b7.csv": {
+      "bytes": 723,
+      "sha256": "0b91fd04c0573777b9ea28dbdf4fc6cfdd4d4c80e240f766bad4905985bce1f0",
+      "unchanged": true
+    },
+    "C:\\AI\\AgenticMetamaterials\\results\\verification\\v10\\T15_v10.csv": {
+      "bytes": 4236,
+      "sha256": "eb54b606e16b5269a1683779262d64a2cde612eca67394a2bc29772eb56f0d2f",
+      "unchanged": true
+    },
+    "C:\\AI\\AgenticMetamaterials\\results\\verification\\v2\\replays.csv": {
+      "bytes": 28641,
+      "sha256": "554c212f53932c68c9e5f7a2249d41f2e4b8b97e01cc96a10c09bc9d9464dcbe",
+      "unchanged": true
+    },
+    "C:\\AI\\AgenticMetamaterials\\release\\dist\\amm-0.2.0-py3-none-any.whl": {
+      "bytes": 114328,
+      "sha256": "4a300c5e3a2ffc78586d29d78b261a771e420be27056ff3a8140f0827078b31a",
+      "unchanged": true
+    }
+  },
+  "cleanup": {
+    "removed_throwaway_dirs": [
+      "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\envs",
+      "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T12\\neutral_cwd"
+    ],
+    "wsl_tmp_leftovers": []
+  }
+}

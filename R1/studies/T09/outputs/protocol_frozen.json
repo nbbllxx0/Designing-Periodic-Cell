@@ -1,0 +1,108 @@
+{
+  "protocol_name": "T09_connector_and_void_screening_protocol",
+  "status": "frozen_before_engineering_grading",
+  "representations": {
+    "voxel_solid": "Binary voxel union {field >= 0.5} from cleaned anti-aliased solid_field at resolution n and diagonal grid phase p in {0.0, 0.25} (shift = p / n along x, y, z).",
+    "exported_contour": "Triangulated marching-cubes surface (Lewiner, level = 0.5) extracted from the continuous cleaned solid_field; explicitly labeled as a distinct representation from the binary voxel solid."
+  },
+  "geometry_specific_spans": {
+    "cube_bars": {
+      "family": "resonator",
+      "connector_class": "square_axis_aligned",
+      "connectors": "3 axis-aligned square bars along x, y, z through cell center (0.5, 0.5, 0.5).",
+      "span_definition": "Along each axis d in {x, y, z}, u_d = (x_d - 0.5) mod 1; core face at s_junc = c / 2; interior straight-span voxel slices satisfy s_junc + 0.5*h < u_d < 1 - s_junc - 0.5*h; nominal width w_nom = w * a.",
+      "junction_definition": "Collar slices within |u_d - s_junc| <= 1.5*h and |u_d - (1 - s_junc)| <= 1.5*h; checked separately for 3D face-connectivity to the core and no-necking (D_junc_min >= D_span_min).",
+      "transverse_metric": "Exact continuous 2D largest inscribed disk diameter D_ins of the 2D connected solid cross-section containing the bar centerline, minimized over all interior span slices and all 3 bars (equals side length w for a square and min(w1, w2) for a rectangle)."
+    },
+    "sphere_ligaments": {
+      "family": "resonator",
+      "connector_class": "round_axis_aligned",
+      "connectors": "3 axis-aligned circular ligaments along x, y, z through cell center (0.5, 0.5, 0.5).",
+      "span_definition": "Along each axis d in {x, y, z}, sphere-cylinder intersection at s_junc = sqrt(c^2 - (w/2)^2) (requires c > w/2 and 1 - 2*s_junc > 2*h, else unresolved); interior straight-span voxel slices satisfy s_junc + 0.5*h < u_d < 1 - s_junc - 0.5*h; nominal diameter w_nom = w * a.",
+      "junction_definition": "Collar slices within |u_d - s_junc| <= 1.5*h and |u_d - (1 - s_junc)| <= 1.5*h; checked separately for 3D face-connectivity to the core sphere and no-necking.",
+      "transverse_metric": "Exact continuous 2D largest inscribed disk diameter D_ins of the 2D connected solid cross-section containing the ligament centerline, minimized over all interior span slices and all 3 ligaments."
+    },
+    "sc": {
+      "family": "struts",
+      "connector_class": "round_axis_aligned",
+      "connectors": "3 axis-aligned circular struts along x, y, z through (0.5, 0.5, 0.5).",
+      "span_definition": "s_junc = sqrt(R^2 - r^2) if R > r else r; interior straight-span voxel slices satisfy s_junc + 0.5*h < u_d < 1 - s_junc - 0.5*h; nominal diameter 2*r*a.",
+      "junction_definition": "Collar slices within 1.5*h of s_junc and 1 - s_junc; checked separately for connectivity and no-necking.",
+      "transverse_metric": "Exact continuous 2D largest inscribed disk diameter D_ins of the 2D connected cross-section containing the strut centerline."
+    },
+    "octet": {
+      "family": "struts",
+      "connector_class": "round_oblique",
+      "connectors": "24 unique periodic circular struts along <110> directions of node-to-node length L = 1/sqrt(2).",
+      "span_definition": "s_junc = sqrt(R^2 - r^2) if R > r else sqrt(3)*r; interior straight span [s_junc + 0.5*h, L - s_junc - 0.5*h] (requires length > h and positive clearance > h to distinct neighboring struts, else unresolved); nominal diameter 2*r*a.",
+      "junction_definition": "Oblique transverse slices in [s_junc - h, s_junc + h] and [L - s_junc - h, L - s_junc + h] checked for continuous solid cross-section into the nodal sphere and no-necking.",
+      "transverse_metric": "Oblique perpendicular plane slices P(s) spaced by 0.5*h along every unique periodic strut, sampling the periodic binary voxel union at sub-voxel spacing h/4 inside local window R_win = min(1.5*r + 2*h, 0.85 * min_neighbor_clearance), extracting the 2D connected component containing the strut axis and computing its 2D largest inscribed disk diameter D_ins."
+    },
+    "bcc": {
+      "family": "struts",
+      "connector_class": "round_oblique",
+      "connectors": "4 unique periodic circular struts along <111> directions of node-to-node length L = sqrt(3)/2.",
+      "span_definition": "s_junc = sqrt(R^2 - r^2) if R > r else sqrt(2)*r; interior straight span [s_junc + 0.5*h, L - s_junc - 0.5*h]; nominal diameter 2*r*a.",
+      "junction_definition": "Oblique transverse slices in [s_junc - h, s_junc + h] and [L - s_junc - h, L - s_junc + h] checked for connectivity and no-necking.",
+      "transverse_metric": "Same oblique perpendicular plane-slice D_ins metric as octet."
+    },
+    "tpms": {
+      "family": "tpms",
+      "connector_class": "unresolved_curved",
+      "connectors": "None (continuous curved triply-periodic minimal surface without straight connector spans).",
+      "span_definition": "Unresolved: no qualified straight-span connector metric.",
+      "junction_definition": "Not applicable (unresolved).",
+      "transverse_metric": "Marked unresolved (passed=null, resolved=false); cannot produce a complete pass."
+    }
+  },
+  "analytic_control_suite": {
+    "square_axis_aligned": {
+      "kind": "cube_bars",
+      "c": 0.80,
+      "widths_a": [0.035, 0.040, 0.045, 0.050, 0.055, 0.065, 0.070, 0.075],
+      "note": "All widths have bar volume < 1% of total solid (0.14%-0.65%), strictly excluding engineering value w=0.060 from calibration."
+    },
+    "round_axis_aligned": {
+      "kind": "sphere_ligaments",
+      "c": 0.45,
+      "widths_a": [0.035, 0.040, 0.045, 0.050, 0.055, 0.065, 0.070, 0.080, 0.095],
+      "note": "All widths have ligament volume < 1% of total solid (0.08%-0.58%), strictly excluding engineering value w=0.108696 from calibration."
+    },
+    "round_oblique": {
+      "kind": "octet",
+      "R": 0.20,
+      "radii_a": [0.035, 0.045, 0.055, 0.065, 0.070],
+      "note": "Strut diameters 2r in [0.070, 0.140] a with positive neighbor clearance at R=0.20, strictly excluding engineering value r=0.05913 from calibration (r=0.080 has adjacent struts overlapping at R=0.20)."
+    },
+    "grids": [64, 96, 128],
+    "screening_phases": [0.0, 0.25],
+    "alignment_sensitivity_phases": [0.0, 0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875],
+    "calibration_rule": "For each connector class, compute E_ctrl_vox = ceil_to_0.05(max |d_meas - w_nom| / h) over all resolved control measurements (w_nom * n >= 3.0 voxels) across grids {64, 96, 128} and full 8-phase alignment sweep."
+  },
+  "empirical_envelope": {
+    "inputs": "Two finest grids (n_prev, n_fine) and phases p in {0.0, 0.25}, plus class-specific calibrated control error E_ctrl_vox.",
+    "formulas": {
+      "d_eff(n, p)": "min(D_span_min(n, p), D_junc_min(n, p)) if span and junctions are connected, else 0.0",
+      "d_mid": "0.5 * (d_eff(n_fine, 0.0) + d_eff(n_fine, 0.25))",
+      "u_phase": "0.5 * |d_eff(n_fine, 0.25) - d_eff(n_fine, 0.0)|",
+      "u_grid": "max(|d_eff(n_fine, 0.0) - d_eff(n_prev, 0.0)|, |d_eff(n_fine, 0.25) - d_eff(n_prev, 0.25)|)",
+      "u_ctrl": "E_ctrl_vox * (a_mm / n_fine)",
+      "U_halfwidth": "u_phase + u_grid + u_ctrl",
+      "envelope_lo_mm": "max(0.0, d_mid - U_halfwidth)",
+      "envelope_hi_mm": "d_mid + U_halfwidth"
+    },
+    "grading_rule": {
+      "pass": "envelope_lo_mm > printer_limit_mm (and span and junctions connected)",
+      "fail": "envelope_hi_mm < printer_limit_mm (or disconnected across finest grids)",
+      "unresolved": "envelope_lo_mm <= printer_limit_mm <= envelope_hi_mm, or missing cell_size/limit, or unqualified/degenerate span"
+    },
+    "n192_trigger_rule": "Run n=192 (phases 0.0 and 0.25, paired with n_prev=128) only as a run-local analysis for an engineering case/limit pair that remains unresolved at (96, 128) and is computationally feasible."
+  },
+  "production_screening_semantics": {
+    "required_checks": ["solid", "connector", "void", "tiled_connectivity", "watertight"],
+    "live_grid_pair": "For requested screening resolution n_fine, evaluate connector span on (n_prev, n_fine) with PREV_GRID = {192:128, 128:96, 96:64, 64:48, 48:32, 32:24} (fallback max(16, (3*n_fine)//4)) and phases {0.0, 0.25}.",
+    "pass_rule": "passed = True if and only if complete = True and all five required checks have passed = True.",
+    "complete_rule": "complete = True if and only if all five required checks are present and resolved (passed is not None).",
+    "status_rule": "'fail' if any required check has passed=False; else 'unresolved' if any required check has passed=None (incomplete); else 'pass'."
+  }
+}

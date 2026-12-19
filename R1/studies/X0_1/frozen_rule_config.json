@@ -1,0 +1,78 @@
+{
+  "rule_id": "X0_1_phase_averaged_phase_spread_guarded_v1",
+  "executable_identity": {
+    "checker_hash": "75450a6de4efa47a",
+    "checker_files": [
+      "__init__.py",
+      "_runtime.py",
+      "bloch.py",
+      "certify.py",
+      "edge_projection.py",
+      "fem.py",
+      "geometry.py",
+      "homog.py",
+      "pardiso.py",
+      "progress.py",
+      "units.py"
+    ],
+    "code_tree_sha256": "dd2fb32f18bb5fc7a9d46af86bf9c168ec34c98452f417d5fd21a96fbeb6e2e6",
+    "n_files": 84
+  },
+  "feature_rule": {
+    "FEATURE_MIN_VOXELS": 3.0,
+    "tpms_bottleneck_convention": "-0.5 halfway-interface",
+    "feature_prerequisite_for_public_endpoints_and_fit_verdicts": true,
+    "independent_geometry_and_bound_refutations_preserved": true
+  },
+  "bloch_gap_rule": {
+    "counted_resolutions": [
+      20,
+      30
+    ],
+    "edge_only_resolutions": [
+      40
+    ],
+    "extra_grid_phases_all_resolutions": [
+      0.25,
+      0.5
+    ],
+    "phase_averaging_mode": "equal-weight mean over {0.0, 0.25, 0.5} at all 3 resolutions (mirroring static_convergence); legacy single-resolution fallback preserves phase-spread-inclusive guard",
+    "wave_vector_set": "K37 (n_path=4 [21] + n_interior=10 [seed=0] + 6 GPU adversarial [n=10, seed=11])",
+    "CONVERGENCE_SAFETY": 2.0,
+    "P_MAX": 2.0,
+    "P_MIN": 0.25,
+    "P_UPPER_SEARCH": 8.0,
+    "PHASE_GROWTH_FACTOR": 3.0,
+    "fitted_order_remainder": "e_fit = max(|d23| * h3^pu / (h2^pu - h3^pu), |d13| * h3^pu / (h1^pu - h3^pu))",
+    "fitted_order_error_allowance": "err = e_fit + P_guard, where P_guard = max(P2, P3) in 3-res mode (P2 in legacy)",
+    "phase_noise_gate": "P_noise = P3 in 3-res mode (P2 in legacy); admitted only when not drifting monotonically toward claim and |d12|, |d23| <= safety * P_noise, with err = max(|d23|, P_guard)",
+    "band_index_count_check_on_edge_and_phase_solves": true,
+    "abstention_triggers": [
+      "load-path feature < 3 voxels at finest resolution (central edge_projection)",
+      "inertia count failure or density_spread > 0.01 at counted resolutions",
+      "mode crossing claim endpoint (count != below_band, odd count, or perturbed pivot) on any edge or phase solve",
+      "finest-mesh phase-spread growth P3 > 3.0 * max(P2, 1e-4 * max(|m3|, 1.0)) and P3 > |d23|",
+      "monotone drift toward claim without admissible convergence order p in [0.25, 8.0]",
+      "non-monotone or inconsistent refinement exceeding safety * P_noise",
+      "crossed reliance limits (safe_lo >= safe_hi -> edge_status='empty', safe_interval=[null, null])"
+    ],
+    "diagnostic_vs_reliance_separation": {
+      "diagnostics_only": [
+        "convergence.edges",
+        "convergence.phase_edges",
+        "convergence.phase_edges_by_res",
+        "convergence.edge_search",
+        "lower_edge/upper_edge phase_means, phase_spreads_by_res, p, extrapolated",
+        "adversarial.search_edges"
+      ],
+      "user_reliance_limits": [
+        "safe_interval (exposed only when feature, counts, band-index, and guard pass)",
+        "margins (exposed only when edge_status == 'resolved')",
+        "verdict (certified / refuted / undetermined)"
+      ]
+    }
+  },
+  "reference_contract_sha256": "7de903a55a4116e878a2b0d83d4109b701302aed9073e0ca8a8e6130da2bd0c9",
+  "config_identity_sha256": "cf96ae22fd183480ff6e64f4ce25ffd1d9de6e739fb21983eb69c322535274da",
+  "config_identity_short16": "cf96ae22fd183480"
+}

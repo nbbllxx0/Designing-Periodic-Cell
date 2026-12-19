@@ -1,0 +1,5 @@
+comparator,n_cells,false_acc,false_n,true_acc,true_n
+Submitted gap guard (released edge rules),5,0,50,3,23
+Unguarded finest edges (37 sampled k),5,2,50,22,23
+"Fitted-order GCI (Fs=1.25, fallback p=1, Fs=3)",5,0,50,13,23
+"First-order GCI (p=1, Fs=3)",5,0,50,1,23

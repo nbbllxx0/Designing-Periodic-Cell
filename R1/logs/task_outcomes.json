@@ -1,0 +1,147 @@
+{
+  "release_baseline": "v0.2.0",
+  "revision_round": 1,
+  "audit_status": "ship",
+  "tasks": {
+    "T01": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    },
+    "T02": {
+      "usable": true,
+      "outcome": "partly_supports",
+      "status": "done"
+    },
+    "T03": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    },
+    "T04": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    },
+    "T05": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    },
+    "T06": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    },
+    "T07": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    },
+    "T08": {
+      "usable": true,
+      "outcome": "contradicts",
+      "status": "done"
+    },
+    "T09": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    },
+    "T10": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    },
+    "T11": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    },
+    "T12": {
+      "usable": true,
+      "outcome": "contradicts",
+      "status": "done"
+    },
+    "T14": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    },
+    "T15": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    },
+    "T16": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    },
+    "T17": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    },
+    "T18": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    },
+    "T19": {
+      "usable": true,
+      "outcome": "inconclusive",
+      "status": "done"
+    },
+    "T20": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    },
+    "T21": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    },
+    "T22": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    },
+    "X0_1": {
+      "usable": true,
+      "outcome": "partly_supports",
+      "status": "done"
+    },
+    "X0_2": {
+      "usable": true,
+      "outcome": "partly_supports",
+      "status": "done"
+    },
+    "X0_3": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    },
+    "X0_4": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    },
+    "X0_5": {
+      "usable": true,
+      "outcome": "partly_supports",
+      "status": "done"
+    },
+    "X0_6": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    },
+    "X0_7": {
+      "usable": true,
+      "outcome": "supports",
+      "status": "done"
+    }
+  }
+}

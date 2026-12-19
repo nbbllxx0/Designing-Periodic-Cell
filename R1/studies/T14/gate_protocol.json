@@ -1,0 +1,122 @@
+{
+  "task_id": "T14",
+  "purpose": "Pre-specified exact-box subgate protocol for cube-and-bars cell (c=0.6191, w=0.0657, nu=0.3) using the T01-qualified isolated scikit-fem Q2 hexahedral + MKL PARDISO backend. Frozen before executing any eigenvalue solves.",
+  "scope_note": "A box gate pass is feasibility, pairing, indexing, and resource-headroom evidence only. It does not replace full wave-vector extrema search, reference extrapolation, or claim grading (handled downstream in T03, T21, and T08).",
+  "cell_specification": {
+    "family": "resonator",
+    "kind": "cube_bars",
+    "c": 0.6191,
+    "w": 0.0657,
+    "nu": 0.3,
+    "E_s": 1.0,
+    "rho_s": 1.0,
+    "a": 1.0,
+    "below_band": 6,
+    "gap_bands_1based": [6, 7],
+    "exact_breakpoints_canonical": [0.0, 0.19045, 0.46715, 0.53285, 0.80955, 1.0],
+    "segment_lengths": {
+      "L_stub": 0.19045,
+      "L_wing": 0.2767,
+      "L_bar": 0.0657
+    },
+    "exact_solid_volume_fraction": 0.242224078994,
+    "exact_solid_volume_formula": "c^3 + 3*(1 - c)*w^2 = 0.6191^3 + 3*0.3809*0.0657^2 = 0.242224078994"
+  },
+  "protocol_errata_and_disclosures": [
+    "Arithmetic typo corrected in exact_solid_volume_fraction: initial draft typed 0.242224394054 (error 3.1506e-7); exact c^3 + 3*(1-c)*w^2 = 0.242224078994, which matches box_mesh.cube_bars_exact_volume(0.6191, 0.0657) and all assembled Q2 rigid mass matrices to <= 4.16e-16.",
+    "Odd-m_bar all_wraps shift corrected from bp[2]=0.46715 (bar exterior wall, which placed non-periodic bar-wall exterior nodes on x=0 and tripped the symmetric bijection count check despite unmatched=0 and 1.41e-13 spectral agreement) to bp[2] + (m_bar//2)*(w/m_bar) = 0.48905 (strictly interior to both bar and core; preserves exact periodic space and achieves symmetric boundary_bijection_ok=True across all 7 wrap classes).",
+    "Transparent B4 pre-specified all-mode residual failure and dual-cause diagnosis: the pre-specified B4 all-mode check rel_res_K = ||Ku - lam Mu||_2 / ||Ku||_2 <= 1e-9 FAILED (unamended B4 prespecified_pass = False) due to two distinct mechanisms: (1) on ultra-soft low-frequency resonator acoustic modes (lambda ~ 2.6e-3 at R, 7.0e-3 to 1.6e-2 at K_gen), normalizing by ||Ku||_2 = O(lambda) amplifies float64 stiffness cancellation to up to 9.73e-9 on band 2 of m_bar=4 all_wraps at R (band 1: 9.04e-9, band 3: 8.97e-9; canonical m_bar=4 R band 2: 9.03e-9) — proven irreducible in float64 via exact dense LAPACK eigh on m_bar=1 at R (band 2: rel_res_K = 2.15e-9 at Frobenius backward error 2.56e-16; band 1: 1.36e-9 at 1.62e-16; band 3: 1.28e-9 at 1.51e-16); and (2) on Q2_hex_mbar3_all_wraps at K_gen, clustered upper bands 8, 9, and 11 (lambda ~ 4.95-5.06) also exceeded 1e-9 (reaching 1.575e-9, 1.328e-9, and 1.424e-9; abs_res_over_M up to 7.80e-9) due to incomplete single-shift (sigma = -0.25) Krylov convergence within max_restarts = 60 rather than float64 cancellation (verified by re-solving the identical m_bar=3 all_wraps K_gen pencil at sigma = -1.0 in residual_verification.json, which drops bands 7-12 well below 1e-10 while reproducing all 12 eigenvalues to O(1e-14) in f*, and by canonical-vs-shifted agreement <= 2.90e-14 in f* across bands 7-12). Post-hoc gap-band and indexing checks (T14 acceptance scope) pass across all (2,3,4) runs: gap bands 6 and 7 satisfy rel_res_K <= 8.42e-10 (band 6 <= 5.82e-10, band 7 <= 8.42e-10), canonical-vs-shifted agreement <= 6.79e-13 (non-rigid f*), and 82/82 Sylvester inertia checks (78 on m=2,3,4 + 4 on m=6) pass with 0 mismatches; both residual mechanisms are handed explicitly to T15."
+  ],
+  "mesh_family": {
+    "name": "self_similar_breakpoint_aligned_Q2_hex_2m_m_m",
+    "element_kind": "hex2",
+    "intorder": 5,
+    "subdivision_rule": "m_stub = 2 * m_bar, m_wing = m_bar, m_bar = m; core cells per axis = 2 * m_wing + m_bar = 3 * m",
+    "rationale": "Exact alignment to all six geometric breakpoints per axis; concurrent refinement of bar cross-section (m_bar), bar axial stubs (2*m_bar, stub aspect ratio 1.449), and core cube (3*m_bar per axis, core wing aspect ratio 4.212); strictly self-similar so every geometric spacing metric scales identically as 1/m_bar, eliminating step-ratio ambiguity across spacing definitions.",
+    "required_verified_levels_m_bar": [2, 4],
+    "alternative_intermediate_level_m_bar": 3,
+    "proposed_third_levels_to_cost": [6, 8],
+    "periodic_wrap_verification": {
+      "canonical_shift": [0.0, 0.0, 0.0],
+      "canonical_expected_active_wraps": ["w100", "w010", "w001"],
+      "canonical_expected_empty_wraps": ["w110", "w101", "w011", "w111"],
+      "shifted_all_wraps_rule": "Shift the periodic unit cell by an exact canonical mesh node strictly inside both the solid core and the bar: s = bp[2] + (m_bar // 2) * (w / m_bar), giving s=(0.5, 0.5, 0.5) for even m_bar (2, 4, 6) and s=(0.48905, 0.48905, 0.48905) for m_bar=3. This populates all 7 non-zero wrap classes (3 faces, 3 edges, 1 corner) with exact symmetric boundary bijection while preserving the exact discrete FE space up to unitary Floquet equivalence.",
+      "shifted_expected_active_wraps": ["w100", "w010", "w001", "w110", "w101", "w011", "w111"]
+    }
+  },
+  "wave_vectors": [
+    {
+      "label": "Gamma",
+      "k_over_pi": [0.0, 0.0, 0.0]
+    },
+    {
+      "label": "R",
+      "k_over_pi": [1.0, 1.0, 1.0]
+    },
+    {
+      "label": "K_gen",
+      "k_over_pi": [0.37, 0.21, 0.13]
+    }
+  ],
+  "eigensolver_settings": {
+    "nev": 12,
+    "extra": 12,
+    "m_krylov": 5,
+    "sigma_shift_invert": -0.25,
+    "rtol": 1e-10,
+    "max_restarts": 60,
+    "seed": 7,
+    "rigid_f_tol": 1e-3,
+    "inertia_audit_sigma_neg": -0.01,
+    "inertia_audit_gamma_rigid_f_star": 0.01,
+    "inertia_audit_gap_f_star": 0.30,
+    "inertia_audit_above_band7_rule": "First spectral gap above band 7 (index >= 7) with f[i+1] - f[i] >= 1e-3, placed at the midpoint 0.5*(f[i] + f[i+1]); certifies the exact discrete mode count through band 7 and its upper cluster (bands 7-9: threefold degenerate at Gamma and R, split into three distinct modes at K_gen)."
+  },
+  "tolerances": {
+    "B1_geometry_and_refinement": {
+      "volume_max_abs_err": 1e-13,
+      "require_strictly_monotone_bar_and_core_refinement": true,
+      "require_exact_breakpoint_alignment": true
+    },
+    "B2_periodic_pairing_and_phases": {
+      "unmatched_slaves_max": 0,
+      "ambiguous_slaves_max": 0,
+      "slave_to_slave_count_max": 0,
+      "max_pairing_distance": 1e-10,
+      "require_boundary_bijection": true,
+      "require_all_7_wrap_classes_tested_on_shifted_cell": true,
+      "phase_matrix_entry_max_abs_err": 1e-14,
+      "canonical_vs_shifted_nonrigid_max_abs_f_diff": 1e-10,
+      "canonical_vs_shifted_all_mode_max_abs_lam_diff": 1e-10
+    },
+    "B3_hermitian_and_mass": {
+      "K_hermitian_max_rel_err": 1e-13,
+      "M_hermitian_max_rel_err": 1e-13,
+      "M_spd_n_neg_max": 0,
+      "M_spd_n_perturbed_max": 0,
+      "Gamma_rigid_mass_vs_V_exact_max_abs_err": 1e-12,
+      "Gamma_rigid_stiffness_max_abs_err": 1e-12
+    },
+    "B4_gamma_rigid_and_band_indexing": {
+      "gamma_exact_rigid_count": 3,
+      "gamma_max_rigid_f_star": 1e-6,
+      "gamma_max_rigid_abs_lambda": 1e-11,
+      "gamma_min_fourth_mode_f_star": 0.02,
+      "neg_shift_n_neg_max": 0,
+      "gap_shift_exact_count": 6,
+      "max_rel_eig_residual_nonrigid": 1e-9,
+      "inertia_count_mismatch_max": 0,
+      "inertia_odd_max": 0,
+      "inertia_perturbed_pivots_max": 0
+    },
+    "B5_third_level_feasibility_resource_only": {
+      "decision_basis": "Strictly resource headroom and solve time only (zero band-frequency outcomes used to choose the ladder).",
+      "max_host_ram_fraction_of_available": 0.50,
+      "max_single_k_complex_solve_time_s": 900.0,
+      "cpu_backend_max_process_vram_mib": 0.0,
+      "cpu_backend_require_no_gpu_context": true,
+      "probe_m6_only_if_projected_ram_mib_below": 40000.0,
+      "ladder_selection_rule": "Select (2, 4, 6) if m_bar=6 passes both host RAM (<=50% available) and per-k solve time (<=900 s at K_gen) criteria; otherwise select the verified (2, 3, 4) ladder as the credible three-level exact-box ladder."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "windows_clean_venv": {
+    "status": "available",
+    "base_python": "C:\\Users\\nbbll\\anaconda3\\python.exe (Python 3.11.5)",
+    "os": "Windows 11 x86-64",
+    "gpu_mode": "CPU-only (CUDA_VISIBLE_DEVICES=-1, torch CPU wheel)"
+  },
+  "docker_linux_container": {
+    "status": "unavailable",
+    "probe_command": "docker info",
+    "probe_exit": 1,
+    "diagnostic": "Docker CLI 29.9.2 installed, but Docker Desktop daemon is stopped (failed to connect to npipe:////./pipe/dockerDesktopLinuxEngine; wsl -l -v reports docker-desktop Stopped). Per ANALYSIS_PLAN Section 4.2 step 2, fell back cleanly to WSL2 Ubuntu-24.04."
+  },
+  "wsl2_ubuntu_24_04": {
+    "status": "available",
+    "probe_command": "wsl -d Ubuntu-24.04 -- uname -a; python3 --version",
+    "kernel": "Linux YSL 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC x86_64 GNU/Linux",
+    "python": "Python 3.12.3",
+    "venv_bootstrap": "System python3-venv/python3-pip apt packages absent; clean isolated throwaway venvs created strictly under /tmp/amm_t12_<artifact> via `python3 -m venv --without-pip` + `get-pip.py` (zero host OS or /usr modifications), deleted after copying outputs.",
+    "gpu_mode": "CPU-only (CUDA_VISIBLE_DEVICES=-1, torch from https://download.pytorch.org/whl/cpu)"
+  },
+  "native_bare_metal_linux": {
+    "status": "unverified",
+    "reason": "Not present on this workstation; WSL2 Ubuntu-24.04 is transparently labeled as WSL2 Linux, never native bare-metal Linux."
+  },
+  "macos": {
+    "status": "unverified",
+    "reason": "Not present on this workstation (and Intel MKL x86-64 requirement excludes Apple silicon)."
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "task_id": "T16",
+  "purpose": "Pre-specified PA12 curved geometry subgate protocol for the periodic sphere union with three orthogonal circular ligaments (c=0.356522, w=0.108696, nu=0.39) using the T01-qualified isolated scikit-fem curved Q2 hexahedral (MeshHex2 / ElementHex2) + MKL PARDISO backend. Frozen before executing any PA12 eigenvalue solve.",
+  "scope_note": "A PA12 curved geometry subgate pass establishes direct analytic-equation curved Q2 meshing (neither shared voxels nor STL stand-ins), strictly positive Jacobians, actual transverse ligament refinement, decreasing analytic-vs-mesh interface and volume discrepancy, exact periodic pairing across all 7 wrap classes, indexed gap bands 6-7 with three Gamma translations, and credible third-level resources on the measured backend. Full wave-vector extrema search, reference extrapolation, and claim grading belong to downstream task T07.",
+  "cell_specification": {
+    "family": "resonator",
+    "kind": "sphere_ligaments",
+    "c": 0.356522,
+    "w": 0.108696,
+    "r_ligament": 0.054348,
+    "nu": 0.39,
+    "E_s": 1.0,
+    "rho_s": 1.0,
+    "a": 1.0,
+    "below_band": 6,
+    "gap_bands_1based": [6, 7],
+    "x_int_sphere_cylinder": 0.3523552630229894,
+    "h_cap": 0.0041667369770106,
+    "l_exposed_half_ligament": 0.1476447369770106,
+    "exact_solid_volume_fraction": 0.1979265180781341,
+    "exact_solid_volume_formula": "(4/3)*pi*c^3 + 6*(pi*r^2*(0.5 - x_int) - (pi/3)*h_cap^2*(3*c - h_cap)) where r=w/2, x_int=sqrt(c^2 - r^2), h_cap=c - x_int",
+    "exact_free_surface_area": 1.8437872167552929,
+    "exact_sphere_surface_area": 1.5412821480716226,
+    "exact_cylinders_surface_area": 0.3025050686836703,
+    "exact_periodic_face_area": 0.0556760295335825
+  },
+  "mesh_family": {
+    "name": "oh_symmetric_32block_octant_curved_Q2_hex_MeshHex2",
+    "geometry_source": "Direct analytic equations of central sphere ||X|| <= c and three orthogonal circular cylinders rho_d <= w/2; neither shared-voxel occupancy nor exported STL is used.",
+    "element_kind": "hex2",
+    "mesh_class": "skfem.MeshHex2",
+    "intorder": 5,
+    "fixed_skeleton_parameters": {
+      "core_ratio": 0.42,
+      "tau_in": 0.50,
+      "pm_z0": 0.165,
+      "pm_top": 0.155,
+      "zm_top": 0.055,
+      "zs_sphere": 0.095,
+      "qm_body": 0.135
+    },
+    "primary_self_similar_ladder": {
+      "rule": "(m_h, m_r, m_1, m_s, m_lig) = (s, s, s, s, 2*s) for scale s in (1, 2, 3); strictly self-similar so every geometric spacing scales as 1/s, transverse ligament Q2 elements = 4*s, circumferential Q2 arcs = 8*s, exposed axial Q2 elements = 2*s.",
+      "levels": [
+        {"label": "L1_s1", "scale": 1, "tuple": [1, 1, 1, 1, 2], "n_elements": 400, "n_dofs_reduced": 10662, "n_trans_lig": 4, "n_circ_lig": 8, "n_axial_lig": 2},
+        {"label": "L2_s2", "scale": 2, "tuple": [2, 2, 2, 2, 4], "n_elements": 3200, "n_dofs_reduced": 80946, "n_trans_lig": 8, "n_circ_lig": 16, "n_axial_lig": 4},
+        {"label": "L3_s3", "scale": 3, "tuple": [3, 3, 3, 3, 6], "n_elements": 10800, "n_dofs_reduced": 268446, "n_trans_lig": 12, "n_circ_lig": 24, "n_axial_lig": 6}
+      ]
+    },
+    "scaling_anchor_intermediate_level": {
+      "label": "L_mid",
+      "tuple": [2, 1, 2, 1, 3],
+      "n_elements": 1760,
+      "n_dofs_reduced": 45786,
+      "n_trans_lig": 6,
+      "n_circ_lig": 16,
+      "n_axial_lig": 3,
+      "purpose": "Measured third DOF anchor (10,662 -> 45,786 -> 80,946) for empirical power-law regression of host RAM, PARDISO memory, and complex solve time to forecast L3_s3."
+    },
+    "compact_third_level_fallback": {
+      "label": "L3_compact",
+      "tuple": [3, 2, 3, 2, 5],
+      "n_elements": 7416,
+      "n_trans_lig": 10,
+      "n_circ_lig": 24,
+      "n_axial_lig": 5,
+      "purpose": "Fallback third level strictly refining surface (sphere & cylinder) and transverse ligament (4 -> 8 -> 10) over L2_s2 if L3_s3 exceeds resource caps."
+    },
+    "periodic_wrap_verification": {
+      "canonical_shift": [0.0, 0.0, 0.0],
+      "canonical_expected_active_wraps": ["w100", "w010", "w001"],
+      "canonical_expected_empty_wraps": ["w110", "w101", "w011", "w111"],
+      "shifted_all_wraps_shift": [0.5, 0.5, 0.5],
+      "shifted_all_wraps_rule": "Translate the 8 octants to the 8 corners of [0, 1]^3 without cutting any element; preserves the identical discrete curved Q2 FE space up to unitary Floquet equivalence while populating all 7 non-zero periodic wrap classes (3 faces, 3 edges, 1 corner).",
+      "shifted_expected_active_wraps": ["w100", "w010", "w001", "w110", "w101", "w011", "w111"]
+    }
+  },
+  "wave_vectors": [
+    {"label": "Gamma", "k_over_pi": [0.0, 0.0, 0.0]},
+    {"label": "R", "k_over_pi": [1.0, 1.0, 1.0]},
+    {"label": "K_gen", "k_over_pi": [0.37, 0.21, 0.13]}
+  ],
+  "eigensolver_settings": {
+    "method": "two_shift_deflated_block_krylov_with_pardiso_hermitian_2n",
+    "nev_total": 12,
+    "nev_low": 6,
+    "nev_hi": 6,
+    "extra": 8,
+    "m_krylov": 5,
+    "sigma_low": -0.25,
+    "f_star_gap_shift": 0.50,
+    "rtol_stage": 1e-11,
+    "max_restarts": 60,
+    "seed_low": 7,
+    "seed_hi": 13,
+    "rigid_f_tol": 1e-3,
+    "inertia_audit_sigma_neg": -0.01,
+    "inertia_audit_gamma_rigid_f_star": 0.01,
+    "inertia_audit_gap_f_star": 0.50,
+    "inertia_audit_above_band7_rule": "First spectral gap above band 7 (1-based index >= 7) with f[i+1] - f[i] >= 1e-3, placed at midpoint 0.5*(f[i] + f[i+1])."
+  },
+  "tolerances": {
+    "C1_geometry_and_discrepancy_decay": {
+      "require_watertight_boundary_facets": true,
+      "max_shared_q2_node_mismatch": 1e-11,
+      "require_constant_jacobian_sign": true,
+      "min_scaled_jacobian": 0.50,
+      "require_strictly_increasing_transverse_ligament_refinement": true,
+      "require_strictly_decreasing_volume_discrepancy_L1_to_L2": true,
+      "require_strictly_decreasing_area_discrepancy_L1_to_L2": true,
+      "require_strictly_decreasing_interface_max_and_rms_L1_to_L2": true,
+      "require_strictly_decreasing_discrepancies_L2_to_L3_geometry": true,
+      "max_L2_volume_rel_err": 1e-4,
+      "max_L2_interface_max_err": 5e-5
+    },
+    "C2_periodic_pairing_and_phases": {
+      "unmatched_slaves_max": 0,
+      "ambiguous_slaves_max": 0,
+      "slave_to_slave_count_max": 0,
+      "max_pairing_distance": 1e-10,
+      "require_boundary_bijection": true,
+      "require_all_7_wrap_classes_tested_on_shifted_cell": true,
+      "phase_matrix_entry_max_abs_err": 1e-14,
+      "canonical_vs_shifted_nonrigid_max_abs_f_diff": 1e-10,
+      "canonical_vs_shifted_all_mode_max_abs_lam_diff": 1e-10
+    },
+    "C3_hermitian_and_mass": {
+      "K_hermitian_max_rel_err": 1e-13,
+      "M_hermitian_max_rel_err": 1e-13,
+      "M_spd_n_neg_max": 0,
+      "M_spd_n_perturbed_max": 0,
+      "Gamma_rigid_mass_vs_V_mesh_max_abs_err": 1e-12,
+      "Gamma_rigid_stiffness_max_abs_err": 1e-12
+    },
+    "C4_gamma_rigid_and_band_indexing": {
+      "gamma_exact_rigid_count": 3,
+      "gamma_max_rigid_f_star": 1e-6,
+      "gamma_max_rigid_abs_lambda": 1e-11,
+      "gamma_min_fourth_mode_f_star": 0.02,
+      "non_gamma_rigid_count": 0,
+      "neg_shift_n_neg_max": 0,
+      "gap_shift_exact_count": 6,
+      "inertia_count_mismatch_max": 0,
+      "inertia_odd_max": 0,
+      "inertia_perturbed_pivots_max": 0,
+      "max_rel_res_sum_all_nonrigid": 1e-9,
+      "max_abs_res_over_M_all_nonrigid": 1e-9,
+      "max_rel_res_K_gap_bands_6_7": 1e-9
+    },
+    "C5_third_level_forecast_resource_only": {
+      "decision_basis": "Strictly resource headroom and solve time only (zero band-frequency outcomes used to choose the ladder).",
+      "max_host_ram_fraction_of_available": 0.50,
+      "max_single_k_complex_solve_time_s": 900.0,
+      "cpu_backend_max_process_vram_mib": 0.0,
+      "cpu_backend_require_no_gpu_context": true,
+      "direct_probe_L3_Kgen_if_projected_ram_mib_below": 38000.0,
+      "direct_probe_L3_Kgen_if_projected_time_s_below": 900.0,
+      "ladder_selection_rule": "Select strictly self-similar (L1_s1, L2_s2, L3_s3) if L3_s3 passes both host RAM (<=50% available) and per-k K_gen solve time (<=900 s) under both forecast and direct K_gen probe (when triggered); otherwise evaluate L3_compact=(3,2,3,2,5); if neither passes, mark PA12 third-level infeasible cleanly."
+    }
+  }
+}

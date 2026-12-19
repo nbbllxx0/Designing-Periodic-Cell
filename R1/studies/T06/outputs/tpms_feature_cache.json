@@ -1,0 +1,1157 @@
+{
+  "b1e8ddff0e33721b": {
+    "spec_hash": "b1e8ddff0e33721b",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.369,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.10907407341262282,
+    "new_size": 0.09344907341262282,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "574aca5f7a3d109f": {
+    "spec_hash": "574aca5f7a3d109f",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.28,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.13760349785809492,
+    "new_size": 0.12197849785809492,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "15bea896a1bbf73d": {
+    "spec_hash": "15bea896a1bbf73d",
+    "spec": {
+      "family": "tpms",
+      "kind": "diamond",
+      "params": {
+        "density": 0.24,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.0703125,
+    "new_size": 0.0546875,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "2a696536d333f68a": {
+    "spec_hash": "2a696536d333f68a",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.309,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.15186788214520136,
+    "new_size": 0.13624288214520136,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "fbc99c17770f5f9a": {
+    "spec_hash": "fbc99c17770f5f9a",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.3695,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.10907407341262282,
+    "new_size": 0.09344907341262282,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "677c88de0e3e5465": {
+    "spec_hash": "677c88de0e3e5465",
+    "spec": {
+      "family": "tpms",
+      "kind": "diamond",
+      "params": {
+        "density": 0.1695,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.0546875,
+    "new_size": 0.0390625,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "5aa58bcc6d660337": {
+    "spec_hash": "5aa58bcc6d660337",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.38,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.11829793456039805,
+    "new_size": 0.10267293456039805,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "45dd274dd4056841": {
+    "spec_hash": "45dd274dd4056841",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.1895,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.09195570011147662,
+    "new_size": 0.07633070011147662,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "b7ca83bfc545589a": {
+    "spec_hash": "b7ca83bfc545589a",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.3095,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.15186788214520136,
+    "new_size": 0.13624288214520136,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "ff2c9815352dc42c": {
+    "spec_hash": "ff2c9815352dc42c",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.1,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.05200667382415922,
+    "new_size": 0.03638167382415922,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "758890802a65a98a": {
+    "spec_hash": "758890802a65a98a",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.148784,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.07410376073623882,
+    "new_size": 0.058478760736238825,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "4388cc50c9275d0c": {
+    "spec_hash": "4388cc50c9275d0c",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.3,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.14492131855300192,
+    "new_size": 0.12929631855300192,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "56b506e4a82fee91": {
+    "spec_hash": "56b506e4a82fee91",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.16,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.07592029599282303,
+    "new_size": 0.06029529599282303,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "a9e10603b31f1b4d": {
+    "spec_hash": "a9e10603b31f1b4d",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.289,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.14039502147247765,
+    "new_size": 0.12477002147247765,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "c7813f0ab1a8b900": {
+    "spec_hash": "c7813f0ab1a8b900",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.29,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.14039502147247765,
+    "new_size": 0.12477002147247765,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "ea913318797820d5": {
+    "spec_hash": "ea913318797820d5",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.284253,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.14039502147247765,
+    "new_size": 0.12477002147247765,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "32a6282c9b0eb453": {
+    "spec_hash": "32a6282c9b0eb453",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.32,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.15271278899212037,
+    "new_size": 0.13708778899212037,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "782ec44af9ee504a": {
+    "spec_hash": "782ec44af9ee504a",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.3295,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.26786432776708186,
+    "new_size": 0.25223932776708186,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "d236c47edd0a1366": {
+    "spec_hash": "d236c47edd0a1366",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.2895,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.14039502147247765,
+    "new_size": 0.12477002147247765,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "cd5e3941cbe2bd9d": {
+    "spec_hash": "cd5e3941cbe2bd9d",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.327053,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.26786432776708186,
+    "new_size": 0.25223932776708186,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "627d14a12c064071": {
+    "spec_hash": "627d14a12c064071",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.26,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.12263233169296148,
+    "new_size": 0.10700733169296148,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "f275849655ec371e": {
+    "spec_hash": "f275849655ec371e",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.255,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.11939731919598204,
+    "new_size": 0.10377231919598204,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "fca635fadfb0ba67": {
+    "spec_hash": "fca635fadfb0ba67",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.259,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.12263233169296148,
+    "new_size": 0.10700733169296148,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "d55743f4a44e0d21": {
+    "spec_hash": "d55743f4a44e0d21",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.25,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.16170090315306412,
+    "new_size": 0.14607590315306412,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "2effc48ef52bbe43": {
+    "spec_hash": "2effc48ef52bbe43",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.221072,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.07223602540027595,
+    "new_size": 0.05661102540027595,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "142f094848d41947": {
+    "spec_hash": "142f094848d41947",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.355267,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.2842469689524083,
+    "new_size": 0.2686219689524083,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "60bd7780ffebe378": {
+    "spec_hash": "60bd7780ffebe378",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.3642,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.28949619339562416,
+    "new_size": 0.27387119339562416,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "6b4198ee4c143e3b": {
+    "spec_hash": "6b4198ee4c143e3b",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.362466,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.28949619339562416,
+    "new_size": 0.27387119339562416,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "f609428d51ccbbc9": {
+    "spec_hash": "f609428d51ccbbc9",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.36,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.2860077158557009,
+    "new_size": 0.2703827158557009,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "3f755cf66b9a2234": {
+    "spec_hash": "3f755cf66b9a2234",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.225754,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.10786131620988826,
+    "new_size": 0.09223631620988826,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "479f8845fb767607": {
+    "spec_hash": "479f8845fb767607",
+    "spec": {
+      "family": "tpms",
+      "kind": "gyroid",
+      "params": {
+        "density": 0.215133,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.07592029599282303,
+    "new_size": 0.06029529599282303,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "5e64678ab638ccbe": {
+    "spec_hash": "5e64678ab638ccbe",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.22,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.10786131620988826,
+    "new_size": 0.09223631620988826,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "aa3e84b2f34c32a1": {
+    "spec_hash": "aa3e84b2f34c32a1",
+    "spec": {
+      "family": "tpms",
+      "kind": "diamond",
+      "params": {
+        "density": 0.207638,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.06414923867912484,
+    "new_size": 0.04852423867912483,
+    "delta": -0.015625000000000007,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "b3c8328d9c6ebe6a": {
+    "spec_hash": "b3c8328d9c6ebe6a",
+    "spec": {
+      "family": "tpms",
+      "kind": "diamond",
+      "params": {
+        "density": 0.213436,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.06414923867912484,
+    "new_size": 0.04852423867912483,
+    "delta": -0.015625000000000007,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "eb0de96776423885": {
+    "spec_hash": "eb0de96776423885",
+    "spec": {
+      "family": "tpms",
+      "kind": "gyroid",
+      "params": {
+        "density": 0.18561,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.06627589666834283,
+    "new_size": 0.05065089666834283,
+    "delta": -0.015624999999999993,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "113ad7ae26fbc7af": {
+    "spec_hash": "113ad7ae26fbc7af",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.326546,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.0975712913521567,
+    "new_size": 0.0819462913521567,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "2aeb43e947a275f0": {
+    "spec_hash": "2aeb43e947a275f0",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.335583,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.2729775429449553,
+    "new_size": 0.2573525429449553,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "d403e87d827d37e8": {
+    "spec_hash": "d403e87d827d37e8",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.316558,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.25975805463432966,
+    "new_size": 0.24413305463432966,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "3f2115988c4d4828": {
+    "spec_hash": "3f2115988c4d4828",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.380292,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.11829793456039805,
+    "new_size": 0.10267293456039805,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "c54fe27827a12fd1": {
+    "spec_hash": "c54fe27827a12fd1",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.355413,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.2842469689524083,
+    "new_size": 0.2686219689524083,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "d7bc179162e88c54": {
+    "spec_hash": "d7bc179162e88c54",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.362466,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.10786131620988826,
+    "new_size": 0.09223631620988826,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "59abaed4c5cd820c": {
+    "spec_hash": "59abaed4c5cd820c",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.186215,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.08748467989988726,
+    "new_size": 0.07185967989988726,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "72739ec864cd7f03": {
+    "spec_hash": "72739ec864cd7f03",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.18,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.0859375,
+    "new_size": 0.0703125,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "698d95fdf08d530f": {
+    "spec_hash": "698d95fdf08d530f",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.299185,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.14312896934131855,
+    "new_size": 0.12750396934131855,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "a1737904f68e6891": {
+    "spec_hash": "a1737904f68e6891",
+    "spec": {
+      "family": "tpms",
+      "kind": "diamond",
+      "params": {
+        "density": 0.305441,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.08748467989988726,
+    "new_size": 0.07185967989988726,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "189287b9587e7f76": {
+    "spec_hash": "189287b9587e7f76",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.285786,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.23851286031614688,
+    "new_size": 0.22288786031614688,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "681bb6c1a463fc79": {
+    "spec_hash": "681bb6c1a463fc79",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.14,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.06627589666834283,
+    "new_size": 0.05065089666834283,
+    "delta": -0.015624999999999993,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "f1cfe9bebedf0d20": {
+    "spec_hash": "f1cfe9bebedf0d20",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.139276,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.06627589666834283,
+    "new_size": 0.05065089666834283,
+    "delta": -0.015624999999999993,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "2718a94cf86dbe64": {
+    "spec_hash": "2718a94cf86dbe64",
+    "spec": {
+      "family": "tpms",
+      "kind": "gyroid",
+      "params": {
+        "density": 0.28,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.0975712913521567,
+    "new_size": 0.0819462913521567,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "40162d320e841dc8": {
+    "spec_hash": "40162d320e841dc8",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.276607,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.13378527731716483,
+    "new_size": 0.11816027731716483,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "4f80f9ac465aa290": {
+    "spec_hash": "4f80f9ac465aa290",
+    "spec": {
+      "family": "tpms",
+      "kind": "diamond",
+      "params": {
+        "density": 0.316558,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.0933941496101822,
+    "new_size": 0.0777691496101822,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "a25f5e7fcf58c194": {
+    "spec_hash": "a25f5e7fcf58c194",
+    "spec": {
+      "family": "tpms",
+      "kind": "diamond",
+      "params": {
+        "density": 0.312406,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.08900238160479113,
+    "new_size": 0.07337738160479113,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "b7f500947394caa4": {
+    "spec_hash": "b7f500947394caa4",
+    "spec": {
+      "family": "tpms",
+      "kind": "gyroid",
+      "params": {
+        "density": 0.297885,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.10663367688026186,
+    "new_size": 0.09100867688026186,
+    "delta": -0.015625,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "a5c170c93da63091": {
+    "spec_hash": "a5c170c93da63091",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.1,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.0,
+    "new_size": 0.0,
+    "delta": 0.0,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "ace335268e2bcdf5": {
+    "spec_hash": "ace335268e2bcdf5",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.08,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.0,
+    "new_size": 0.0,
+    "delta": 0.0,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "d03e0328f41f7ecf": {
+    "spec_hash": "d03e0328f41f7ecf",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.06,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.0,
+    "new_size": 0.0,
+    "delta": 0.0,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "ede198a6a09f31af": {
+    "spec_hash": "ede198a6a09f31af",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.12,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.0,
+    "new_size": 0.0,
+    "delta": 0.0,
+    "source": "T05_tpms_bottleneck_specs"
+  },
+  "1135113f2af20df5": {
+    "spec_hash": "1135113f2af20df5",
+    "spec": {
+      "family": "tpms",
+      "kind": "gyroid",
+      "params": {
+        "density": 0.5,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.1768227160373745,
+    "new_size": 0.1611977160373745,
+    "delta": -0.015625,
+    "source": "T06_computed_via_T05_geometry"
+  },
+  "355521b34aedbfab": {
+    "spec_hash": "355521b34aedbfab",
+    "spec": {
+      "family": "tpms",
+      "kind": "diamond",
+      "params": {
+        "density": 0.25,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.20421570453088336,
+    "new_size": 0.18859070453088336,
+    "delta": -0.015625,
+    "source": "T06_computed_via_T05_geometry"
+  },
+  "4a7feb55e8186172": {
+    "spec_hash": "4a7feb55e8186172",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.25,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.11829793456039805,
+    "new_size": 0.10267293456039805,
+    "delta": -0.015625,
+    "source": "T06_computed_via_T05_geometry"
+  },
+  "567c716ea56d29c1": {
+    "spec_hash": "567c716ea56d29c1",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.5,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.3722469934278313,
+    "new_size": 0.3566219934278313,
+    "delta": -0.015625,
+    "source": "T06_computed_via_T05_geometry"
+  },
+  "63df9bd245caede2": {
+    "spec_hash": "63df9bd245caede2",
+    "spec": {
+      "family": "tpms",
+      "kind": "gyroid",
+      "params": {
+        "density": 0.35,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.35085153750156484,
+    "new_size": 0.33522653750156484,
+    "delta": -0.015625,
+    "source": "T06_computed_via_T05_geometry"
+  },
+  "6b6ef292af5c4913": {
+    "spec_hash": "6b6ef292af5c4913",
+    "spec": {
+      "family": "tpms",
+      "kind": "gyroid",
+      "params": {
+        "density": 0.35,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.1215642170200081,
+    "new_size": 0.1059392170200081,
+    "delta": -0.015625,
+    "source": "T06_computed_via_T05_geometry"
+  },
+  "8138eb35c56f7c4b": {
+    "spec_hash": "8138eb35c56f7c4b",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.25,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.21153757516258279,
+    "new_size": 0.19591257516258279,
+    "delta": -0.015625,
+    "source": "T06_computed_via_T05_geometry"
+  },
+  "821c97d9eb16d6b9": {
+    "spec_hash": "821c97d9eb16d6b9",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.15,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.11829793456039805,
+    "new_size": 0.10267293456039805,
+    "delta": -0.015625,
+    "source": "T06_computed_via_T05_geometry"
+  },
+  "843d53593156a09d": {
+    "spec_hash": "843d53593156a09d",
+    "spec": {
+      "family": "tpms",
+      "kind": "gyroid",
+      "params": {
+        "density": 0.25,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.08748467989988726,
+    "new_size": 0.07185967989988726,
+    "delta": -0.015625,
+    "source": "T06_computed_via_T05_geometry"
+  },
+  "867a7e97a71e67e6": {
+    "spec_hash": "867a7e97a71e67e6",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.15,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.07410376073623882,
+    "new_size": 0.058478760736238825,
+    "delta": -0.015625,
+    "source": "T06_computed_via_T05_geometry"
+  },
+  "912e1d36cdbd3dfe": {
+    "spec_hash": "912e1d36cdbd3dfe",
+    "spec": {
+      "family": "tpms",
+      "kind": "diamond",
+      "params": {
+        "density": 0.35,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.1015625,
+    "new_size": 0.0859375,
+    "delta": -0.015625,
+    "source": "T06_computed_via_T05_geometry"
+  },
+  "932f0a2068266120": {
+    "spec_hash": "932f0a2068266120",
+    "spec": {
+      "family": "tpms",
+      "kind": "schwarz_p",
+      "params": {
+        "density": 0.35,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.3159856706768128,
+    "new_size": 0.3003606706768128,
+    "delta": -0.015625,
+    "source": "T06_computed_via_T05_geometry"
+  },
+  "9fe1d5c78b597e77": {
+    "spec_hash": "9fe1d5c78b597e77",
+    "spec": {
+      "family": "tpms",
+      "kind": "diamond",
+      "params": {
+        "density": 0.25,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.07410376073623882,
+    "new_size": 0.058478760736238825,
+    "delta": -0.015625,
+    "source": "T06_computed_via_T05_geometry"
+  },
+  "ac6ca26b6b068b6c": {
+    "spec_hash": "ac6ca26b6b068b6c",
+    "spec": {
+      "family": "tpms",
+      "kind": "gyroid",
+      "params": {
+        "density": 0.15,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.0546875,
+    "new_size": 0.0390625,
+    "delta": -0.015625,
+    "source": "T06_computed_via_T05_geometry"
+  },
+  "ba8e3d916fe6496c": {
+    "spec_hash": "ba8e3d916fe6496c",
+    "spec": {
+      "family": "tpms",
+      "kind": "gyroid",
+      "params": {
+        "density": 0.25,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.2877573885495143,
+    "new_size": 0.2721323885495143,
+    "delta": -0.015625,
+    "source": "T06_computed_via_T05_geometry"
+  },
+  "c3ac1a99201716b0": {
+    "spec_hash": "c3ac1a99201716b0",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.35,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.10786131620988826,
+    "new_size": 0.09223631620988826,
+    "delta": -0.015625,
+    "source": "T06_computed_via_T05_geometry"
+  },
+  "d1fde64b074f77fa": {
+    "spec_hash": "d1fde64b074f77fa",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.35,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.28113837007087344,
+    "new_size": 0.26551337007087344,
+    "delta": -0.015625,
+    "source": "T06_computed_via_T05_geometry"
+  },
+  "da0d47ba4bca8277": {
+    "spec_hash": "da0d47ba4bca8277",
+    "spec": {
+      "family": "tpms",
+      "kind": "gyroid",
+      "params": {
+        "density": 0.5,
+        "mode": "network"
+      }
+    },
+    "old_size": 0.4408252018922193,
+    "new_size": 0.4252002018922193,
+    "delta": -0.015625,
+    "source": "T06_computed_via_T05_geometry"
+  },
+  "e150510ea221d968": {
+    "spec_hash": "e150510ea221d968",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.25,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.07410376073623882,
+    "new_size": 0.058478760736238825,
+    "delta": -0.015625,
+    "source": "T06_computed_via_T05_geometry"
+  },
+  "fba69fcc6c2dab85": {
+    "spec_hash": "fba69fcc6c2dab85",
+    "spec": {
+      "family": "tpms",
+      "kind": "iwp",
+      "params": {
+        "density": 0.15,
+        "mode": "sheet"
+      }
+    },
+    "old_size": 0.05200667382415922,
+    "new_size": 0.03638167382415922,
+    "delta": -0.015625,
+    "source": "T06_computed_via_T05_geometry"
+  }
+}

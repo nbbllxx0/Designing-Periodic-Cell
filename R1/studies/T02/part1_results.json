@@ -1,0 +1,984 @@
+{
+  "runtime": {
+    "mkl_num_threads": "16",
+    "mkl_cbwr_env": "AUTO,STRICT",
+    "cbwr_status": 65538,
+    "cbwr_auto_strict_ok": true
+  },
+  "peak_ram_mib": -1.0,
+  "total_seconds": 28.137,
+  "reconciliation": {
+    "summary": {
+      "total_historical_rows": 12,
+      "matched_identity_count": 11,
+      "mismatched_identity_count": 1,
+      "mismatched_cases": [
+        "thin_sl_c0.357_w0.109_nu0.3"
+      ],
+      "matched_total_k_points": 19481,
+      "historical_pooled_k_points_including_mismatch": 21252,
+      "matched_total_claim_failures": 0,
+      "matched_total_numerical_flags": 0,
+      "matched_total_miss_lo_v12": 0,
+      "matched_total_miss_hi_v12": 0,
+      "matched_max_excess_lo_pct_v12": 0.0,
+      "matched_max_excess_hi_pct_v12": 0.0,
+      "matched_released_rule_certified_count": 9,
+      "matched_feature_failed_n40_count": 2,
+      "matched_feature_failed_n40_cases": [
+        {
+          "case": "thin_sl_c0.402_w0.061_nu0.3",
+          "voxels_at_n40": 2.42392,
+          "size": 0.060598
+        },
+        {
+          "case": "filter_316L",
+          "voxels_at_n40": 2.4,
+          "size": 0.06
+        }
+      ],
+      "matched_families": [
+        "resonator/cube_bars",
+        "resonator/sphere_ligaments",
+        "struts/bcc",
+        "tpms/schwarz_p"
+      ]
+    },
+    "rows": [
+      {
+        "case": "cb_c0.5_w0.2_nu0.3",
+        "src": "V1c",
+        "upstream_source": "results/verification/dolfinx/cb_c0.5_w0.2_nu0.3.json",
+        "status": "matched_identity",
+        "diffs": [],
+        "scan_spec": {
+          "family": "resonator",
+          "kind": "cube_bars",
+          "params": {
+            "c": 0.5,
+            "w": 0.2
+          }
+        },
+        "upstream_spec": {
+          "family": "resonator",
+          "kind": "cube_bars",
+          "params": {
+            "c": 0.5,
+            "w": 0.2
+          }
+        },
+        "nu": 0.3,
+        "below_band": 6,
+        "n_k": 1771,
+        "n_fail_v11": 0,
+        "numerical_flags_v11": 0,
+        "n_miss_lo_v12": 0,
+        "n_miss_hi_v12": 0,
+        "excess_lo_pct_v12": 0.0,
+        "excess_hi_pct_v12": 0.0,
+        "beyond_safe_lo_v12": false,
+        "beyond_safe_hi_v12": false,
+        "gap_guard_audit_cap2_certified": true,
+        "feature_check_n40": {
+          "size": 0.2,
+          "method": "parameter w (bar width)",
+          "n": 40,
+          "voxels": 8.0,
+          "min_voxels": 3.0,
+          "passed": true
+        },
+        "released_rule_certified_n40": true
+      },
+      {
+        "case": "cb_c0.6_w0.2_nu0.342",
+        "src": "V1c",
+        "upstream_source": "results/verification/dolfinx/cb_c0.6_w0.2_nu0.342.json",
+        "status": "matched_identity",
+        "diffs": [],
+        "scan_spec": {
+          "family": "resonator",
+          "kind": "cube_bars",
+          "params": {
+            "c": 0.6,
+            "w": 0.2
+          }
+        },
+        "upstream_spec": {
+          "family": "resonator",
+          "kind": "cube_bars",
+          "params": {
+            "c": 0.6,
+            "w": 0.2
+          }
+        },
+        "nu": 0.342,
+        "below_band": 6,
+        "n_k": 1771,
+        "n_fail_v11": 0,
+        "numerical_flags_v11": 0,
+        "n_miss_lo_v12": 0,
+        "n_miss_hi_v12": 0,
+        "excess_lo_pct_v12": 0.0,
+        "excess_hi_pct_v12": 0.0,
+        "beyond_safe_lo_v12": false,
+        "beyond_safe_hi_v12": false,
+        "gap_guard_audit_cap2_certified": true,
+        "feature_check_n40": {
+          "size": 0.2,
+          "method": "parameter w (bar width)",
+          "n": 40,
+          "voxels": 8.0,
+          "min_voxels": 3.0,
+          "passed": true
+        },
+        "released_rule_certified_n40": true
+      },
+      {
+        "case": "cb_c0.6_w0.3_nu0.3",
+        "src": "V1c",
+        "upstream_source": "results/verification/dolfinx/cb_c0.6_w0.3_nu0.3.json",
+        "status": "matched_identity",
+        "diffs": [],
+        "scan_spec": {
+          "family": "resonator",
+          "kind": "cube_bars",
+          "params": {
+            "c": 0.6,
+            "w": 0.3
+          }
+        },
+        "upstream_spec": {
+          "family": "resonator",
+          "kind": "cube_bars",
+          "params": {
+            "c": 0.6,
+            "w": 0.3
+          }
+        },
+        "nu": 0.3,
+        "below_band": 6,
+        "n_k": 1771,
+        "n_fail_v11": 0,
+        "numerical_flags_v11": 0,
+        "n_miss_lo_v12": 0,
+        "n_miss_hi_v12": 0,
+        "excess_lo_pct_v12": 0.0,
+        "excess_hi_pct_v12": 0.0,
+        "beyond_safe_lo_v12": false,
+        "beyond_safe_hi_v12": false,
+        "gap_guard_audit_cap2_certified": true,
+        "feature_check_n40": {
+          "size": 0.3,
+          "method": "parameter w (bar width)",
+          "n": 40,
+          "voxels": 12.0,
+          "min_voxels": 3.0,
+          "passed": true
+        },
+        "released_rule_certified_n40": true
+      },
+      {
+        "case": "cb_c0.7_w0.3_nu0.3",
+        "src": "V1c",
+        "upstream_source": "results/verification/dolfinx/cb_c0.7_w0.3_nu0.3.json",
+        "status": "matched_identity",
+        "diffs": [],
+        "scan_spec": {
+          "family": "resonator",
+          "kind": "cube_bars",
+          "params": {
+            "c": 0.7,
+            "w": 0.3
+          }
+        },
+        "upstream_spec": {
+          "family": "resonator",
+          "kind": "cube_bars",
+          "params": {
+            "c": 0.7,
+            "w": 0.3
+          }
+        },
+        "nu": 0.3,
+        "below_band": 6,
+        "n_k": 1771,
+        "n_fail_v11": 0,
+        "numerical_flags_v11": 0,
+        "n_miss_lo_v12": 0,
+        "n_miss_hi_v12": 0,
+        "excess_lo_pct_v12": 0.0,
+        "excess_hi_pct_v12": 0.0,
+        "beyond_safe_lo_v12": false,
+        "beyond_safe_hi_v12": false,
+        "gap_guard_audit_cap2_certified": true,
+        "feature_check_n40": {
+          "size": 0.3,
+          "method": "parameter w (bar width)",
+          "n": 40,
+          "voxels": 12.0,
+          "min_voxels": 3.0,
+          "passed": true
+        },
+        "released_rule_certified_n40": true
+      },
+      {
+        "case": "cb_c0.8_w0.3_nu0.3",
+        "src": "V1c",
+        "upstream_source": "results/verification/dolfinx/cb_c0.8_w0.3_nu0.3.json",
+        "status": "matched_identity",
+        "diffs": [],
+        "scan_spec": {
+          "family": "resonator",
+          "kind": "cube_bars",
+          "params": {
+            "c": 0.8,
+            "w": 0.3
+          }
+        },
+        "upstream_spec": {
+          "family": "resonator",
+          "kind": "cube_bars",
+          "params": {
+            "c": 0.8,
+            "w": 0.3
+          }
+        },
+        "nu": 0.3,
+        "below_band": 6,
+        "n_k": 1771,
+        "n_fail_v11": 0,
+        "numerical_flags_v11": 0,
+        "n_miss_lo_v12": 0,
+        "n_miss_hi_v12": 0,
+        "excess_lo_pct_v12": 0.0,
+        "excess_hi_pct_v12": 0.0,
+        "beyond_safe_lo_v12": false,
+        "beyond_safe_hi_v12": false,
+        "gap_guard_audit_cap2_certified": true,
+        "feature_check_n40": {
+          "size": 0.3,
+          "method": "parameter w (bar width)",
+          "n": 40,
+          "voxels": 12.0,
+          "min_voxels": 3.0,
+          "passed": true
+        },
+        "released_rule_certified_n40": true
+      },
+      {
+        "case": "strut_bcc_R0.27_r0.06_nu0.342",
+        "src": "V1c",
+        "upstream_source": "results/verification/dolfinx/strut_bcc_R0.27_r0.06_nu0.342.json",
+        "status": "matched_identity",
+        "diffs": [],
+        "scan_spec": {
+          "family": "struts",
+          "kind": "bcc",
+          "params": {
+            "R": 0.27,
+            "r": 0.06
+          }
+        },
+        "upstream_spec": {
+          "family": "struts",
+          "kind": "bcc",
+          "params": {
+            "R": 0.27,
+            "r": 0.06
+          }
+        },
+        "nu": 0.342,
+        "below_band": 12,
+        "n_k": 1771,
+        "n_fail_v11": 0,
+        "numerical_flags_v11": 0,
+        "n_miss_lo_v12": 0,
+        "n_miss_hi_v12": 0,
+        "excess_lo_pct_v12": 0.0,
+        "excess_hi_pct_v12": 0.0,
+        "beyond_safe_lo_v12": false,
+        "beyond_safe_hi_v12": false,
+        "gap_guard_audit_cap2_certified": true,
+        "feature_check_n40": {
+          "size": 0.12,
+          "method": "parameter 2r (strut diameter)",
+          "n": 40,
+          "voxels": 4.8,
+          "min_voxels": 3.0,
+          "passed": true
+        },
+        "released_rule_certified_n40": true
+      },
+      {
+        "case": "thin_sl_c0.402_w0.061_nu0.3",
+        "src": "V1c",
+        "upstream_source": "results/verification/dolfinx/thin_sl_c0.402_w0.061_nu0.3.json",
+        "status": "matched_identity",
+        "diffs": [],
+        "scan_spec": {
+          "family": "resonator",
+          "kind": "sphere_ligaments",
+          "params": {
+            "c": 0.402036,
+            "w": 0.060598
+          }
+        },
+        "upstream_spec": {
+          "family": "resonator",
+          "kind": "sphere_ligaments",
+          "params": {
+            "c": 0.402036,
+            "w": 0.060598
+          }
+        },
+        "nu": 0.3,
+        "below_band": 6,
+        "n_k": 1771,
+        "n_fail_v11": 0,
+        "numerical_flags_v11": 0,
+        "n_miss_lo_v12": 0,
+        "n_miss_hi_v12": 0,
+        "excess_lo_pct_v12": 0.0,
+        "excess_hi_pct_v12": 0.0,
+        "beyond_safe_lo_v12": false,
+        "beyond_safe_hi_v12": false,
+        "gap_guard_audit_cap2_certified": true,
+        "feature_check_n40": {
+          "size": 0.060598,
+          "method": "parameter w (bar width)",
+          "n": 40,
+          "voxels": 2.42392,
+          "min_voxels": 3.0,
+          "passed": false
+        },
+        "released_rule_certified_n40": false
+      },
+      {
+        "case": "tpms_schwarzp_d0.25_nu0.3",
+        "src": "V1c",
+        "upstream_source": "results/verification/dolfinx/tpms_schwarzp_d0.25_nu0.3.json",
+        "status": "matched_identity",
+        "diffs": [],
+        "scan_spec": {
+          "family": "tpms",
+          "kind": "schwarz_p",
+          "params": {
+            "density": 0.25,
+            "mode": "network"
+          }
+        },
+        "upstream_spec": {
+          "family": "tpms",
+          "kind": "schwarz_p",
+          "params": {
+            "density": 0.25,
+            "mode": "network"
+          }
+        },
+        "nu": 0.3,
+        "below_band": 6,
+        "n_k": 1771,
+        "n_fail_v11": 0,
+        "numerical_flags_v11": 0,
+        "n_miss_lo_v12": 0,
+        "n_miss_hi_v12": 0,
+        "excess_lo_pct_v12": 0.0,
+        "excess_hi_pct_v12": 0.0,
+        "beyond_safe_lo_v12": false,
+        "beyond_safe_hi_v12": false,
+        "gap_guard_audit_cap2_certified": true,
+        "feature_check_n40": {
+          "size": 0.16170090315306412,
+          "method": "load-path bottleneck on a 128^3 grid",
+          "n": 40,
+          "voxels": 6.4680361261225645,
+          "min_voxels": 3.0,
+          "passed": true
+        },
+        "released_rule_certified_n40": true
+      },
+      {
+        "case": "thin_sl_c0.357_w0.109_nu0.3",
+        "src": "V1b",
+        "upstream_source": "results/verification/v1b/thin_sl_c0.357_w0.109_nu0.3_amm.json (+ cells.json)",
+        "status": "mismatched_identity",
+        "diffs": [
+          {
+            "field": "params.c",
+            "scan": 0.357,
+            "upstream": 0.356522,
+            "abs_diff": 0.00047799999999997844
+          },
+          {
+            "field": "params.w",
+            "scan": 0.109,
+            "upstream": 0.108696,
+            "abs_diff": 0.0003039999999999987
+          }
+        ],
+        "scan_spec": {
+          "family": "resonator",
+          "kind": "sphere_ligaments",
+          "params": {
+            "c": 0.357,
+            "w": 0.109
+          }
+        },
+        "upstream_spec": {
+          "family": "resonator",
+          "kind": "sphere_ligaments",
+          "params": {
+            "c": 0.356522,
+            "w": 0.108696
+          }
+        },
+        "nu": 0.3,
+        "below_band": 6,
+        "n_k": 1771,
+        "n_fail_v11": 0,
+        "numerical_flags_v11": 0,
+        "n_miss_lo_v12": 12,
+        "n_miss_hi_v12": 0,
+        "excess_lo_pct_v12": 0.29795038980666017,
+        "excess_hi_pct_v12": 0.0,
+        "beyond_safe_lo_v12": false,
+        "beyond_safe_hi_v12": false,
+        "gap_guard_audit_cap2_certified": true,
+        "feature_check_n40": {
+          "size": 0.108696,
+          "method": "parameter w (bar width)",
+          "n": 40,
+          "voxels": 4.34784,
+          "min_voxels": 3.0,
+          "passed": true
+        },
+        "released_rule_certified_n40": true
+      },
+      {
+        "case": "mount_PA12",
+        "src": "V6",
+        "upstream_source": "results/verification/v6/case1/session_design/certificates/7db650ec44d50a1d_08d26401ae0bf0dc.json",
+        "status": "matched_identity",
+        "diffs": [],
+        "scan_spec": {
+          "family": "resonator",
+          "kind": "cube_bars",
+          "params": {
+            "c": 0.592174,
+            "w": 0.151304
+          }
+        },
+        "upstream_spec": {
+          "family": "resonator",
+          "kind": "cube_bars",
+          "params": {
+            "c": 0.592174,
+            "w": 0.151304
+          }
+        },
+        "nu": 0.39,
+        "below_band": 6,
+        "n_k": 1771,
+        "n_fail_v11": 0,
+        "numerical_flags_v11": 0,
+        "n_miss_lo_v12": 0,
+        "n_miss_hi_v12": 0,
+        "excess_lo_pct_v12": 0.0,
+        "excess_hi_pct_v12": 0.0,
+        "beyond_safe_lo_v12": false,
+        "beyond_safe_hi_v12": false,
+        "gap_guard_audit_cap2_certified": true,
+        "feature_check_n40": {
+          "size": 0.151304,
+          "method": "parameter w (bar width)",
+          "n": 40,
+          "voxels": 6.05216,
+          "min_voxels": 3.0,
+          "passed": true
+        },
+        "released_rule_certified_n40": true
+      },
+      {
+        "case": "filter_PA12",
+        "src": "V6",
+        "upstream_source": "results/verification/v6/case2/session_PA12/certificates/e5519f4fdbef64db_e212dc39bc22b626.json",
+        "status": "matched_identity",
+        "diffs": [],
+        "scan_spec": {
+          "family": "resonator",
+          "kind": "sphere_ligaments",
+          "params": {
+            "c": 0.356522,
+            "w": 0.108696
+          }
+        },
+        "upstream_spec": {
+          "family": "resonator",
+          "kind": "sphere_ligaments",
+          "params": {
+            "c": 0.356522,
+            "w": 0.108696
+          }
+        },
+        "nu": 0.39,
+        "below_band": 6,
+        "n_k": 1771,
+        "n_fail_v11": 0,
+        "numerical_flags_v11": 0,
+        "n_miss_lo_v12": 0,
+        "n_miss_hi_v12": 0,
+        "excess_lo_pct_v12": 0.0,
+        "excess_hi_pct_v12": 0.0,
+        "beyond_safe_lo_v12": false,
+        "beyond_safe_hi_v12": false,
+        "gap_guard_audit_cap2_certified": true,
+        "feature_check_n40": {
+          "size": 0.108696,
+          "method": "parameter w (bar width)",
+          "n": 40,
+          "voxels": 4.34784,
+          "min_voxels": 3.0,
+          "passed": true
+        },
+        "released_rule_certified_n40": true
+      },
+      {
+        "case": "filter_316L",
+        "src": "V6",
+        "upstream_source": "results/verification/v6/case2/session_316L/certificates/f1d00ed043a926f1_0dc7c12bea6f73f4.json",
+        "status": "matched_identity",
+        "diffs": [],
+        "scan_spec": {
+          "family": "resonator",
+          "kind": "cube_bars",
+          "params": {
+            "c": 0.786957,
+            "w": 0.06
+          }
+        },
+        "upstream_spec": {
+          "family": "resonator",
+          "kind": "cube_bars",
+          "params": {
+            "c": 0.786957,
+            "w": 0.06
+          }
+        },
+        "nu": 0.3,
+        "below_band": 6,
+        "n_k": 1771,
+        "n_fail_v11": 0,
+        "numerical_flags_v11": 0,
+        "n_miss_lo_v12": 0,
+        "n_miss_hi_v12": 0,
+        "excess_lo_pct_v12": 0.0,
+        "excess_hi_pct_v12": 0.0,
+        "beyond_safe_lo_v12": false,
+        "beyond_safe_hi_v12": false,
+        "gap_guard_audit_cap2_certified": true,
+        "feature_check_n40": {
+          "size": 0.06,
+          "method": "parameter w (bar width)",
+          "n": 40,
+          "voxels": 2.4,
+          "min_voxels": 3.0,
+          "passed": false
+        },
+        "released_rule_certified_n40": false
+      }
+    ]
+  },
+  "r_point_control": {
+    "meshes": {
+      "sl_exact": {
+        "spec": {
+          "family": "resonator",
+          "kind": "sphere_ligaments",
+          "params": {
+            "c": 0.356522,
+            "w": 0.108696
+          }
+        },
+        "nu": 0.3,
+        "n": 20,
+        "phase": 0.0,
+        "ndof": 8118,
+        "ne": 2048,
+        "density": 0.19791736671198107,
+        "gamma_check": {
+          "f_tol": 0.001,
+          "below": 3,
+          "odd": 0,
+          "perturbed": 0,
+          "passed": true
+        },
+        "amm_edge_f6_R_tol1e7": 0.19611691590768512,
+        "amm_edge_f7_X_tol1e7": 0.9193961451142503,
+        "tight_f6_R": {
+          "k_over_pi": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "f_val": 0.19611691590768793,
+          "shift_used": 0.3915801274681585,
+          "shift_count": {
+            "f": 0.3915801274681585,
+            "below": 6,
+            "odd": 0,
+            "perturbed": 0
+          },
+          "shift_perturbed": 0,
+          "tol": 1e-10,
+          "parlett": {
+            "lambda": 0.5840049104244556,
+            "f_star": 0.19611691590768793,
+            "r_rel": 3.2161083377997573e-13,
+            "delta_lambda_parlett": 9.325405835686187e-13,
+            "delta_f_parlett": 1.5658000467437043e-13,
+            "m_solve_rel_res": 3.58508286702728e-16,
+            "m_factor_perturbed": 0
+          },
+          "bracket": {
+            "f_minus": 0.19611691492710334,
+            "f_plus": 0.1961169168882725,
+            "count_minus": {
+              "f": 0.19611691492710334,
+              "below": 3,
+              "odd": 0,
+              "perturbed": 0
+            },
+            "count_plus": {
+              "f": 0.1961169168882725,
+              "below": 6,
+              "odd": 0,
+              "perturbed": 0
+            },
+            "half_width": 9.805845857524531e-10,
+            "rel_half_width": 5.0000000316852494e-09,
+            "valid": true,
+            "odd_total": 0,
+            "perturbed_total": 0
+          },
+          "u_solver_point": 9.805845857524531e-10
+        },
+        "tight_f7_X": {
+          "k_over_pi": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "f_val": 0.9193961451142507,
+          "shift_used": 0.44515648293663895,
+          "shift_count": {
+            "f": 0.44515648293663895,
+            "below": 6,
+            "odd": 0,
+            "perturbed": 0
+          },
+          "shift_perturbed": 0,
+          "tol": 1e-10,
+          "parlett": {
+            "lambda": 12.834878024122732,
+            "f_star": 0.9193961451142507,
+            "r_rel": 2.0268542342846234e-14,
+            "delta_lambda_parlett": 1.3481840149856726e-12,
+            "delta_f_parlett": 4.8286987377396675e-14,
+            "m_solve_rel_res": 4.146054480527056e-16,
+            "m_factor_perturbed": 0
+          },
+          "bracket": {
+            "f_minus": 0.9193961313233086,
+            "f_plus": 0.9193961589051929,
+            "count_minus": {
+              "f": 0.9193961313233086,
+              "below": 6,
+              "odd": 0,
+              "perturbed": 0
+            },
+            "count_plus": {
+              "f": 0.9193961589051929,
+              "below": 7,
+              "odd": 0,
+              "perturbed": 0
+            },
+            "half_width": 1.3790942166025388e-08,
+            "rel_half_width": 1.4999999988374574e-08,
+            "valid": true,
+            "odd_total": 0,
+            "perturbed_total": 0
+          },
+          "u_solver_point": 1.3790942166025388e-08
+        },
+        "counts_R_claim_safe": [
+          {
+            "f": 0.3915801274681585,
+            "below": 6,
+            "odd": 0,
+            "perturbed": 0
+          },
+          {
+            "f": 0.44515648293663895,
+            "below": 6,
+            "odd": 0,
+            "perturbed": 0
+          },
+          {
+            "f": 0.20246762777916202,
+            "below": 6,
+            "odd": 0,
+            "perturbed": 0
+          },
+          {
+            "f": 0.8227002446137643,
+            "below": 6,
+            "odd": 0,
+            "perturbed": 0
+          }
+        ],
+        "counts_X_claim_safe": [
+          {
+            "f": 0.3915801274681585,
+            "below": 6,
+            "odd": 0,
+            "perturbed": 0
+          },
+          {
+            "f": 0.44515648293663895,
+            "below": 6,
+            "odd": 0,
+            "perturbed": 0
+          },
+          {
+            "f": 0.20246762777916202,
+            "below": 6,
+            "odd": 0,
+            "perturbed": 0
+          },
+          {
+            "f": 0.8227002446137643,
+            "below": 6,
+            "odd": 0,
+            "perturbed": 0
+          }
+        ],
+        "seconds": 12.183
+      },
+      "sl_rounded": {
+        "spec": {
+          "family": "resonator",
+          "kind": "sphere_ligaments",
+          "params": {
+            "c": 0.357,
+            "w": 0.109
+          }
+        },
+        "nu": 0.3,
+        "n": 20,
+        "phase": 0.0,
+        "ndof": 8118,
+        "ne": 2048,
+        "density": 0.19869137085194297,
+        "gamma_check": {
+          "f_tol": 0.001,
+          "below": 3,
+          "odd": 0,
+          "perturbed": 0,
+          "passed": true
+        },
+        "amm_edge_f6_R_tol1e7": 0.19670124702310876,
+        "amm_edge_f7_X_tol1e7": 0.920793552707091,
+        "tight_f6_R": {
+          "k_over_pi": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "f_val": 0.1967012470231134,
+          "shift_used": 0.3915801274681585,
+          "shift_count": {
+            "f": 0.3915801274681585,
+            "below": 6,
+            "odd": 0,
+            "perturbed": 0
+          },
+          "shift_perturbed": 0,
+          "tol": 1e-10,
+          "parlett": {
+            "lambda": 0.5874901847092486,
+            "f_star": 0.1967012470231134,
+            "r_rel": 2.317818860590787e-13,
+            "delta_lambda_parlett": 6.489608631891505e-13,
+            "delta_f_parlett": 1.086413138303555e-13,
+            "m_solve_rel_res": 3.547352419104866e-16,
+            "m_factor_perturbed": 0
+          },
+          "bracket": {
+            "f_minus": 0.19670124603960717,
+            "f_plus": 0.19670124800661962,
+            "count_minus": {
+              "f": 0.19670124603960717,
+              "below": 3,
+              "odd": 0,
+              "perturbed": 0
+            },
+            "count_plus": {
+              "f": 0.19670124800661962,
+              "below": 6,
+              "odd": 0,
+              "perturbed": 0
+            },
+            "half_width": 9.83506220908481e-10,
+            "rel_half_width": 4.99999992777328e-09,
+            "valid": true,
+            "odd_total": 0,
+            "perturbed_total": 0
+          },
+          "u_solver_point": 9.83506220908481e-10
+        },
+        "tight_f7_X": {
+          "k_over_pi": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "f_val": 0.920793552707091,
+          "shift_used": 0.44515648293663895,
+          "shift_count": {
+            "f": 0.44515648293663895,
+            "below": 6,
+            "odd": 0,
+            "perturbed": 0
+          },
+          "shift_perturbed": 0,
+          "tol": 1e-10,
+          "parlett": {
+            "lambda": 12.873923622464417,
+            "f_star": 0.920793552707091,
+            "r_rel": 2.1215075016916908e-14,
+            "delta_lambda_parlett": 1.4337806779665576e-12,
+            "delta_f_parlett": 5.127481112144748e-14,
+            "m_solve_rel_res": 3.845542558457661e-16,
+            "m_factor_perturbed": 0
+          },
+          "bracket": {
+            "f_minus": 0.9207935388951877,
+            "f_plus": 0.9207935665189942,
+            "count_minus": {
+              "f": 0.9207935388951877,
+              "below": 6,
+              "odd": 0,
+              "perturbed": 0
+            },
+            "count_plus": {
+              "f": 0.9207935665189942,
+              "below": 7,
+              "odd": 0,
+              "perturbed": 0
+            },
+            "half_width": 1.3811903287752614e-08,
+            "rel_half_width": 1.499999999690077e-08,
+            "valid": true,
+            "odd_total": 0,
+            "perturbed_total": 0
+          },
+          "u_solver_point": 1.3811903287752614e-08
+        },
+        "counts_R_claim_safe": [
+          {
+            "f": 0.3915801274681585,
+            "below": 6,
+            "odd": 0,
+            "perturbed": 0
+          },
+          {
+            "f": 0.44515648293663895,
+            "below": 6,
+            "odd": 0,
+            "perturbed": 0
+          },
+          {
+            "f": 0.20246762777916202,
+            "below": 6,
+            "odd": 0,
+            "perturbed": 0
+          },
+          {
+            "f": 0.8227002446137643,
+            "below": 6,
+            "odd": 0,
+            "perturbed": 0
+          }
+        ],
+        "counts_X_claim_safe": [
+          {
+            "f": 0.3915801274681585,
+            "below": 6,
+            "odd": 0,
+            "perturbed": 0
+          },
+          {
+            "f": 0.44515648293663895,
+            "below": 6,
+            "odd": 0,
+            "perturbed": 0
+          },
+          {
+            "f": 0.20246762777916202,
+            "below": 6,
+            "odd": 0,
+            "perturbed": 0
+          },
+          {
+            "f": 0.8227002446137643,
+            "below": 6,
+            "odd": 0,
+            "perturbed": 0
+          }
+        ],
+        "seconds": 12.607
+      }
+    },
+    "comparison": {
+      "archived_exact_lo20_37pt": 0.196116915907685,
+      "archived_exact_hi20_37pt": 0.9193961451142513,
+      "historical_rounded_dense_max_R": 0.19670124702310876,
+      "historical_reported_excess_pct": 0.29795038980666017,
+      "reproduced_exact_f6_R_tight": 0.19611691590768793,
+      "reproduced_exact_f6_R_amm_tol1e7": 0.19611691590768512,
+      "abs_diff_exact_tight_vs_archived": 2.914335439641036e-15,
+      "abs_diff_exact_amm_vs_archived": 1.1102230246251565e-16,
+      "u_solver_exact_R": 9.805845857524531e-10,
+      "exact_matches_archived_within_u_solver": true,
+      "reproduced_rounded_f6_R_tight": 0.1967012470231134,
+      "reproduced_rounded_f6_R_amm_tol1e7": 0.19670124702310876,
+      "abs_diff_rounded_tight_vs_historical": 4.6351811278100286e-15,
+      "abs_diff_rounded_amm_vs_historical": 0.0,
+      "u_solver_rounded_R": 9.83506220908481e-10,
+      "rounded_matches_historical_within_u_solver": true,
+      "reproduced_exact_f7_X_tight": 0.9193961451142507,
+      "reproduced_exact_f7_X_amm_tol1e7": 0.9193961451142503,
+      "abs_diff_exact_X_tight_vs_archived": 5.551115123125783e-16,
+      "abs_diff_exact_X_amm_vs_archived": 9.992007221626409e-16,
+      "u_solver_exact_X": 1.3790942166025388e-08,
+      "delta_f6_R_rounded_minus_exact": 0.0005843311154254682,
+      "delta_f6_R_rel_pct": 0.2979503898075332,
+      "delta_f6_R_amm_tol1e7": 0.0005843311154236364,
+      "delta_f6_R_amm_rel_pct": 0.2979503898066034,
+      "u_delta_R": 1.964090806660934e-09,
+      "fraction_of_historical_exceedance_explained_at_R": 1.000000000002945
+    },
+    "qualification": {
+      "checks": {
+        "gamma_exact_ok": true,
+        "gamma_rounded_ok": true,
+        "zero_odd_perturbed": true,
+        "u_solver_exact_R_le_1e7_rel": true,
+        "u_solver_rounded_R_le_1e7_rel": true,
+        "u_solver_exact_X_le_1e7_rel": true
+      },
+      "qualified": true
+    },
+    "verdict_A1": "supports"
+  }
+}

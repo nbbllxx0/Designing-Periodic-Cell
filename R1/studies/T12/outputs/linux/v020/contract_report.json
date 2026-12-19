@@ -1,0 +1,312 @@
+{
+  "artifact": "v020",
+  "platform": "linux",
+  "python": "3.12.3 (main, Jul 15 2026, 23:46:41) [GCC 13.3.0]",
+  "executable": "/tmp/amm_t12_v020/bin/python",
+  "elapsed_seconds": 484.26,
+  "import_isolation": {
+    "passed": true,
+    "cwd": "/tmp/amm_t12_neutral_v020",
+    "purelib": "/tmp/amm_t12_v020/lib/python3.12/site-packages",
+    "pythonpath_env": null,
+    "amm_results_dir_env": null,
+    "sys_path": [
+      "/usr/lib/python312.zip",
+      "/usr/lib/python3.12",
+      "/usr/lib/python3.12/lib-dynload",
+      "/tmp/amm_t12_v020/lib/python3.12/site-packages"
+    ],
+    "modules": {
+      "amm": {
+        "file": "/tmp/amm_t12_v020/lib/python3.12/site-packages/amm/__init__.py",
+        "in_site_packages": true,
+        "forbidden_hit": []
+      },
+      "amm.tools": {
+        "file": "/tmp/amm_t12_v020/lib/python3.12/site-packages/amm/tools.py",
+        "in_site_packages": true,
+        "forbidden_hit": []
+      },
+      "amm.certify": {
+        "file": "/tmp/amm_t12_v020/lib/python3.12/site-packages/amm/certify.py",
+        "in_site_packages": true,
+        "forbidden_hit": []
+      },
+      "amm.bloch": {
+        "file": "/tmp/amm_t12_v020/lib/python3.12/site-packages/amm/bloch.py",
+        "in_site_packages": true,
+        "forbidden_hit": []
+      },
+      "amm.geometry": {
+        "file": "/tmp/amm_t12_v020/lib/python3.12/site-packages/amm/geometry.py",
+        "in_site_packages": true,
+        "forbidden_hit": []
+      },
+      "amm.export": {
+        "file": "/tmp/amm_t12_v020/lib/python3.12/site-packages/amm/export.py",
+        "in_site_packages": true,
+        "forbidden_hit": []
+      },
+      "amm.data": {
+        "file": "/tmp/amm_t12_v020/lib/python3.12/site-packages/amm/data.py",
+        "in_site_packages": true,
+        "forbidden_hit": []
+      },
+      "amm.cli": {
+        "file": "/tmp/amm_t12_v020/lib/python3.12/site-packages/amm/cli.py",
+        "in_site_packages": true,
+        "forbidden_hit": []
+      },
+      "amm.mcp_server": {
+        "file": "/tmp/amm_t12_v020/lib/python3.12/site-packages/amm/mcp_server.py",
+        "in_site_packages": true,
+        "forbidden_hit": []
+      }
+    },
+    "violations": []
+  },
+  "identity_and_runtime": {
+    "passed": true,
+    "amm_version": "0.2.0",
+    "code_hash": "bb1a90cdc52b7f93",
+    "expected_code_hash": "bb1a90cdc52b7f93",
+    "checker_hash": "f99ce2b2f65d7630",
+    "expected_checker_hash": "f99ce2b2f65d7630",
+    "mkl_cbwr_status": "65538",
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false,
+    "data_dir": "/mnt/c/AI/AgenticMetamaterials/release/data_bundle/amm-data-1",
+    "data_verify": {
+      "ok": true,
+      "version": "amm-data/1",
+      "dir": "/mnt/c/AI/AgenticMetamaterials/release/data_bundle/amm-data-1",
+      "files": {
+        "atlas_nu0.3.jsonl": "ok",
+        "atlas_nu0.342.jsonl": "ok",
+        "atlas_nu0.39.jsonl": "ok",
+        "error_model.json": "ok",
+        "calibration.json": "ok",
+        "calibration_extra.json": "ok",
+        "NOTES.md": "ok"
+      }
+    },
+    "missing_data_check": {
+      "passed": true,
+      "returncode": 0,
+      "result": {
+        "ok": false,
+        "error": "the search atlas for nu_s = 0.39 not found: /tmp/amm_t12_v020/lib/python3.12/site-packages/results/atlas/atlas_nu0.39.jsonl does not exist (AMM_DATA_DIR is not set, so amm looked in the source checkout's results/atlas (/tmp/amm_t12_v020/lib/python3.12/site-packages/results/atlas); an installed package has no data there). The runtime data set amm-data/1 (search atlases atlas_nu0.3.jsonl, atlas_nu0.342.jsonl, atlas_nu0.39.jsonl and error_model.json) is not part of the wheel: download it and set the environment variable AMM_DATA_DIR to its folder, or run from a source checkout with results/atlas (docs/data.md; amm.data.verify() checks the files)"
+      },
+      "stderr": ""
+    }
+  },
+  "python_api": {
+    "passed": true,
+    "checks": {
+      "check_bounds_feasible": {
+        "ok": true,
+        "verdict": "FEASIBLE",
+        "passed": true
+      },
+      "atlas_suggest_pa12": {
+        "ok": true,
+        "n_suggestions": 5,
+        "passed": true
+      },
+      "check_bounds_v1_infeasible": {
+        "ok": true,
+        "verdict": "PROVEN_INFEASIBLE",
+        "violated": [
+          "V1"
+        ],
+        "passed": true
+      },
+      "check_bounds_underspecified": {
+        "ok": true,
+        "verdict": "UNDERSPECIFIED",
+        "passed": true
+      },
+      "evaluate_gyroid_tutorial": {
+        "ok": true,
+        "E100": 0.09541189920967831,
+        "valid": true,
+        "passed": true
+      },
+      "evaluate_cube_bars_gap": {
+        "ok": true,
+        "valid": true,
+        "n_gaps": 2,
+        "max_rel_gap": 0.5466856602832628,
+        "bloch_device": null,
+        "passed": true
+      },
+      "screen_and_export_v020": {
+        "schema_version": "amm-screen/1",
+        "pass_10mm": {
+          "passed": true,
+          "complete": true
+        },
+        "fail_4mm": {
+          "passed": false,
+          "complete": true
+        },
+        "export_files": [
+          "cell",
+          "report",
+          "tiled"
+        ],
+        "passed": true
+      },
+      "tpms_bottleneck_schwarz_p_M11": {
+        "measured_size": 0.07223602540027595,
+        "expected_size": 0.07223602540027595,
+        "abs_diff": 0.0,
+        "passed": true
+      }
+    }
+  },
+  "cli": {
+    "passed": true,
+    "console_script": "/tmp/amm_t12_v020/bin/amm",
+    "checks": {
+      "console_check_bounds": {
+        "command": [
+          "/tmp/amm_t12_v020/bin/amm",
+          "check-bounds",
+          "--material",
+          "316L",
+          "--target",
+          "{\"density_max\": 0.16, \"E100_min\": {\"value\": 38.6, \"unit\": \"GPa\"}}"
+        ],
+        "returncode": 0,
+        "expected_rc": 0,
+        "seconds": 1.38,
+        "passed": true,
+        "stderr_tail": ""
+      },
+      "module_atlas_suggest": {
+        "command": [
+          "/tmp/amm_t12_v020/bin/python",
+          "-I",
+          "-m",
+          "amm.cli",
+          "atlas-suggest",
+          "--material",
+          "PA12",
+          "--target",
+          "{\"density_max\": 0.25, \"E100_min\": {\"value\": 25, \"unit\": \"MPa\"}}",
+          "--top",
+          "3"
+        ],
+        "returncode": 0,
+        "expected_rc": 0,
+        "seconds": 1.3,
+        "passed": true,
+        "stderr_tail": ""
+      },
+      "console_evaluate": {
+        "command": [
+          "/tmp/amm_t12_v020/bin/amm",
+          "evaluate",
+          "--material",
+          "Ti6Al4V",
+          "--design",
+          "{\"kind\": \"gyroid\", \"params\": {\"density\": 0.25, \"mode\": \"sheet\"}}"
+        ],
+        "returncode": 0,
+        "expected_rc": 0,
+        "seconds": 15.13,
+        "passed": true,
+        "stderr_tail": ""
+      },
+      "console_export": {
+        "command": [
+          "/tmp/amm_t12_v020/bin/amm",
+          "export",
+          "--material",
+          "PA12",
+          "--cell-size",
+          "20",
+          "--cell-size-unit",
+          "mm",
+          "--design",
+          "{\"kind\": \"cube_bars\", \"params\": {\"c\": 0.592174, \"w\": 0.151304}}",
+          "--tiles",
+          "2",
+          "--resolution",
+          "48",
+          "--tile-resolution",
+          "24",
+          "--session",
+          "/tmp/amm_cli_contract_09ite1o0/cli_exp_sess"
+        ],
+        "returncode": 0,
+        "expected_rc": 0,
+        "seconds": 3.17,
+        "passed": true,
+        "stderr_tail": ""
+      },
+      "module_replay_x01": {
+        "command": [
+          "/tmp/amm_t12_v020/bin/python",
+          "-I",
+          "-m",
+          "amm.cli",
+          "replay",
+          "/mnt/c/AI/AgenticMetamaterials/results/bench/smoke/jobs/codex-C-r1-X01/session/session.jsonl"
+        ],
+        "returncode": 0,
+        "expected_rc": 0,
+        "seconds": 1.21,
+        "passed": true,
+        "stderr_tail": ""
+      }
+    }
+  },
+  "mcp": {
+    "passed": true,
+    "server_name": "amm",
+    "tool_count": 17,
+    "tools": [
+      "set_material",
+      "set_constraints",
+      "set_target",
+      "set_source",
+      "check_bounds",
+      "ask_clarification",
+      "list_families",
+      "atlas_suggest",
+      "evaluate",
+      "search",
+      "certify",
+      "as_built",
+      "screen_manufacturing",
+      "export",
+      "submit",
+      "undo",
+      "get_session"
+    ],
+    "v1_verdict": "PROVEN_INFEASIBLE",
+    "v1_violated": [
+      "V1"
+    ],
+    "invalid_arg_is_error": true,
+    "session_records": 5,
+    "extra": {}
+  },
+  "pytest": {
+    "passed": true,
+    "returncode": 0,
+    "seconds": 426.08,
+    "command": "/tmp/amm_t12_v020/bin/python -I -m pytest -q -m not gpu -rs --durations=10 -p no:cacheprovider tests",
+    "summary_line": "120 passed, 3 skipped, 1 deselected, 74 warnings in 424.56s (0:07:04)",
+    "counts": {
+      "passed": 120,
+      "failed": 0,
+      "skipped": 3,
+      "deselected": 1
+    },
+    "log_file": "/mnt/c/AI/AgenticMetamaterials/ADES_R1/revision_round1/work/tasks/T12/outputs/linux/v020/pytest_cpu.log"
+  },
+  "overall_passed": true
+}

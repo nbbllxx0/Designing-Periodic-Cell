@@ -1,0 +1,7 @@
+section,comparator,all_cells,all_false_acc,all_false_n,all_true_acc,all_true_n,finer_cells,finer_false_acc,finer_false_n,finer_true_acc,finer_true_n,shared_cells,shared_false_acc,shared_false_n,shared_true_acc,shared_true_n,notes
+Historical stored-rung comparison,Submitted static guard,50,0,750,454,750,21,0,315,215,315,29,0,435,239,435,"Stored 3-res phase-mean bounds (order cap 1, Fs=2, phase-noise branch); 0/50 fail 3-voxel feature rule"
+Historical stored-rung comparison,Unguarded finest phase mean,50,42,750,750,750,21,7,315,315,315,29,35,435,435,435,Accept when finest stored 5-phase mean m3 meets target (no refinement guard)
+Historical stored-rung comparison,Fitted-order GCI (Fs=1.25),50,3,750,726,750,21,0,315,302,315,29,3,435,424,435,"Celik et al. (2008) observed p in [0.25, 8], Fs=1.25 (1,360 claims); fallback p=1, Fs=3 (140 claims, all density_max)"
+Historical stored-rung comparison,"First-order GCI (p=1, Fs=3)",50,0,750,439,750,21,0,315,211,315,29,0,435,228,435,"Two finest stored means, assumed p=1, Fs=3 on every claim (no order fit or fallback)"
+Revised / sensitivity rules (separate),Corrected TPMS feature rule (-0.5 voxel),50,0,750,454,750,21,0,315,215,315,29,0,435,239,435,"Submitted static guard + corrected TPMS bottleneck (-0.5 voxel, >=3 voxels at stored static n_max); 0/50 fail (min 3.125 vox)"
+Revised / sensitivity rules (separate),Not-adopted static drift rule (V22),50,0,750,406,750,21,0,315,192,315,29,0,435,214,435,Submitted static guard + phase-noise branch sequences drifting toward target marked unconverged

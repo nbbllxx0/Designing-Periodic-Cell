@@ -1,0 +1,23 @@
+{
+  "artifact": "v020",
+  "platform": "linux_wsl2_ubuntu2404",
+  "returncode": 1,
+  "seconds": 2186.57,
+  "command": [
+    "wsl",
+    "-d",
+    "Ubuntu-24.04",
+    "--",
+    "bash",
+    "/mnt/c/AI/AgenticMetamaterials/ADES_R1/revision_round1/work/tasks/T12/scripts/linux_worker.sh",
+    "v020",
+    "/mnt/c/AI/AgenticMetamaterials/release/dist/amm-0.2.0-py3-none-any.whl",
+    "/mnt/c/AI/AgenticMetamaterials/release/staging/amm-0.2.0",
+    "/mnt/c/AI/AgenticMetamaterials",
+    "/mnt/c/AI/AgenticMetamaterials/release/data_bundle/amm-data-1",
+    "/mnt/c/AI/AgenticMetamaterials/ADES_R1/revision_round1/work/tasks/T12/scripts",
+    "/mnt/c/AI/AgenticMetamaterials/ADES_R1/revision_round1/work/tasks/T12/outputs/linux/v020",
+    "/mnt/c/AI/AgenticMetamaterials/ADES_R1/revision_round1/work/tasks/T12/checkpoints/replay_linux_v020",
+    "replay_only"
+  ]
+}

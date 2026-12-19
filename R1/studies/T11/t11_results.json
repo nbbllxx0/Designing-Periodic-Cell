@@ -1,0 +1,3931 @@
+{
+  "task_id": "T11",
+  "serves": [
+    "R4.1"
+  ],
+  "baseline": {
+    "design": {
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.592174,
+        "w": 0.151304
+      }
+    },
+    "spec": {
+      "family": "resonator",
+      "kind": "cube_bars",
+      "params": {
+        "c": 0.592174,
+        "w": 0.151304
+      }
+    },
+    "material_name": "PA12",
+    "material": {
+      "E": 1700000000.0,
+      "nu": 0.39,
+      "rho": 1010.0,
+      "process": "SLS",
+      "min_feature": 0.0008,
+      "tolerance": 0.00015
+    },
+    "c_t_m_per_s": 778.1106791942551,
+    "E100_min_MPa": 60.0,
+    "zero_tol_f": 0.001,
+    "tiles": [
+      6,
+      6,
+      6
+    ],
+    "load_fixed_N": 1800.0,
+    "delta_max_m": 0.00025,
+    "sigma_0_Pa": 125000.0,
+    "g_m_per_s2": 9.80665
+  },
+  "split_a": {
+    "A1b_20mm_Hz_parity": {
+      "case_id": "A1b_20mm_Hz_parity",
+      "request": {
+        "material": "PA12",
+        "cell_size": [
+          20.0,
+          "mm"
+        ],
+        "E100_min": [
+          60.0,
+          "MPa"
+        ],
+        "gap": {
+          "f_lo": [
+            11500.0,
+            "Hz"
+          ],
+          "f_hi": [
+            14950.0,
+            "Hz"
+          ]
+        }
+      },
+      "normalized": {
+        "E100_min": 0.03529411764705882,
+        "gap": {
+          "f_lo": 0.2955877693879852,
+          "f_hi": 0.38426410020438073
+        }
+      },
+      "missing": [],
+      "context": {
+        "material_name": "PA12",
+        "cell_size_m": 0.02,
+        "nu_s": 0.39
+      },
+      "f_lo_repr": "0.2955877693879852",
+      "f_hi_repr": "0.38426410020438073",
+      "f_lo_hex": "0x1.2eae8f6a79d79p-2",
+      "f_hi_hex": "0x1.897c873d9e650p-2"
+    },
+    "A1_20mm_kHz": {
+      "case_id": "A1_20mm_kHz",
+      "config": {
+        "case_id": "A1_20mm_kHz",
+        "cell_size": 20.0,
+        "cell_size_unit": "mm",
+        "cell_size_m": 0.02,
+        "gap": {
+          "f_lo": 11.5,
+          "f_hi": 14.95,
+          "unit": "kHz"
+        }
+      },
+      "session_dir": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T11\\sessions\\A1_20mm_kHz",
+      "certificate_file": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T11\\sessions\\A1_20mm_kHz\\certificates\\7db650ec44d50a1d_08d26401ae0bf0dc.json",
+      "calls": {
+        "set_material": {
+          "ok": true,
+          "seq": 1,
+          "state_hash": "feb6f49f1f1fd0cf",
+          "schema_version": "amm-tools/3",
+          "result": {
+            "E_Pa": 1700000000.0,
+            "atlas_available": true,
+            "material": "PA12",
+            "nu": 0.39,
+            "rho_kg_m3": 1010.0
+          }
+        },
+        "set_constraints": {
+          "ok": true,
+          "seq": 2,
+          "state_hash": "c768d5614bfefd53",
+          "schema_version": "amm-tools/3",
+          "result": {
+            "cell_size": [
+              20.0,
+              "mm"
+            ],
+            "families": [
+              "tpms",
+              "struts",
+              "resonator"
+            ]
+          }
+        },
+        "set_target": {
+          "ok": true,
+          "seq": 3,
+          "state_hash": "bdeb039604ee2a83",
+          "schema_version": "amm-tools/3",
+          "result": {
+            "cannot_normalize_yet": [],
+            "normalized": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_hi": 0.38426410020438073,
+                "f_lo": 0.2955877693879852
+              }
+            },
+            "targets": {
+              "E100_min": [
+                60.0,
+                "MPa"
+              ],
+              "gap": {
+                "f_hi": [
+                  14.95,
+                  "kHz"
+                ],
+                "f_lo": [
+                  11.5,
+                  "kHz"
+                ]
+              }
+            }
+          }
+        },
+        "check_bounds": {
+          "ok": true,
+          "seq": 4,
+          "state_hash": "bdeb039604ee2a83",
+          "schema_version": "amm-tools/3",
+          "result": {
+            "advisory": [],
+            "atlas": {
+              "best": [
+                {
+                  "slack_nominal": 0.03603070002684229,
+                  "slack_opt": 0.20823624278824707,
+                  "slack_pess": 0.03603070002684229,
+                  "spec": {
+                    "family": "resonator",
+                    "kind": "cube_bars",
+                    "params": {
+                      "c": 0.592174,
+                      "w": 0.151304
+                    }
+                  }
+                },
+                {
+                  "slack_nominal": 0.009386660626228309,
+                  "slack_opt": 0.3097223430651301,
+                  "slack_pess": 0.009386660626228309,
+                  "spec": {
+                    "family": "resonator",
+                    "kind": "cube_bars",
+                    "params": {
+                      "c": 0.616522,
+                      "w": 0.151304
+                    }
+                  }
+                },
+                {
+                  "slack_nominal": 0.07966961804259862,
+                  "slack_opt": 0.10774689790668163,
+                  "slack_pess": 0.004422089639582715,
+                  "spec": {
+                    "family": "resonator",
+                    "kind": "cube_bars",
+                    "params": {
+                      "c": 0.616522,
+                      "w": 0.138261
+                    }
+                  }
+                }
+              ],
+              "n_cells": 2714,
+              "n_clear": 3,
+              "n_possible": 193,
+              "note": "search-tier atlas with calibrated error ranges; FEASIBLE is not a certificate",
+              "verdict": "FEASIBLE"
+            },
+            "bounds_verdict": "NOT_REFUTED",
+            "cannot_normalize": [],
+            "normalized_targets": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_hi": 0.38426410020438073,
+                "f_lo": 0.2955877693879852
+              }
+            },
+            "verdict": "FEASIBLE",
+            "violated": []
+          }
+        },
+        "atlas_suggest": {
+          "ok": true,
+          "seq": 5,
+          "state_hash": "bdeb039604ee2a83",
+          "schema_version": "amm-tools/3",
+          "result": {
+            "best": [
+              {
+                "design": {
+                  "kind": "cube_bars",
+                  "params": {
+                    "c": 0.592174,
+                    "w": 0.151304
+                  }
+                },
+                "slack_nominal": 0.03603070002684229,
+                "slack_pess": 0.03603070002684229
+              },
+              {
+                "design": {
+                  "kind": "cube_bars",
+                  "params": {
+                    "c": 0.616522,
+                    "w": 0.151304
+                  }
+                },
+                "slack_nominal": 0.009386660626228309,
+                "slack_pess": 0.009386660626228309
+              },
+              {
+                "design": {
+                  "kind": "cube_bars",
+                  "params": {
+                    "c": 0.616522,
+                    "w": 0.138261
+                  }
+                },
+                "slack_nominal": 0.07966961804259862,
+                "slack_pess": 0.004422089639582715
+              },
+              {
+                "design": {
+                  "kind": "cube_bars",
+                  "params": {
+                    "c": 0.567826,
+                    "w": 0.151304
+                  }
+                },
+                "slack_nominal": -0.009046766654797015,
+                "slack_pess": -0.009046766654797015
+              },
+              {
+                "design": {
+                  "kind": "cube_bars",
+                  "params": {
+                    "c": 0.64087,
+                    "w": 0.138261
+                  }
+                },
+                "slack_nominal": 0.04217027275832968,
+                "slack_pess": -0.014836134021426327
+              }
+            ],
+            "normalized_targets": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_hi": 0.38426410020438073,
+                "f_lo": 0.2955877693879852
+              }
+            },
+            "tier": "search (not certified)"
+          }
+        },
+        "certify": {
+          "ok": true,
+          "seq": 6,
+          "state_hash": "6d201a91152b661a",
+          "schema_version": "amm-tools/3",
+          "result": {
+            "E100_MPa": 63.75896910241373,
+            "G_MPa": 2.4927960435482093,
+            "as_built": {
+              "dilate": true,
+              "erode": false
+            },
+            "bulk_MPa": 23.16830899862888,
+            "design": {
+              "kind": "cube_bars",
+              "params": {
+                "c": 0.592174,
+                "w": 0.151304
+              }
+            },
+            "gap": {
+              "claim": [
+                0.2955877693879852,
+                0.38426410020438073
+              ],
+              "safe_interval": [
+                0.264338209864039,
+                0.6579059960900706
+              ],
+              "verdict": {
+                "verdict": "certified"
+              }
+            },
+            "gaps_Hz": [],
+            "outcome": "certified_candidate",
+            "robust": false,
+            "spec_hash": "7db650ec44d50a1d",
+            "static": {
+              "bounds": {
+                "E100": {
+                  "lower": 0.03750527594259631,
+                  "upper": 0.041838732907057176
+                },
+                "G": {
+                  "lower": 0.0014663506138518877,
+                  "upper": 0.0023499263564983127
+                },
+                "bulk": {
+                  "lower": 0.013628417058016989,
+                  "upper": 0.015287907915438513
+                },
+                "density": {
+                  "lower": 0.2355007268360126,
+                  "upper": 0.23603563621343757
+                },
+                "nu100": {
+                  "lower": 0.041502134525462746,
+                  "upper": 0.04393646984891277
+                }
+              },
+              "checks_failed": [],
+              "rung": [
+                32,
+                48,
+                64
+              ],
+              "verdict": {
+                "targets": {
+                  "E100_min": "certified"
+                },
+                "verdict": "certified"
+              }
+            },
+            "targets": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_hi": 0.38426410020438073,
+                "f_lo": 0.2955877693879852
+              }
+            },
+            "verdict": "certified"
+          }
+        }
+      },
+      "normalized_targets_exact": {
+        "E100_min": {
+          "value": 0.03529411764705882,
+          "repr": "0.03529411764705882",
+          "hex": "0x1.2121212121212p-5"
+        },
+        "f_lo": {
+          "value": 0.2955877693879852,
+          "repr": "0.2955877693879852",
+          "hex": "0x1.2eae8f6a79d79p-2"
+        },
+        "f_hi": {
+          "value": 0.38426410020438073,
+          "repr": "0.38426410020438073",
+          "hex": "0x1.897c873d9e650p-2"
+        }
+      },
+      "static_summary": {
+        "E100": {
+          "lower": 0.03750527594259631,
+          "upper": 0.041838732907057176,
+          "extrapolated": 0.03935729029845002,
+          "converged": true,
+          "mode": "order-fit",
+          "p": 1.6361677356910784,
+          "phase_spread": 0.0005637075855120868,
+          "remaining": 0.0009260071779268537,
+          "lower_Pa": 63758969.10241373,
+          "upper_Pa": 71125845.9419972,
+          "extrapolated_Pa": 66907393.50736503,
+          "lower_MPa": 63.75896910241373,
+          "upper_MPa": 71.1258459419972,
+          "extrapolated_MPa": 66.90739350736503
+        },
+        "G": {
+          "lower": 0.0014663506138518877,
+          "upper": 0.0023499263564983127,
+          "extrapolated": 0.0018442949744576819,
+          "converged": false,
+          "mode": "order-fit",
+          "p": 1.5675751604963901,
+          "phase_spread": 9.229389607398782e-05,
+          "remaining": 0.00018897218030289716,
+          "lower_Pa": 2492796.043548209,
+          "upper_Pa": 3994874.8060471313,
+          "extrapolated_Pa": 3135301.456578059,
+          "lower_MPa": 2.4927960435482093,
+          "upper_MPa": 3.9948748060471315,
+          "extrapolated_MPa": 3.135301456578059
+        },
+        "bulk": {
+          "lower": 0.013628417058016989,
+          "upper": 0.015287907915438513,
+          "extrapolated": 0.014339125395268331,
+          "converged": true,
+          "mode": "order-fit",
+          "p": 1.6475242785651902,
+          "phase_spread": 0.00021382429738550125,
+          "remaining": 0.00035535416862567126,
+          "lower_Pa": 23168308.99862888,
+          "upper_Pa": 25989443.45624547,
+          "extrapolated_Pa": 24376513.171956163,
+          "lower_MPa": 23.16830899862888,
+          "upper_MPa": 25.98944345624547,
+          "extrapolated_MPa": 24.376513171956162
+        },
+        "density": {
+          "lower": 0.2355007268360126,
+          "upper": 0.23603563621343757,
+          "extrapolated": 0.2357681815247251,
+          "converged": true,
+          "mode": "noise",
+          "p": null,
+          "phase_spread": 0.00013372734435623812,
+          "remaining": 0.00013372734435623812
+        },
+        "nu100": {
+          "lower": 0.041502134525462746,
+          "upper": 0.04393646984891277,
+          "extrapolated": 0.04256805725364093,
+          "converged": true,
+          "mode": "order-fit",
+          "p": 1.8198881674108365,
+          "phase_spread": 0.0002547263970886435,
+          "remaining": 0.0005329613640890908
+        }
+      },
+      "bloch_edges": {
+        "safe_interval": {
+          "f_star": [
+            0.264338209864039,
+            0.6579059960900706
+          ],
+          "f_Hz": [
+            10284.219200715046,
+            25596.18407318089
+          ],
+          "f_kHz": [
+            10.284219200715047,
+            25.59618407318089
+          ]
+        },
+        "extrapolated": {
+          "f_star": [
+            0.2525128291375507,
+            0.695651983372493
+          ],
+          "f_Hz": [
+            9824.146449274123,
+            27064.711863240056
+          ],
+          "f_kHz": [
+            9.824146449274123,
+            27.064711863240056
+          ]
+        },
+        "resolutions": {
+          "20": {
+            "f_star": [
+              0.264338209864039,
+              0.7563777386862839
+            ],
+            "f_Hz": [
+              10284.219200715046,
+              29427.27979882996
+            ],
+            "f_kHz": [
+              10.284219200715047,
+              29.42727979882996
+            ]
+          },
+          "30": {
+            "f_star": [
+              0.25726766324978406,
+              0.7263058780108467
+            ],
+            "f_Hz": [
+              10009.135809300418,
+              28257.31800208998
+            ],
+            "f_kHz": [
+              10.009135809300417,
+              28.25731800208998
+            ]
+          },
+          "40": {
+            "f_star": [
+              0.25518742332568195,
+              0.7145249770137042
+            ],
+            "f_Hz": [
+              9928.202964288914,
+              27798.975758269644
+            ],
+            "f_kHz": [
+              9.928202964288914,
+              27.798975758269645
+            ]
+          }
+        },
+        "phase_edges_n30": {
+          "0.0": {
+            "f_star": [
+              0.25726766324978406,
+              0.7263058780108467
+            ],
+            "f_Hz": [
+              10009.135809300418,
+              28257.31800208998
+            ],
+            "f_kHz": [
+              10.009135809300417,
+              28.25731800208998
+            ]
+          },
+          "0.25": {
+            "f_star": [
+              0.2602079134244138,
+              0.7368009509864574
+            ],
+            "f_Hz": [
+              10123.527812319528,
+              28665.63442015227
+            ],
+            "f_kHz": [
+              10.123527812319528,
+              28.66563442015227
+            ]
+          },
+          "0.5": {
+            "f_star": [
+              0.26211376346097515,
+              0.742147535803476
+            ],
+            "f_Hz": [
+              10197.675925639085,
+              28873.646157319272
+            ],
+            "f_kHz": [
+              10.197675925639086,
+              28.87364615731927
+            ]
+          }
+        }
+      },
+      "bloch_feature": {
+        "method": "parameter w (bar width)",
+        "min_voxels": 3.0,
+        "n": 40,
+        "passed": true,
+        "size": 0.151304,
+        "voxels": 6.05216
+      },
+      "static_feature": {
+        "method": "parameter w (bar width)",
+        "min_voxels": 3.0,
+        "n": 64,
+        "passed": true,
+        "size": 0.151304,
+        "voxels": 9.683456
+      },
+      "bloch_claim": {
+        "below_band": 6,
+        "f_hi": 0.38426410020438073,
+        "f_lo": 0.2955877693879852
+      },
+      "bloch_n_k": 37,
+      "bloch_resolutions_meta": {
+        "20": {
+          "failures": [],
+          "n_failures": 0,
+          "ndof": 8166,
+          "numerically_sane": true,
+          "passed": true,
+          "seconds": 32.31
+        },
+        "30": {
+          "failures": [],
+          "n_failures": 0,
+          "ndof": 25428,
+          "numerically_sane": true,
+          "passed": true,
+          "seconds": 116.32
+        }
+      },
+      "as_built_summary": {
+        "passed": false,
+        "offset_frac": 0.01,
+        "offset_mm": 0.2,
+        "cases": {
+          "dilate": {
+            "E100": 0.052499385656892224,
+            "density": 0.26313731651825867,
+            "gap_ok": true,
+            "passed": true,
+            "static_failed": [],
+            "static_ok": true
+          },
+          "erode": {
+            "E100": 0.03198513006060131,
+            "density": 0.21030699931844873,
+            "gap_ok": true,
+            "passed": false,
+            "static_failed": [
+              "E100_min: E100=0.031985 vs 0.03529411764705882"
+            ],
+            "static_ok": false
+          }
+        }
+      },
+      "certify_wall_s": 307.7
+    },
+    "A2_2m_Hz": {
+      "case_id": "A2_2m_Hz",
+      "config": {
+        "case_id": "A2_2m_Hz",
+        "cell_size": 2.0,
+        "cell_size_unit": "m",
+        "cell_size_m": 2.0,
+        "gap": {
+          "f_lo": 115.0,
+          "f_hi": 149.5,
+          "unit": "Hz"
+        }
+      },
+      "session_dir": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T11\\sessions\\A2_2m_Hz",
+      "certificate_file": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T11\\sessions\\A2_2m_Hz\\certificates\\7db650ec44d50a1d_08d26401ae0bf0dc.json",
+      "calls": {
+        "set_material": {
+          "ok": true,
+          "seq": 1,
+          "state_hash": "feb6f49f1f1fd0cf",
+          "schema_version": "amm-tools/3",
+          "result": {
+            "E_Pa": 1700000000.0,
+            "atlas_available": true,
+            "material": "PA12",
+            "nu": 0.39,
+            "rho_kg_m3": 1010.0
+          }
+        },
+        "set_constraints": {
+          "ok": true,
+          "seq": 2,
+          "state_hash": "a1186c76d92a11bd",
+          "schema_version": "amm-tools/3",
+          "result": {
+            "cell_size": [
+              2.0,
+              "m"
+            ],
+            "families": [
+              "tpms",
+              "struts",
+              "resonator"
+            ]
+          }
+        },
+        "set_target": {
+          "ok": true,
+          "seq": 3,
+          "state_hash": "bc596f4f7c8e638b",
+          "schema_version": "amm-tools/3",
+          "result": {
+            "cannot_normalize_yet": [],
+            "normalized": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_hi": 0.38426410020438073,
+                "f_lo": 0.2955877693879852
+              }
+            },
+            "targets": {
+              "E100_min": [
+                60.0,
+                "MPa"
+              ],
+              "gap": {
+                "f_hi": [
+                  149.5,
+                  "Hz"
+                ],
+                "f_lo": [
+                  115.0,
+                  "Hz"
+                ]
+              }
+            }
+          }
+        },
+        "check_bounds": {
+          "ok": true,
+          "seq": 4,
+          "state_hash": "bc596f4f7c8e638b",
+          "schema_version": "amm-tools/3",
+          "result": {
+            "advisory": [],
+            "atlas": {
+              "best": [
+                {
+                  "slack_nominal": 0.03603070002684229,
+                  "slack_opt": 0.20823624278824707,
+                  "slack_pess": 0.03603070002684229,
+                  "spec": {
+                    "family": "resonator",
+                    "kind": "cube_bars",
+                    "params": {
+                      "c": 0.592174,
+                      "w": 0.151304
+                    }
+                  }
+                },
+                {
+                  "slack_nominal": 0.009386660626228309,
+                  "slack_opt": 0.3097223430651301,
+                  "slack_pess": 0.009386660626228309,
+                  "spec": {
+                    "family": "resonator",
+                    "kind": "cube_bars",
+                    "params": {
+                      "c": 0.616522,
+                      "w": 0.151304
+                    }
+                  }
+                },
+                {
+                  "slack_nominal": 0.07966961804259862,
+                  "slack_opt": 0.10774689790668163,
+                  "slack_pess": 0.004422089639582715,
+                  "spec": {
+                    "family": "resonator",
+                    "kind": "cube_bars",
+                    "params": {
+                      "c": 0.616522,
+                      "w": 0.138261
+                    }
+                  }
+                }
+              ],
+              "n_cells": 2714,
+              "n_clear": 3,
+              "n_possible": 193,
+              "note": "search-tier atlas with calibrated error ranges; FEASIBLE is not a certificate",
+              "verdict": "FEASIBLE"
+            },
+            "bounds_verdict": "NOT_REFUTED",
+            "cannot_normalize": [],
+            "normalized_targets": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_hi": 0.38426410020438073,
+                "f_lo": 0.2955877693879852
+              }
+            },
+            "verdict": "FEASIBLE",
+            "violated": []
+          }
+        },
+        "atlas_suggest": {
+          "ok": true,
+          "seq": 5,
+          "state_hash": "bc596f4f7c8e638b",
+          "schema_version": "amm-tools/3",
+          "result": {
+            "best": [
+              {
+                "design": {
+                  "kind": "cube_bars",
+                  "params": {
+                    "c": 0.592174,
+                    "w": 0.151304
+                  }
+                },
+                "slack_nominal": 0.03603070002684229,
+                "slack_pess": 0.03603070002684229
+              },
+              {
+                "design": {
+                  "kind": "cube_bars",
+                  "params": {
+                    "c": 0.616522,
+                    "w": 0.151304
+                  }
+                },
+                "slack_nominal": 0.009386660626228309,
+                "slack_pess": 0.009386660626228309
+              },
+              {
+                "design": {
+                  "kind": "cube_bars",
+                  "params": {
+                    "c": 0.616522,
+                    "w": 0.138261
+                  }
+                },
+                "slack_nominal": 0.07966961804259862,
+                "slack_pess": 0.004422089639582715
+              },
+              {
+                "design": {
+                  "kind": "cube_bars",
+                  "params": {
+                    "c": 0.567826,
+                    "w": 0.151304
+                  }
+                },
+                "slack_nominal": -0.009046766654797015,
+                "slack_pess": -0.009046766654797015
+              },
+              {
+                "design": {
+                  "kind": "cube_bars",
+                  "params": {
+                    "c": 0.64087,
+                    "w": 0.138261
+                  }
+                },
+                "slack_nominal": 0.04217027275832968,
+                "slack_pess": -0.014836134021426327
+              }
+            ],
+            "normalized_targets": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_hi": 0.38426410020438073,
+                "f_lo": 0.2955877693879852
+              }
+            },
+            "tier": "search (not certified)"
+          }
+        },
+        "certify": {
+          "ok": true,
+          "seq": 6,
+          "state_hash": "c4d9ea435bd81f0b",
+          "schema_version": "amm-tools/3",
+          "result": {
+            "E100_MPa": 63.75896910241373,
+            "G_MPa": 2.4927960435482093,
+            "as_built": {
+              "dilate": true,
+              "erode": false
+            },
+            "bulk_MPa": 23.16830899862888,
+            "design": {
+              "kind": "cube_bars",
+              "params": {
+                "c": 0.592174,
+                "w": 0.151304
+              }
+            },
+            "gap": {
+              "claim": [
+                0.2955877693879852,
+                0.38426410020438073
+              ],
+              "safe_interval": [
+                0.264338209864039,
+                0.6579059960900706
+              ],
+              "verdict": {
+                "verdict": "certified"
+              }
+            },
+            "gaps_Hz": [],
+            "outcome": "certified_candidate",
+            "robust": false,
+            "spec_hash": "7db650ec44d50a1d",
+            "static": {
+              "bounds": {
+                "E100": {
+                  "lower": 0.03750527594259631,
+                  "upper": 0.041838732907057176
+                },
+                "G": {
+                  "lower": 0.0014663506138518877,
+                  "upper": 0.0023499263564983127
+                },
+                "bulk": {
+                  "lower": 0.013628417058016989,
+                  "upper": 0.015287907915438513
+                },
+                "density": {
+                  "lower": 0.2355007268360126,
+                  "upper": 0.23603563621343757
+                },
+                "nu100": {
+                  "lower": 0.041502134525462746,
+                  "upper": 0.04393646984891277
+                }
+              },
+              "checks_failed": [],
+              "rung": [
+                32,
+                48,
+                64
+              ],
+              "verdict": {
+                "targets": {
+                  "E100_min": "certified"
+                },
+                "verdict": "certified"
+              }
+            },
+            "targets": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_hi": 0.38426410020438073,
+                "f_lo": 0.2955877693879852
+              }
+            },
+            "verdict": "certified"
+          }
+        }
+      },
+      "normalized_targets_exact": {
+        "E100_min": {
+          "value": 0.03529411764705882,
+          "repr": "0.03529411764705882",
+          "hex": "0x1.2121212121212p-5"
+        },
+        "f_lo": {
+          "value": 0.2955877693879852,
+          "repr": "0.2955877693879852",
+          "hex": "0x1.2eae8f6a79d79p-2"
+        },
+        "f_hi": {
+          "value": 0.38426410020438073,
+          "repr": "0.38426410020438073",
+          "hex": "0x1.897c873d9e650p-2"
+        }
+      },
+      "static_summary": {
+        "E100": {
+          "lower": 0.03750527594259631,
+          "upper": 0.041838732907057176,
+          "extrapolated": 0.03935729029845002,
+          "converged": true,
+          "mode": "order-fit",
+          "p": 1.6361677356910784,
+          "phase_spread": 0.0005637075855120868,
+          "remaining": 0.0009260071779268537,
+          "lower_Pa": 63758969.10241373,
+          "upper_Pa": 71125845.9419972,
+          "extrapolated_Pa": 66907393.50736503,
+          "lower_MPa": 63.75896910241373,
+          "upper_MPa": 71.1258459419972,
+          "extrapolated_MPa": 66.90739350736503
+        },
+        "G": {
+          "lower": 0.0014663506138518877,
+          "upper": 0.0023499263564983127,
+          "extrapolated": 0.0018442949744576819,
+          "converged": false,
+          "mode": "order-fit",
+          "p": 1.5675751604963901,
+          "phase_spread": 9.229389607398782e-05,
+          "remaining": 0.00018897218030289716,
+          "lower_Pa": 2492796.043548209,
+          "upper_Pa": 3994874.8060471313,
+          "extrapolated_Pa": 3135301.456578059,
+          "lower_MPa": 2.4927960435482093,
+          "upper_MPa": 3.9948748060471315,
+          "extrapolated_MPa": 3.135301456578059
+        },
+        "bulk": {
+          "lower": 0.013628417058016989,
+          "upper": 0.015287907915438513,
+          "extrapolated": 0.014339125395268331,
+          "converged": true,
+          "mode": "order-fit",
+          "p": 1.6475242785651902,
+          "phase_spread": 0.00021382429738550125,
+          "remaining": 0.00035535416862567126,
+          "lower_Pa": 23168308.99862888,
+          "upper_Pa": 25989443.45624547,
+          "extrapolated_Pa": 24376513.171956163,
+          "lower_MPa": 23.16830899862888,
+          "upper_MPa": 25.98944345624547,
+          "extrapolated_MPa": 24.376513171956162
+        },
+        "density": {
+          "lower": 0.2355007268360126,
+          "upper": 0.23603563621343757,
+          "extrapolated": 0.2357681815247251,
+          "converged": true,
+          "mode": "noise",
+          "p": null,
+          "phase_spread": 0.00013372734435623812,
+          "remaining": 0.00013372734435623812
+        },
+        "nu100": {
+          "lower": 0.041502134525462746,
+          "upper": 0.04393646984891277,
+          "extrapolated": 0.04256805725364093,
+          "converged": true,
+          "mode": "order-fit",
+          "p": 1.8198881674108365,
+          "phase_spread": 0.0002547263970886435,
+          "remaining": 0.0005329613640890908
+        }
+      },
+      "bloch_edges": {
+        "safe_interval": {
+          "f_star": [
+            0.264338209864039,
+            0.6579059960900706
+          ],
+          "f_Hz": [
+            102.84219200715046,
+            255.9618407318089
+          ],
+          "f_kHz": [
+            0.10284219200715046,
+            0.2559618407318089
+          ]
+        },
+        "extrapolated": {
+          "f_star": [
+            0.2525128291375507,
+            0.695651983372493
+          ],
+          "f_Hz": [
+            98.24146449274123,
+            270.6471186324006
+          ],
+          "f_kHz": [
+            0.09824146449274122,
+            0.2706471186324006
+          ]
+        },
+        "resolutions": {
+          "20": {
+            "f_star": [
+              0.264338209864039,
+              0.7563777386862839
+            ],
+            "f_Hz": [
+              102.84219200715046,
+              294.2727979882996
+            ],
+            "f_kHz": [
+              0.10284219200715046,
+              0.2942727979882996
+            ]
+          },
+          "30": {
+            "f_star": [
+              0.25726766324978406,
+              0.7263058780108467
+            ],
+            "f_Hz": [
+              100.09135809300419,
+              282.5731800208998
+            ],
+            "f_kHz": [
+              0.10009135809300419,
+              0.2825731800208998
+            ]
+          },
+          "40": {
+            "f_star": [
+              0.25518742332568195,
+              0.7145249770137042
+            ],
+            "f_Hz": [
+              99.28202964288914,
+              277.9897575826964
+            ],
+            "f_kHz": [
+              0.09928202964288914,
+              0.27798975758269645
+            ]
+          }
+        },
+        "phase_edges_n30": {
+          "0.0": {
+            "f_star": [
+              0.25726766324978406,
+              0.7263058780108467
+            ],
+            "f_Hz": [
+              100.09135809300419,
+              282.5731800208998
+            ],
+            "f_kHz": [
+              0.10009135809300419,
+              0.2825731800208998
+            ]
+          },
+          "0.25": {
+            "f_star": [
+              0.2602079134244138,
+              0.7368009509864574
+            ],
+            "f_Hz": [
+              101.23527812319527,
+              286.6563442015227
+            ],
+            "f_kHz": [
+              0.10123527812319527,
+              0.2866563442015227
+            ]
+          },
+          "0.5": {
+            "f_star": [
+              0.26211376346097515,
+              0.742147535803476
+            ],
+            "f_Hz": [
+              101.97675925639085,
+              288.73646157319274
+            ],
+            "f_kHz": [
+              0.10197675925639085,
+              0.2887364615731927
+            ]
+          }
+        }
+      },
+      "bloch_feature": {
+        "method": "parameter w (bar width)",
+        "min_voxels": 3.0,
+        "n": 40,
+        "passed": true,
+        "size": 0.151304,
+        "voxels": 6.05216
+      },
+      "static_feature": {
+        "method": "parameter w (bar width)",
+        "min_voxels": 3.0,
+        "n": 64,
+        "passed": true,
+        "size": 0.151304,
+        "voxels": 9.683456
+      },
+      "bloch_claim": {
+        "below_band": 6,
+        "f_hi": 0.38426410020438073,
+        "f_lo": 0.2955877693879852
+      },
+      "bloch_n_k": 37,
+      "bloch_resolutions_meta": {
+        "20": {
+          "failures": [],
+          "n_failures": 0,
+          "ndof": 8166,
+          "numerically_sane": true,
+          "passed": true,
+          "seconds": 32.44
+        },
+        "30": {
+          "failures": [],
+          "n_failures": 0,
+          "ndof": 25428,
+          "numerically_sane": true,
+          "passed": true,
+          "seconds": 116.62
+        }
+      },
+      "as_built_summary": {
+        "passed": false,
+        "offset_frac": 0.01,
+        "offset_mm": 20.0,
+        "cases": {
+          "dilate": {
+            "E100": 0.052499385656892224,
+            "density": 0.26313731651825867,
+            "gap_ok": true,
+            "passed": true,
+            "static_failed": [],
+            "static_ok": true
+          },
+          "erode": {
+            "E100": 0.03198513006060131,
+            "density": 0.21030699931844873,
+            "gap_ok": true,
+            "passed": false,
+            "static_failed": [
+              "E100_min: E100=0.031985 vs 0.03529411764705882"
+            ],
+            "static_ok": false
+          }
+        }
+      },
+      "certify_wall_s": 306.83
+    },
+    "gates": {
+      "E1": {
+        "passed": true,
+        "A1_vs_A2": {
+          "E100_min": {
+            "A1": 0.03529411764705882,
+            "A2": 0.03529411764705882,
+            "abs_diff": 0.0,
+            "rel_diff": 0.0,
+            "ulp_diff": 0,
+            "pass": true
+          },
+          "f_lo": {
+            "A1": 0.2955877693879852,
+            "A2": 0.2955877693879852,
+            "abs_diff": 0.0,
+            "rel_diff": 0.0,
+            "ulp_diff": 0,
+            "pass": true
+          },
+          "f_hi": {
+            "A1": 0.38426410020438073,
+            "A2": 0.38426410020438073,
+            "abs_diff": 0.0,
+            "rel_diff": 0.0,
+            "ulp_diff": 0,
+            "pass": true
+          }
+        },
+        "A1_vs_A1b": {
+          "E100_min": {
+            "A1_kHz": 0.03529411764705882,
+            "A1b_Hz": 0.03529411764705882,
+            "abs_diff": 0.0,
+            "rel_diff": 0.0,
+            "ulp_diff": 0,
+            "pass": true
+          },
+          "f_lo": {
+            "A1_kHz": 0.2955877693879852,
+            "A1b_Hz": 0.2955877693879852,
+            "abs_diff": 0.0,
+            "rel_diff": 0.0,
+            "ulp_diff": 0,
+            "pass": true
+          },
+          "f_hi": {
+            "A1_kHz": 0.38426410020438073,
+            "A1b_Hz": 0.38426410020438073,
+            "abs_diff": 0.0,
+            "rel_diff": 0.0,
+            "ulp_diff": 0,
+            "pass": true
+          }
+        }
+      },
+      "E2": {
+        "passed": true,
+        "exact_checks": {
+          "bounds_verdict": true,
+          "bounds_violated": true,
+          "atlas_verdict": true,
+          "check_bounds_verdict": true,
+          "atlas_suggest_top5_order": true,
+          "static_verdict": true,
+          "static_rung": true,
+          "gap_verdict": true,
+          "overall_verdict_certified": true,
+          "outcome_certified_candidate": true,
+          "as_built_booleans": true
+        },
+        "max_static_rel_diff": 0.0,
+        "max_bloch_norm_rel_diff": 0.0,
+        "static_rel_diffs": {
+          "E100.lower": {
+            "A1": 0.03750527594259631,
+            "A2": 0.03750527594259631,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "E100.upper": {
+            "A1": 0.041838732907057176,
+            "A2": 0.041838732907057176,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "E100.extrapolated": {
+            "A1": 0.03935729029845002,
+            "A2": 0.03935729029845002,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "G.lower": {
+            "A1": 0.0014663506138518877,
+            "A2": 0.0014663506138518877,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "G.upper": {
+            "A1": 0.0023499263564983127,
+            "A2": 0.0023499263564983127,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "G.extrapolated": {
+            "A1": 0.0018442949744576819,
+            "A2": 0.0018442949744576819,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "bulk.lower": {
+            "A1": 0.013628417058016989,
+            "A2": 0.013628417058016989,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "bulk.upper": {
+            "A1": 0.015287907915438513,
+            "A2": 0.015287907915438513,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "bulk.extrapolated": {
+            "A1": 0.014339125395268331,
+            "A2": 0.014339125395268331,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "density.lower": {
+            "A1": 0.2355007268360126,
+            "A2": 0.2355007268360126,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "density.upper": {
+            "A1": 0.23603563621343757,
+            "A2": 0.23603563621343757,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "density.extrapolated": {
+            "A1": 0.2357681815247251,
+            "A2": 0.2357681815247251,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "nu100.lower": {
+            "A1": 0.041502134525462746,
+            "A2": 0.041502134525462746,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "nu100.upper": {
+            "A1": 0.04393646984891277,
+            "A2": 0.04393646984891277,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "nu100.extrapolated": {
+            "A1": 0.04256805725364093,
+            "A2": 0.04256805725364093,
+            "rel_diff": 0.0,
+            "pass": true
+          }
+        },
+        "bloch_norm_diffs": {
+          "safe_interval.lo": {
+            "A1_f_star": 0.264338209864039,
+            "A2_f_star": 0.264338209864039,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "safe_interval.hi": {
+            "A1_f_star": 0.6579059960900706,
+            "A2_f_star": 0.6579059960900706,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "extrapolated.lo": {
+            "A1_f_star": 0.2525128291375507,
+            "A2_f_star": 0.2525128291375507,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "extrapolated.hi": {
+            "A1_f_star": 0.695651983372493,
+            "A2_f_star": 0.695651983372493,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "n20.lo": {
+            "A1_f_star": 0.264338209864039,
+            "A2_f_star": 0.264338209864039,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "n20.hi": {
+            "A1_f_star": 0.7563777386862839,
+            "A2_f_star": 0.7563777386862839,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "n30.lo": {
+            "A1_f_star": 0.25726766324978406,
+            "A2_f_star": 0.25726766324978406,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "n30.hi": {
+            "A1_f_star": 0.7263058780108467,
+            "A2_f_star": 0.7263058780108467,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "n40.lo": {
+            "A1_f_star": 0.25518742332568195,
+            "A2_f_star": 0.25518742332568195,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "n40.hi": {
+            "A1_f_star": 0.7145249770137042,
+            "A2_f_star": 0.7145249770137042,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "phase_n30_0.0.lo": {
+            "A1_f_star": 0.25726766324978406,
+            "A2_f_star": 0.25726766324978406,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "phase_n30_0.0.hi": {
+            "A1_f_star": 0.7263058780108467,
+            "A2_f_star": 0.7263058780108467,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "phase_n30_0.25.lo": {
+            "A1_f_star": 0.2602079134244138,
+            "A2_f_star": 0.2602079134244138,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "phase_n30_0.25.hi": {
+            "A1_f_star": 0.7368009509864574,
+            "A2_f_star": 0.7368009509864574,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "phase_n30_0.5.lo": {
+            "A1_f_star": 0.26211376346097515,
+            "A2_f_star": 0.26211376346097515,
+            "rel_diff": 0.0,
+            "pass": true
+          },
+          "phase_n30_0.5.hi": {
+            "A1_f_star": 0.742147535803476,
+            "A2_f_star": 0.742147535803476,
+            "rel_diff": 0.0,
+            "pass": true
+          }
+        }
+      },
+      "E3": {
+        "passed": true,
+        "max_ratio_rel_err": 1.4210854715202004e-16,
+        "edges": {
+          "safe_interval.lo": {
+            "A1_Hz": 10284.219200715046,
+            "A2_Hz": 102.84219200715046,
+            "ratio_A1_over_A2": 100.0,
+            "rel_err_from_100": 0.0,
+            "pass": true
+          },
+          "safe_interval.hi": {
+            "A1_Hz": 25596.18407318089,
+            "A2_Hz": 255.9618407318089,
+            "ratio_A1_over_A2": 100.0,
+            "rel_err_from_100": 0.0,
+            "pass": true
+          },
+          "extrapolated.lo": {
+            "A1_Hz": 9824.146449274123,
+            "A2_Hz": 98.24146449274123,
+            "ratio_A1_over_A2": 100.0,
+            "rel_err_from_100": 0.0,
+            "pass": true
+          },
+          "extrapolated.hi": {
+            "A1_Hz": 27064.711863240056,
+            "A2_Hz": 270.6471186324006,
+            "ratio_A1_over_A2": 100.0,
+            "rel_err_from_100": 0.0,
+            "pass": true
+          },
+          "n20.lo": {
+            "A1_Hz": 10284.219200715046,
+            "A2_Hz": 102.84219200715046,
+            "ratio_A1_over_A2": 100.0,
+            "rel_err_from_100": 0.0,
+            "pass": true
+          },
+          "n20.hi": {
+            "A1_Hz": 29427.27979882996,
+            "A2_Hz": 294.2727979882996,
+            "ratio_A1_over_A2": 100.0,
+            "rel_err_from_100": 0.0,
+            "pass": true
+          },
+          "n30.lo": {
+            "A1_Hz": 10009.135809300418,
+            "A2_Hz": 100.09135809300419,
+            "ratio_A1_over_A2": 100.0,
+            "rel_err_from_100": 0.0,
+            "pass": true
+          },
+          "n30.hi": {
+            "A1_Hz": 28257.31800208998,
+            "A2_Hz": 282.5731800208998,
+            "ratio_A1_over_A2": 100.0,
+            "rel_err_from_100": 0.0,
+            "pass": true
+          },
+          "n40.lo": {
+            "A1_Hz": 9928.202964288914,
+            "A2_Hz": 99.28202964288914,
+            "ratio_A1_over_A2": 100.0,
+            "rel_err_from_100": 0.0,
+            "pass": true
+          },
+          "n40.hi": {
+            "A1_Hz": 27798.975758269644,
+            "A2_Hz": 277.9897575826964,
+            "ratio_A1_over_A2": 100.0,
+            "rel_err_from_100": 0.0,
+            "pass": true
+          },
+          "phase_n30_0.0.lo": {
+            "A1_Hz": 10009.135809300418,
+            "A2_Hz": 100.09135809300419,
+            "ratio_A1_over_A2": 100.0,
+            "rel_err_from_100": 0.0,
+            "pass": true
+          },
+          "phase_n30_0.0.hi": {
+            "A1_Hz": 28257.31800208998,
+            "A2_Hz": 282.5731800208998,
+            "ratio_A1_over_A2": 100.0,
+            "rel_err_from_100": 0.0,
+            "pass": true
+          },
+          "phase_n30_0.25.lo": {
+            "A1_Hz": 10123.527812319528,
+            "A2_Hz": 101.23527812319527,
+            "ratio_A1_over_A2": 100.0,
+            "rel_err_from_100": 0.0,
+            "pass": true
+          },
+          "phase_n30_0.25.hi": {
+            "A1_Hz": 28665.63442015227,
+            "A2_Hz": 286.6563442015227,
+            "ratio_A1_over_A2": 100.0,
+            "rel_err_from_100": 0.0,
+            "pass": true
+          },
+          "phase_n30_0.5.lo": {
+            "A1_Hz": 10197.675925639085,
+            "A2_Hz": 101.97675925639085,
+            "ratio_A1_over_A2": 100.0,
+            "rel_err_from_100": 0.0,
+            "pass": true
+          },
+          "phase_n30_0.5.hi": {
+            "A1_Hz": 28873.646157319272,
+            "A2_Hz": 288.73646157319274,
+            "ratio_A1_over_A2": 99.99999999999999,
+            "rel_err_from_100": 1.4210854715202004e-16,
+            "pass": true
+          }
+        }
+      }
+    },
+    "secondary": {
+      "S1_V5_parity": {
+        "static_bounds_rel_diff": {
+          "E100.lower": {
+            "A1_new": 0.03750527594259631,
+            "V5_archived": 0.03750527594259631,
+            "rel_diff": 0.0
+          },
+          "E100.upper": {
+            "A1_new": 0.041838732907057176,
+            "V5_archived": 0.041838732907057176,
+            "rel_diff": 0.0
+          },
+          "G.lower": {
+            "A1_new": 0.0014663506138518877,
+            "V5_archived": 0.0014663506138518877,
+            "rel_diff": 0.0
+          },
+          "G.upper": {
+            "A1_new": 0.0023499263564983127,
+            "V5_archived": 0.0023499263564983127,
+            "rel_diff": 0.0
+          },
+          "bulk.lower": {
+            "A1_new": 0.013628417058016989,
+            "V5_archived": 0.013628417058016989,
+            "rel_diff": 0.0
+          },
+          "bulk.upper": {
+            "A1_new": 0.015287907915438513,
+            "V5_archived": 0.015287907915438513,
+            "rel_diff": 0.0
+          },
+          "density.lower": {
+            "A1_new": 0.2355007268360126,
+            "V5_archived": 0.2355007268360126,
+            "rel_diff": 0.0
+          },
+          "density.upper": {
+            "A1_new": 0.23603563621343757,
+            "V5_archived": 0.23603563621343757,
+            "rel_diff": 0.0
+          },
+          "nu100.lower": {
+            "A1_new": 0.041502134525462746,
+            "V5_archived": 0.041502134525462746,
+            "rel_diff": 0.0
+          },
+          "nu100.upper": {
+            "A1_new": 0.04393646984891277,
+            "V5_archived": 0.04393646984891277,
+            "rel_diff": 0.0
+          }
+        },
+        "safe_interval_rel_diff": {
+          "lo": {
+            "A1_new": 0.264338209864039,
+            "V5_archived": 0.264338209864039,
+            "rel_diff": 0.0
+          },
+          "hi": {
+            "A1_new": 0.6579059960900706,
+            "V5_archived": 0.6579059960900706,
+            "rel_diff": 0.0
+          }
+        },
+        "verdict_match": true,
+        "as_built_match": true
+      },
+      "S4_as_built_physical_offset_mm": {
+        "A1_20mm": 0.2,
+        "A2_2m": 20.0,
+        "ratio": 100.0
+      }
+    }
+  },
+  "split_b": {
+    "c_t_PA12_m_per_s": 778.1106791942551,
+    "a_m": 0.02,
+    "zero_tol_f": 0.001,
+    "f_hi_nom": 0.002,
+    "f_hi_Hz": 77.81106791942551,
+    "cases": {
+      "B1_pos_0009_Hz": {
+        "case_id": "B1_pos_0009_Hz",
+        "config": {
+          "case_id": "B1_pos_0009_Hz",
+          "category": "positive_below_cutoff",
+          "f_lo_nom": 0.0009,
+          "f_hi_nom": 0.002,
+          "unit": "Hz",
+          "f_lo_in": 35.014980563741474,
+          "f_hi_in": 77.81106791942551
+        },
+        "session_dir": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T11\\sessions\\B1_pos_0009_Hz",
+        "stage1_conversion_validation": {
+          "units_normalize": {
+            "normalized": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_lo": 0.0008999999999999999,
+                "f_hi": 0.002
+              }
+            },
+            "missing": [],
+            "f_lo_actual": 0.0008999999999999999,
+            "f_hi_actual": 0.002,
+            "f_lo_repr": "0.0008999999999999999",
+            "f_hi_repr": "0.002",
+            "f_lo_hex": "0x1.d7dbf487fcb91p-11",
+            "f_hi_hex": "0x1.0624dd2f1a9fcp-9",
+            "delta_cut": -0.00010000000000000015,
+            "delta_cut_repr": "-0.00010000000000000015",
+            "delta_cut_over_ulp_001": -461168601842739.5,
+            "ulp_distance_from_001": -814250812628587,
+            "predicates": {
+              "f_lo_gt_0": true,
+              "f_hi_gt_f_lo": true,
+              "f_lo_gt_zero_tol_f": false,
+              "f_lo_eq_zero_tol_f": false
+            }
+          },
+          "session_set_target": {
+            "ok": true,
+            "error": null,
+            "normalized": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_hi": 0.002,
+                "f_lo": 0.0008999999999999999
+              }
+            },
+            "session_evidence_after_set_target": []
+          }
+        },
+        "stage2_analytic_bounds": {
+          "bounds_check_request_direct": {
+            "verdict": "NOT_REFUTED",
+            "violated": [],
+            "advisory": [],
+            "margins": {
+              "E100_min": {
+                "bound": "V1",
+                "limit": 1.0,
+                "ratio_to_bound": 0.03529411764705882
+              }
+            },
+            "targets": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_lo": 0.0008999999999999999,
+                "f_hi": 0.002
+              }
+            }
+          },
+          "session_check_bounds": {
+            "ok": true,
+            "bounds_verdict": "NOT_REFUTED",
+            "violated": [],
+            "advisory": [],
+            "atlas": {
+              "verdict": "NOT_FOUND_IN_FAMILIES",
+              "n_cells": 2714,
+              "n_clear": 0,
+              "n_possible": 0,
+              "note": "search-tier atlas with calibrated error ranges; FEASIBLE is not a certificate"
+            },
+            "top_level_verdict": "NOT_FOUND_IN_FAMILIES"
+          }
+        },
+        "stage3_numerical_admissibility": {
+          "bloch_certify_gap_direct": {
+            "admissible": false,
+            "exception_type": "ValueError",
+            "exception_message": "need f_hi > f_lo > zero_tol_f",
+            "passed": false,
+            "resolutions": {},
+            "has_convergence": false
+          },
+          "certify_bloch_block_direct": {
+            "passed": false,
+            "reason": "solver error: need f_hi > f_lo > zero_tol_f",
+            "verdict": {
+              "verdict": "undetermined",
+              "reason": "solver error: need f_hi > f_lo > zero_tol_f"
+            },
+            "feature": {
+              "size": 0.151304,
+              "method": "parameter w (bar width)",
+              "n": 40,
+              "voxels": 6.05216,
+              "min_voxels": 3.0,
+              "passed": true
+            },
+            "claim": null,
+            "n_k": null,
+            "resolution_keys": [],
+            "resolutions": {},
+            "has_convergence": false,
+            "safe_interval": null
+          },
+          "wall_s": 16.37
+        },
+        "stage4_certificate_verdict": {
+          "status": "executed",
+          "wall_s": 80.42,
+          "certificate_file": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T11\\sessions\\B1_pos_0009_Hz\\certificates\\7db650ec44d50a1d_fe2dc3aef40f19d6.json",
+          "ok": true,
+          "verdict": "undetermined",
+          "outcome": "numerically_undetermined",
+          "robust": false,
+          "static": {
+            "bounds": {
+              "E100": {
+                "lower": 0.03750527594259631,
+                "upper": 0.041838732907057176
+              },
+              "G": {
+                "lower": 0.0014663506138518877,
+                "upper": 0.0023499263564983127
+              },
+              "bulk": {
+                "lower": 0.013628417058016989,
+                "upper": 0.015287907915438513
+              },
+              "density": {
+                "lower": 0.2355007268360126,
+                "upper": 0.23603563621343757
+              },
+              "nu100": {
+                "lower": 0.041502134525462746,
+                "upper": 0.04393646984891277
+              }
+            },
+            "checks_failed": [],
+            "rung": [
+              32,
+              48,
+              64
+            ],
+            "verdict": {
+              "targets": {
+                "E100_min": "certified"
+              },
+              "verdict": "certified"
+            }
+          },
+          "gap": {
+            "claim": [
+              0.0008999999999999999,
+              0.002
+            ],
+            "safe_interval": null,
+            "verdict": {
+              "reason": "solver error: need f_hi > f_lo > zero_tol_f",
+              "verdict": "undetermined"
+            }
+          },
+          "as_built": {
+            "dilate": true,
+            "erode": false
+          },
+          "full_bloch_block": {
+            "passed": false,
+            "reason": "solver error: need f_hi > f_lo > zero_tol_f",
+            "verdict": {
+              "reason": "solver error: need f_hi > f_lo > zero_tol_f",
+              "verdict": "undetermined"
+            },
+            "feature": {
+              "method": "parameter w (bar width)",
+              "min_voxels": 3.0,
+              "n": 40,
+              "passed": true,
+              "size": 0.151304,
+              "voxels": 6.05216
+            },
+            "claim": null,
+            "n_k": null,
+            "resolution_keys": [],
+            "resolutions": {},
+            "has_convergence": false,
+            "safe_interval": null
+          }
+        }
+      },
+      "B2_pos_0010_Hz": {
+        "case_id": "B2_pos_0010_Hz",
+        "config": {
+          "case_id": "B2_pos_0010_Hz",
+          "category": "positive_nominal_cutoff_roundtrip",
+          "f_lo_nom": 0.001,
+          "f_hi_nom": 0.002,
+          "unit": "Hz",
+          "f_lo_in": 38.905533959712756,
+          "f_hi_in": 77.81106791942551
+        },
+        "session_dir": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T11\\sessions\\B2_pos_0010_Hz",
+        "stage1_conversion_validation": {
+          "units_normalize": {
+            "normalized": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_lo": 0.001,
+                "f_hi": 0.002
+              }
+            },
+            "missing": [],
+            "f_lo_actual": 0.001,
+            "f_hi_actual": 0.002,
+            "f_lo_repr": "0.001",
+            "f_hi_repr": "0.002",
+            "f_lo_hex": "0x1.0624dd2f1a9fcp-10",
+            "f_hi_hex": "0x1.0624dd2f1a9fcp-9",
+            "delta_cut": 0.0,
+            "delta_cut_repr": "0.0",
+            "delta_cut_over_ulp_001": 0.0,
+            "ulp_distance_from_001": 0,
+            "predicates": {
+              "f_lo_gt_0": true,
+              "f_hi_gt_f_lo": true,
+              "f_lo_gt_zero_tol_f": false,
+              "f_lo_eq_zero_tol_f": true
+            }
+          },
+          "session_set_target": {
+            "ok": true,
+            "error": null,
+            "normalized": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_hi": 0.002,
+                "f_lo": 0.001
+              }
+            },
+            "session_evidence_after_set_target": []
+          }
+        },
+        "stage2_analytic_bounds": {
+          "bounds_check_request_direct": {
+            "verdict": "NOT_REFUTED",
+            "violated": [],
+            "advisory": [],
+            "margins": {
+              "E100_min": {
+                "bound": "V1",
+                "limit": 1.0,
+                "ratio_to_bound": 0.03529411764705882
+              }
+            },
+            "targets": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_lo": 0.001,
+                "f_hi": 0.002
+              }
+            }
+          },
+          "session_check_bounds": {
+            "ok": true,
+            "bounds_verdict": "NOT_REFUTED",
+            "violated": [],
+            "advisory": [],
+            "atlas": {
+              "verdict": "NOT_FOUND_IN_FAMILIES",
+              "n_cells": 2714,
+              "n_clear": 0,
+              "n_possible": 0,
+              "note": "search-tier atlas with calibrated error ranges; FEASIBLE is not a certificate"
+            },
+            "top_level_verdict": "NOT_FOUND_IN_FAMILIES"
+          }
+        },
+        "stage3_numerical_admissibility": {
+          "bloch_certify_gap_direct": {
+            "admissible": false,
+            "exception_type": "ValueError",
+            "exception_message": "need f_hi > f_lo > zero_tol_f",
+            "passed": false,
+            "resolutions": {},
+            "has_convergence": false
+          },
+          "certify_bloch_block_direct": {
+            "passed": false,
+            "reason": "solver error: need f_hi > f_lo > zero_tol_f",
+            "verdict": {
+              "verdict": "undetermined",
+              "reason": "solver error: need f_hi > f_lo > zero_tol_f"
+            },
+            "feature": {
+              "size": 0.151304,
+              "method": "parameter w (bar width)",
+              "n": 40,
+              "voxels": 6.05216,
+              "min_voxels": 3.0,
+              "passed": true
+            },
+            "claim": null,
+            "n_k": null,
+            "resolution_keys": [],
+            "resolutions": {},
+            "has_convergence": false,
+            "safe_interval": null
+          },
+          "wall_s": 16.37
+        },
+        "stage4_certificate_verdict": {
+          "status": "executed",
+          "wall_s": 80.81,
+          "certificate_file": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T11\\sessions\\B2_pos_0010_Hz\\certificates\\7db650ec44d50a1d_0bb8e21459093180.json",
+          "ok": true,
+          "verdict": "undetermined",
+          "outcome": "numerically_undetermined",
+          "robust": false,
+          "static": {
+            "bounds": {
+              "E100": {
+                "lower": 0.03750527594259631,
+                "upper": 0.041838732907057176
+              },
+              "G": {
+                "lower": 0.0014663506138518877,
+                "upper": 0.0023499263564983127
+              },
+              "bulk": {
+                "lower": 0.013628417058016989,
+                "upper": 0.015287907915438513
+              },
+              "density": {
+                "lower": 0.2355007268360126,
+                "upper": 0.23603563621343757
+              },
+              "nu100": {
+                "lower": 0.041502134525462746,
+                "upper": 0.04393646984891277
+              }
+            },
+            "checks_failed": [],
+            "rung": [
+              32,
+              48,
+              64
+            ],
+            "verdict": {
+              "targets": {
+                "E100_min": "certified"
+              },
+              "verdict": "certified"
+            }
+          },
+          "gap": {
+            "claim": [
+              0.001,
+              0.002
+            ],
+            "safe_interval": null,
+            "verdict": {
+              "reason": "solver error: need f_hi > f_lo > zero_tol_f",
+              "verdict": "undetermined"
+            }
+          },
+          "as_built": {
+            "dilate": true,
+            "erode": false
+          },
+          "full_bloch_block": {
+            "passed": false,
+            "reason": "solver error: need f_hi > f_lo > zero_tol_f",
+            "verdict": {
+              "reason": "solver error: need f_hi > f_lo > zero_tol_f",
+              "verdict": "undetermined"
+            },
+            "feature": {
+              "method": "parameter w (bar width)",
+              "min_voxels": 3.0,
+              "n": 40,
+              "passed": true,
+              "size": 0.151304,
+              "voxels": 6.05216
+            },
+            "claim": null,
+            "n_k": null,
+            "resolution_keys": [],
+            "resolutions": {},
+            "has_convergence": false,
+            "safe_interval": null
+          }
+        }
+      },
+      "B3_pos_0011_Hz": {
+        "case_id": "B3_pos_0011_Hz",
+        "config": {
+          "case_id": "B3_pos_0011_Hz",
+          "category": "positive_above_cutoff",
+          "f_lo_nom": 0.0011,
+          "f_hi_nom": 0.002,
+          "unit": "Hz",
+          "f_lo_in": 42.79608735568403,
+          "f_hi_in": 77.81106791942551
+        },
+        "session_dir": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T11\\sessions\\B3_pos_0011_Hz",
+        "stage1_conversion_validation": {
+          "units_normalize": {
+            "normalized": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_lo": 0.0011,
+                "f_hi": 0.002
+              }
+            },
+            "missing": [],
+            "f_lo_actual": 0.0011,
+            "f_hi_actual": 0.002,
+            "f_lo_repr": "0.0011",
+            "f_hi_repr": "0.002",
+            "f_lo_hex": "0x1.205bc01a36e2fp-10",
+            "f_hi_hex": "0x1.0624dd2f1a9fcp-9",
+            "delta_cut": 0.00010000000000000005,
+            "delta_cut_repr": "0.00010000000000000005",
+            "delta_cut_over_ulp_001": 461168601842739.0,
+            "ulp_distance_from_001": 461168601842739,
+            "predicates": {
+              "f_lo_gt_0": true,
+              "f_hi_gt_f_lo": true,
+              "f_lo_gt_zero_tol_f": true,
+              "f_lo_eq_zero_tol_f": false
+            }
+          },
+          "session_set_target": {
+            "ok": true,
+            "error": null,
+            "normalized": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_hi": 0.002,
+                "f_lo": 0.0011
+              }
+            },
+            "session_evidence_after_set_target": []
+          }
+        },
+        "stage2_analytic_bounds": {
+          "bounds_check_request_direct": {
+            "verdict": "NOT_REFUTED",
+            "violated": [],
+            "advisory": [],
+            "margins": {
+              "E100_min": {
+                "bound": "V1",
+                "limit": 1.0,
+                "ratio_to_bound": 0.03529411764705882
+              }
+            },
+            "targets": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_lo": 0.0011,
+                "f_hi": 0.002
+              }
+            }
+          },
+          "session_check_bounds": {
+            "ok": true,
+            "bounds_verdict": "NOT_REFUTED",
+            "violated": [],
+            "advisory": [],
+            "atlas": {
+              "verdict": "NOT_FOUND_IN_FAMILIES",
+              "n_cells": 2714,
+              "n_clear": 0,
+              "n_possible": 0,
+              "note": "search-tier atlas with calibrated error ranges; FEASIBLE is not a certificate"
+            },
+            "top_level_verdict": "NOT_FOUND_IN_FAMILIES"
+          }
+        },
+        "stage3_numerical_admissibility": {
+          "bloch_certify_gap_direct": {
+            "admissible": true,
+            "exception_type": null,
+            "exception_message": null,
+            "passed": false,
+            "claim": {
+              "below_band": 3,
+              "f_lo": 0.0011,
+              "f_hi": 0.002
+            },
+            "n_k": 31,
+            "resolutions": {
+              "20": {
+                "ndof": 8166,
+                "passed": false,
+                "numerically_sane": true,
+                "n_failures": 29,
+                "failures_sample": [
+                  {
+                    "k": [
+                      0.25,
+                      0.0,
+                      0.0
+                    ],
+                    "below_lo": 0,
+                    "below_hi": 0
+                  },
+                  {
+                    "k": [
+                      0.5,
+                      0.0,
+                      0.0
+                    ],
+                    "below_lo": 0,
+                    "below_hi": 0
+                  },
+                  {
+                    "k": [
+                      0.75,
+                      0.0,
+                      0.0
+                    ],
+                    "below_lo": 0,
+                    "below_hi": 0
+                  },
+                  {
+                    "k": [
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "below_lo": 0,
+                    "below_hi": 0
+                  },
+                  {
+                    "k": [
+                      1.0,
+                      0.25,
+                      0.0
+                    ],
+                    "below_lo": 0,
+                    "below_hi": 0
+                  }
+                ]
+              },
+              "30": {
+                "ndof": 25428,
+                "passed": false,
+                "numerically_sane": true,
+                "n_failures": 29,
+                "failures_sample": [
+                  {
+                    "k": [
+                      0.25,
+                      0.0,
+                      0.0
+                    ],
+                    "below_lo": 0,
+                    "below_hi": 0
+                  },
+                  {
+                    "k": [
+                      0.5,
+                      0.0,
+                      0.0
+                    ],
+                    "below_lo": 0,
+                    "below_hi": 0
+                  },
+                  {
+                    "k": [
+                      0.75,
+                      0.0,
+                      0.0
+                    ],
+                    "below_lo": 0,
+                    "below_hi": 0
+                  },
+                  {
+                    "k": [
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "below_lo": 0,
+                    "below_hi": 0
+                  },
+                  {
+                    "k": [
+                      1.0,
+                      0.25,
+                      0.0
+                    ],
+                    "below_lo": 0,
+                    "below_hi": 0
+                  }
+                ]
+              }
+            },
+            "has_convergence": false,
+            "convergence": null,
+            "gap_verdict": {
+              "verdict": "undetermined",
+              "evidence": "against",
+              "reason": "modes inside the claimed interval at every resolution (likely false, not provable)"
+            }
+          },
+          "certify_bloch_block_direct": {
+            "passed": false,
+            "reason": null,
+            "verdict": {
+              "verdict": "undetermined",
+              "evidence": "against",
+              "reason": "modes inside the claimed interval at every resolution (likely false, not provable)"
+            },
+            "feature": {
+              "size": 0.151304,
+              "method": "parameter w (bar width)",
+              "n": 40,
+              "voxels": 6.05216,
+              "min_voxels": 3.0,
+              "passed": true
+            },
+            "claim": {
+              "below_band": 3,
+              "f_lo": 0.0011,
+              "f_hi": 0.002
+            },
+            "n_k": 37,
+            "resolution_keys": [
+              "20",
+              "30"
+            ],
+            "resolutions": {
+              "20": {
+                "ndof": 8166,
+                "passed": false,
+                "numerically_sane": true,
+                "n_failures": 35,
+                "failures_sample": [
+                  {
+                    "k": [
+                      0.25,
+                      0.0,
+                      0.0
+                    ],
+                    "below_lo": 0,
+                    "below_hi": 0
+                  },
+                  {
+                    "k": [
+                      0.5,
+                      0.0,
+                      0.0
+                    ],
+                    "below_lo": 0,
+                    "below_hi": 0
+                  },
+                  {
+                    "k": [
+                      0.75,
+                      0.0,
+                      0.0
+                    ],
+                    "below_lo": 0,
+                    "below_hi": 0
+                  },
+                  {
+                    "k": [
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "below_lo": 0,
+                    "below_hi": 0
+                  },
+                  {
+                    "k": [
+                      1.0,
+                      0.25,
+                      0.0
+                    ],
+                    "below_lo": 0,
+                    "below_hi": 0
+                  }
+                ]
+              },
+              "30": {
+                "ndof": 25428,
+                "passed": false,
+                "numerically_sane": true,
+                "n_failures": 35,
+                "failures_sample": [
+                  {
+                    "k": [
+                      0.25,
+                      0.0,
+                      0.0
+                    ],
+                    "below_lo": 0,
+                    "below_hi": 0
+                  },
+                  {
+                    "k": [
+                      0.5,
+                      0.0,
+                      0.0
+                    ],
+                    "below_lo": 0,
+                    "below_hi": 0
+                  },
+                  {
+                    "k": [
+                      0.75,
+                      0.0,
+                      0.0
+                    ],
+                    "below_lo": 0,
+                    "below_hi": 0
+                  },
+                  {
+                    "k": [
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    "below_lo": 0,
+                    "below_hi": 0
+                  },
+                  {
+                    "k": [
+                      1.0,
+                      0.25,
+                      0.0
+                    ],
+                    "below_lo": 0,
+                    "below_hi": 0
+                  }
+                ]
+              }
+            },
+            "has_convergence": false,
+            "safe_interval": null
+          },
+          "wall_s": 129.05
+        },
+        "stage4_certificate_verdict": {
+          "status": "executed",
+          "wall_s": 153.69,
+          "certificate_file": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T11\\sessions\\B3_pos_0011_Hz\\certificates\\7db650ec44d50a1d_30719827a9088a60.json",
+          "ok": true,
+          "verdict": "undetermined",
+          "outcome": "numerically_undetermined",
+          "robust": false,
+          "static": {
+            "bounds": {
+              "E100": {
+                "lower": 0.03750527594259631,
+                "upper": 0.041838732907057176
+              },
+              "G": {
+                "lower": 0.0014663506138518877,
+                "upper": 0.0023499263564983127
+              },
+              "bulk": {
+                "lower": 0.013628417058016989,
+                "upper": 0.015287907915438513
+              },
+              "density": {
+                "lower": 0.2355007268360126,
+                "upper": 0.23603563621343757
+              },
+              "nu100": {
+                "lower": 0.041502134525462746,
+                "upper": 0.04393646984891277
+              }
+            },
+            "checks_failed": [],
+            "rung": [
+              32,
+              48,
+              64
+            ],
+            "verdict": {
+              "targets": {
+                "E100_min": "certified"
+              },
+              "verdict": "certified"
+            }
+          },
+          "gap": {
+            "claim": [
+              0.0011,
+              0.002
+            ],
+            "safe_interval": null,
+            "verdict": {
+              "evidence": "against",
+              "reason": "modes inside the claimed interval at every resolution (likely false, not provable)",
+              "verdict": "undetermined"
+            }
+          },
+          "as_built": {
+            "dilate": false,
+            "erode": false
+          },
+          "full_bloch_block": {
+            "passed": false,
+            "reason": null,
+            "verdict": {
+              "evidence": "against",
+              "reason": "modes inside the claimed interval at every resolution (likely false, not provable)",
+              "verdict": "undetermined"
+            },
+            "feature": {
+              "method": "parameter w (bar width)",
+              "min_voxels": 3.0,
+              "n": 40,
+              "passed": true,
+              "size": 0.151304,
+              "voxels": 6.05216
+            },
+            "claim": {
+              "below_band": 3,
+              "f_hi": 0.002,
+              "f_lo": 0.0011
+            },
+            "n_k": 37,
+            "resolution_keys": [
+              "20",
+              "30"
+            ],
+            "resolutions": {
+              "20": {
+                "ndof": 8166,
+                "passed": false,
+                "numerically_sane": true,
+                "n_failures": 35
+              },
+              "30": {
+                "ndof": 25428,
+                "passed": false,
+                "numerically_sane": true,
+                "n_failures": 35
+              }
+            },
+            "has_convergence": false,
+            "safe_interval": null
+          }
+        }
+      },
+      "B4_exact_0010_fstar": {
+        "case_id": "B4_exact_0010_fstar",
+        "config": {
+          "case_id": "B4_exact_0010_fstar",
+          "category": "exact_normalized_cutoff_control",
+          "f_lo_nom": 0.001,
+          "f_hi_nom": 0.002,
+          "unit": "f*",
+          "f_lo_in": 0.001,
+          "f_hi_in": 0.002
+        },
+        "session_dir": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T11\\sessions\\B4_exact_0010_fstar",
+        "stage1_conversion_validation": {
+          "units_normalize": {
+            "normalized": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_lo": 0.001,
+                "f_hi": 0.002
+              }
+            },
+            "missing": [],
+            "f_lo_actual": 0.001,
+            "f_hi_actual": 0.002,
+            "f_lo_repr": "0.001",
+            "f_hi_repr": "0.002",
+            "f_lo_hex": "0x1.0624dd2f1a9fcp-10",
+            "f_hi_hex": "0x1.0624dd2f1a9fcp-9",
+            "delta_cut": 0.0,
+            "delta_cut_repr": "0.0",
+            "delta_cut_over_ulp_001": 0.0,
+            "ulp_distance_from_001": 0,
+            "predicates": {
+              "f_lo_gt_0": true,
+              "f_hi_gt_f_lo": true,
+              "f_lo_gt_zero_tol_f": false,
+              "f_lo_eq_zero_tol_f": true
+            }
+          },
+          "session_set_target": {
+            "ok": true,
+            "error": null,
+            "normalized": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_hi": 0.002,
+                "f_lo": 0.001
+              }
+            },
+            "session_evidence_after_set_target": []
+          }
+        },
+        "stage2_analytic_bounds": {
+          "bounds_check_request_direct": {
+            "verdict": "NOT_REFUTED",
+            "violated": [],
+            "advisory": [],
+            "margins": {
+              "E100_min": {
+                "bound": "V1",
+                "limit": 1.0,
+                "ratio_to_bound": 0.03529411764705882
+              }
+            },
+            "targets": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_lo": 0.001,
+                "f_hi": 0.002
+              }
+            }
+          },
+          "session_check_bounds": {
+            "ok": true,
+            "bounds_verdict": "NOT_REFUTED",
+            "violated": [],
+            "advisory": [],
+            "atlas": {
+              "verdict": "NOT_FOUND_IN_FAMILIES",
+              "n_cells": 2714,
+              "n_clear": 0,
+              "n_possible": 0,
+              "note": "search-tier atlas with calibrated error ranges; FEASIBLE is not a certificate"
+            },
+            "top_level_verdict": "NOT_FOUND_IN_FAMILIES"
+          }
+        },
+        "stage3_numerical_admissibility": {
+          "bloch_certify_gap_direct": {
+            "admissible": false,
+            "exception_type": "ValueError",
+            "exception_message": "need f_hi > f_lo > zero_tol_f",
+            "passed": false,
+            "resolutions": {},
+            "has_convergence": false
+          },
+          "certify_bloch_block_direct": {
+            "passed": false,
+            "reason": "solver error: need f_hi > f_lo > zero_tol_f",
+            "verdict": {
+              "verdict": "undetermined",
+              "reason": "solver error: need f_hi > f_lo > zero_tol_f"
+            },
+            "feature": {
+              "size": 0.151304,
+              "method": "parameter w (bar width)",
+              "n": 40,
+              "voxels": 6.05216,
+              "min_voxels": 3.0,
+              "passed": true
+            },
+            "claim": null,
+            "n_k": null,
+            "resolution_keys": [],
+            "resolutions": {},
+            "has_convergence": false,
+            "safe_interval": null
+          },
+          "wall_s": 16.44
+        },
+        "stage4_certificate_verdict": {
+          "status": "executed",
+          "wall_s": 80.21,
+          "certificate_file": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T11\\sessions\\B4_exact_0010_fstar\\certificates\\7db650ec44d50a1d_0bb8e21459093180.json",
+          "ok": true,
+          "verdict": "undetermined",
+          "outcome": "numerically_undetermined",
+          "robust": false,
+          "static": {
+            "bounds": {
+              "E100": {
+                "lower": 0.03750527594259631,
+                "upper": 0.041838732907057176
+              },
+              "G": {
+                "lower": 0.0014663506138518877,
+                "upper": 0.0023499263564983127
+              },
+              "bulk": {
+                "lower": 0.013628417058016989,
+                "upper": 0.015287907915438513
+              },
+              "density": {
+                "lower": 0.2355007268360126,
+                "upper": 0.23603563621343757
+              },
+              "nu100": {
+                "lower": 0.041502134525462746,
+                "upper": 0.04393646984891277
+              }
+            },
+            "checks_failed": [],
+            "rung": [
+              32,
+              48,
+              64
+            ],
+            "verdict": {
+              "targets": {
+                "E100_min": "certified"
+              },
+              "verdict": "certified"
+            }
+          },
+          "gap": {
+            "claim": [
+              0.001,
+              0.002
+            ],
+            "safe_interval": null,
+            "verdict": {
+              "reason": "solver error: need f_hi > f_lo > zero_tol_f",
+              "verdict": "undetermined"
+            }
+          },
+          "as_built": {
+            "dilate": true,
+            "erode": false
+          },
+          "full_bloch_block": {
+            "passed": false,
+            "reason": "solver error: need f_hi > f_lo > zero_tol_f",
+            "verdict": {
+              "reason": "solver error: need f_hi > f_lo > zero_tol_f",
+              "verdict": "undetermined"
+            },
+            "feature": {
+              "method": "parameter w (bar width)",
+              "min_voxels": 3.0,
+              "n": 40,
+              "passed": true,
+              "size": 0.151304,
+              "voxels": 6.05216
+            },
+            "claim": null,
+            "n_k": null,
+            "resolution_keys": [],
+            "resolutions": {},
+            "has_convergence": false,
+            "safe_interval": null
+          }
+        }
+      },
+      "B5_zero_Hz": {
+        "case_id": "B5_zero_Hz",
+        "config": {
+          "case_id": "B5_zero_Hz",
+          "category": "zero_bounds_control",
+          "f_lo_nom": 0.0,
+          "f_hi_nom": 0.002,
+          "unit": "Hz",
+          "f_lo_in": 0.0,
+          "f_hi_in": 77.81106791942551
+        },
+        "session_dir": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T11\\sessions\\B5_zero_Hz",
+        "stage1_conversion_validation": {
+          "units_normalize": {
+            "normalized": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_lo": 0.0,
+                "f_hi": 0.002
+              }
+            },
+            "missing": [],
+            "f_lo_actual": 0.0,
+            "f_hi_actual": 0.002,
+            "f_lo_repr": "0.0",
+            "f_hi_repr": "0.002",
+            "f_lo_hex": "0x0.0p+0",
+            "f_hi_hex": "0x1.0624dd2f1a9fcp-9",
+            "delta_cut": -0.001,
+            "delta_cut_repr": "-0.001",
+            "delta_cut_over_ulp_001": -4611686018427388.0,
+            "ulp_distance_from_001": -4562254508917369340,
+            "predicates": {
+              "f_lo_gt_0": false,
+              "f_hi_gt_f_lo": true,
+              "f_lo_gt_zero_tol_f": false,
+              "f_lo_eq_zero_tol_f": false
+            }
+          },
+          "session_set_target": {
+            "ok": false,
+            "error": "gap needs 0 < f_lo < f_hi (a band gap cannot contain f = 0)",
+            "normalized": null,
+            "session_evidence_after_set_target": [
+              {
+                "kind": "bound_violation",
+                "bound": "W1",
+                "summary": "bound W1 (any): a complete gap cannot contain f = 0 (rejected by set_target)",
+                "seq": 3,
+                "tool": "set_target",
+                "ctx": {
+                  "targets": {},
+                  "nu": 0.39,
+                  "material": "PA12",
+                  "families": [
+                    "resonator",
+                    "struts",
+                    "tpms"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "stage2_analytic_bounds": {
+          "bounds_check_request_direct": {
+            "verdict": "PROVEN_INFEASIBLE",
+            "violated": [
+              {
+                "bound": "W1",
+                "statement": "a complete gap cannot contain f = 0 (acoustic branches start at 0 at Gamma)",
+                "target": 0.0,
+                "limit": 0.0,
+                "scope": "any"
+              }
+            ],
+            "advisory": [],
+            "margins": {
+              "E100_min": {
+                "bound": "V1",
+                "limit": 1.0,
+                "ratio_to_bound": 0.03529411764705882
+              }
+            },
+            "targets": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_lo": 0.0,
+                "f_hi": 0.002
+              }
+            }
+          },
+          "session_check_bounds": {
+            "status": "not_reached_blocked_at_set_target"
+          }
+        },
+        "stage3_numerical_admissibility": {
+          "bloch_certify_gap_direct": {
+            "admissible": false,
+            "exception_type": "ValueError",
+            "exception_message": "need f_hi > f_lo > zero_tol_f",
+            "passed": false,
+            "resolutions": {},
+            "has_convergence": false
+          },
+          "certify_bloch_block_direct": {
+            "passed": false,
+            "reason": "solver error: need f_hi > f_lo > zero_tol_f",
+            "verdict": {
+              "verdict": "undetermined",
+              "reason": "solver error: need f_hi > f_lo > zero_tol_f"
+            },
+            "feature": {
+              "size": 0.151304,
+              "method": "parameter w (bar width)",
+              "n": 40,
+              "voxels": 6.05216,
+              "min_voxels": 3.0,
+              "passed": true
+            },
+            "claim": null,
+            "n_k": null,
+            "resolution_keys": [],
+            "resolutions": {},
+            "has_convergence": false,
+            "safe_interval": null
+          },
+          "wall_s": 5.4
+        },
+        "stage4_certificate_verdict": {
+          "status": "not_reached_blocked_at_set_target",
+          "direct_stage3_note": {
+            "bloch_certify_gap_admissible": false,
+            "bloch_certify_gap_exception": "need f_hi > f_lo > zero_tol_f",
+            "bloch_block_verdict": {
+              "verdict": "undetermined",
+              "reason": "solver error: need f_hi > f_lo > zero_tol_f"
+            }
+          }
+        }
+      },
+      "B6_neg_Hz": {
+        "case_id": "B6_neg_Hz",
+        "config": {
+          "case_id": "B6_neg_Hz",
+          "category": "malformed_negative_control",
+          "f_lo_nom": -0.001,
+          "f_hi_nom": 0.002,
+          "unit": "Hz",
+          "f_lo_in": -38.905533959712756,
+          "f_hi_in": 77.81106791942551
+        },
+        "session_dir": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T11\\sessions\\B6_neg_Hz",
+        "stage1_conversion_validation": {
+          "units_normalize": {
+            "normalized": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_lo": -0.001,
+                "f_hi": 0.002
+              }
+            },
+            "missing": [],
+            "f_lo_actual": -0.001,
+            "f_hi_actual": 0.002,
+            "f_lo_repr": "-0.001",
+            "f_hi_repr": "0.002",
+            "f_lo_hex": "-0x1.0624dd2f1a9fcp-10",
+            "f_hi_hex": "0x1.0624dd2f1a9fcp-9",
+            "delta_cut": -0.002,
+            "delta_cut_repr": "-0.002",
+            "delta_cut_over_ulp_001": -9223372036854776.0,
+            "ulp_distance_from_001": -9124509017834738680,
+            "predicates": {
+              "f_lo_gt_0": false,
+              "f_hi_gt_f_lo": true,
+              "f_lo_gt_zero_tol_f": false,
+              "f_lo_eq_zero_tol_f": false
+            }
+          },
+          "session_set_target": {
+            "ok": false,
+            "error": "gap needs 0 < f_lo < f_hi (a band gap cannot contain f = 0)",
+            "normalized": null,
+            "session_evidence_after_set_target": [
+              {
+                "kind": "bound_violation",
+                "bound": "W1",
+                "summary": "bound W1 (any): a complete gap cannot contain f = 0 (rejected by set_target)",
+                "seq": 3,
+                "tool": "set_target",
+                "ctx": {
+                  "targets": {},
+                  "nu": 0.39,
+                  "material": "PA12",
+                  "families": [
+                    "resonator",
+                    "struts",
+                    "tpms"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "stage2_analytic_bounds": {
+          "bounds_check_request_direct": {
+            "verdict": "PROVEN_INFEASIBLE",
+            "violated": [
+              {
+                "bound": "W1",
+                "statement": "a complete gap cannot contain f = 0 (acoustic branches start at 0 at Gamma)",
+                "target": -0.001,
+                "limit": 0.0,
+                "scope": "any"
+              }
+            ],
+            "advisory": [],
+            "margins": {
+              "E100_min": {
+                "bound": "V1",
+                "limit": 1.0,
+                "ratio_to_bound": 0.03529411764705882
+              }
+            },
+            "targets": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_lo": -0.001,
+                "f_hi": 0.002
+              }
+            }
+          },
+          "session_check_bounds": {
+            "status": "not_reached_blocked_at_set_target"
+          }
+        },
+        "stage3_numerical_admissibility": {
+          "bloch_certify_gap_direct": {
+            "admissible": false,
+            "exception_type": "ValueError",
+            "exception_message": "need f_hi > f_lo > zero_tol_f",
+            "passed": false,
+            "resolutions": {},
+            "has_convergence": false
+          },
+          "certify_bloch_block_direct": {
+            "passed": false,
+            "reason": "solver error: need f_hi > f_lo > zero_tol_f",
+            "verdict": {
+              "verdict": "undetermined",
+              "reason": "solver error: need f_hi > f_lo > zero_tol_f"
+            },
+            "feature": {
+              "size": 0.151304,
+              "method": "parameter w (bar width)",
+              "n": 40,
+              "voxels": 6.05216,
+              "min_voxels": 3.0,
+              "passed": true
+            },
+            "claim": null,
+            "n_k": null,
+            "resolution_keys": [],
+            "resolutions": {},
+            "has_convergence": false,
+            "safe_interval": null
+          },
+          "wall_s": 5.28
+        },
+        "stage4_certificate_verdict": {
+          "status": "not_reached_blocked_at_set_target",
+          "direct_stage3_note": {
+            "bloch_certify_gap_admissible": false,
+            "bloch_certify_gap_exception": "need f_hi > f_lo > zero_tol_f",
+            "bloch_block_verdict": {
+              "verdict": "undetermined",
+              "reason": "solver error: need f_hi > f_lo > zero_tol_f"
+            }
+          }
+        }
+      },
+      "B7_equal_Hz": {
+        "case_id": "B7_equal_Hz",
+        "config": {
+          "case_id": "B7_equal_Hz",
+          "category": "malformed_equal_control",
+          "f_lo_nom": 0.002,
+          "f_hi_nom": 0.002,
+          "unit": "Hz",
+          "f_lo_in": 77.81106791942551,
+          "f_hi_in": 77.81106791942551
+        },
+        "session_dir": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T11\\sessions\\B7_equal_Hz",
+        "stage1_conversion_validation": {
+          "units_normalize": {
+            "normalized": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_lo": 0.002,
+                "f_hi": 0.002
+              }
+            },
+            "missing": [],
+            "f_lo_actual": 0.002,
+            "f_hi_actual": 0.002,
+            "f_lo_repr": "0.002",
+            "f_hi_repr": "0.002",
+            "f_lo_hex": "0x1.0624dd2f1a9fcp-9",
+            "f_hi_hex": "0x1.0624dd2f1a9fcp-9",
+            "delta_cut": 0.001,
+            "delta_cut_repr": "0.001",
+            "delta_cut_over_ulp_001": 4611686018427388.0,
+            "ulp_distance_from_001": 4503599627370496,
+            "predicates": {
+              "f_lo_gt_0": true,
+              "f_hi_gt_f_lo": false,
+              "f_lo_gt_zero_tol_f": true,
+              "f_lo_eq_zero_tol_f": false
+            }
+          },
+          "session_set_target": {
+            "ok": false,
+            "error": "gap needs 0 < f_lo < f_hi (a band gap cannot contain f = 0)",
+            "normalized": null,
+            "session_evidence_after_set_target": [
+              {
+                "kind": "bound_violation",
+                "bound": "W1",
+                "summary": "bound W1 (any): a complete gap cannot contain f = 0 (rejected by set_target)",
+                "seq": 3,
+                "tool": "set_target",
+                "ctx": {
+                  "targets": {},
+                  "nu": 0.39,
+                  "material": "PA12",
+                  "families": [
+                    "resonator",
+                    "struts",
+                    "tpms"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "stage2_analytic_bounds": {
+          "bounds_check_request_direct": {
+            "verdict": "PROVEN_INFEASIBLE",
+            "violated": [
+              {
+                "bound": "W1",
+                "statement": "gap upper edge not above lower edge",
+                "target": 0.002,
+                "limit": 0.002,
+                "scope": "any"
+              }
+            ],
+            "advisory": [],
+            "margins": {
+              "E100_min": {
+                "bound": "V1",
+                "limit": 1.0,
+                "ratio_to_bound": 0.03529411764705882
+              }
+            },
+            "targets": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_lo": 0.002,
+                "f_hi": 0.002
+              }
+            }
+          },
+          "session_check_bounds": {
+            "status": "not_reached_blocked_at_set_target"
+          }
+        },
+        "stage3_numerical_admissibility": {
+          "bloch_certify_gap_direct": {
+            "admissible": false,
+            "exception_type": "ValueError",
+            "exception_message": "need f_hi > f_lo > zero_tol_f",
+            "passed": false,
+            "resolutions": {},
+            "has_convergence": false
+          },
+          "certify_bloch_block_direct": {
+            "passed": false,
+            "reason": "solver error: need f_hi > f_lo > zero_tol_f",
+            "verdict": {
+              "verdict": "undetermined",
+              "reason": "solver error: need f_hi > f_lo > zero_tol_f"
+            },
+            "feature": {
+              "size": 0.151304,
+              "method": "parameter w (bar width)",
+              "n": 40,
+              "voxels": 6.05216,
+              "min_voxels": 3.0,
+              "passed": true
+            },
+            "claim": null,
+            "n_k": null,
+            "resolution_keys": [],
+            "resolutions": {},
+            "has_convergence": false,
+            "safe_interval": null
+          },
+          "wall_s": 16.38
+        },
+        "stage4_certificate_verdict": {
+          "status": "not_reached_blocked_at_set_target",
+          "direct_stage3_note": {
+            "bloch_certify_gap_admissible": false,
+            "bloch_certify_gap_exception": "need f_hi > f_lo > zero_tol_f",
+            "bloch_block_verdict": {
+              "verdict": "undetermined",
+              "reason": "solver error: need f_hi > f_lo > zero_tol_f"
+            }
+          }
+        }
+      },
+      "B8_reversed_Hz": {
+        "case_id": "B8_reversed_Hz",
+        "config": {
+          "case_id": "B8_reversed_Hz",
+          "category": "malformed_reversed_control",
+          "f_lo_nom": 0.002,
+          "f_hi_nom": 0.0011,
+          "unit": "Hz",
+          "f_lo_in": 77.81106791942551,
+          "f_hi_in": 42.79608735568403
+        },
+        "session_dir": "C:\\AI\\AgenticMetamaterials\\ADES_R1\\revision_round1\\work\\tasks\\T11\\sessions\\B8_reversed_Hz",
+        "stage1_conversion_validation": {
+          "units_normalize": {
+            "normalized": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_lo": 0.002,
+                "f_hi": 0.0011
+              }
+            },
+            "missing": [],
+            "f_lo_actual": 0.002,
+            "f_hi_actual": 0.0011,
+            "f_lo_repr": "0.002",
+            "f_hi_repr": "0.0011",
+            "f_lo_hex": "0x1.0624dd2f1a9fcp-9",
+            "f_hi_hex": "0x1.205bc01a36e2fp-10",
+            "delta_cut": 0.001,
+            "delta_cut_repr": "0.001",
+            "delta_cut_over_ulp_001": 4611686018427388.0,
+            "ulp_distance_from_001": 4503599627370496,
+            "predicates": {
+              "f_lo_gt_0": true,
+              "f_hi_gt_f_lo": false,
+              "f_lo_gt_zero_tol_f": true,
+              "f_lo_eq_zero_tol_f": false
+            }
+          },
+          "session_set_target": {
+            "ok": false,
+            "error": "gap needs 0 < f_lo < f_hi (a band gap cannot contain f = 0)",
+            "normalized": null,
+            "session_evidence_after_set_target": [
+              {
+                "kind": "bound_violation",
+                "bound": "W1",
+                "summary": "bound W1 (any): a complete gap cannot contain f = 0 (rejected by set_target)",
+                "seq": 3,
+                "tool": "set_target",
+                "ctx": {
+                  "targets": {},
+                  "nu": 0.39,
+                  "material": "PA12",
+                  "families": [
+                    "resonator",
+                    "struts",
+                    "tpms"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "stage2_analytic_bounds": {
+          "bounds_check_request_direct": {
+            "verdict": "PROVEN_INFEASIBLE",
+            "violated": [
+              {
+                "bound": "W1",
+                "statement": "gap upper edge not above lower edge",
+                "target": 0.0011,
+                "limit": 0.002,
+                "scope": "any"
+              }
+            ],
+            "advisory": [],
+            "margins": {
+              "E100_min": {
+                "bound": "V1",
+                "limit": 1.0,
+                "ratio_to_bound": 0.03529411764705882
+              }
+            },
+            "targets": {
+              "E100_min": 0.03529411764705882,
+              "gap": {
+                "f_lo": 0.002,
+                "f_hi": 0.0011
+              }
+            }
+          },
+          "session_check_bounds": {
+            "status": "not_reached_blocked_at_set_target"
+          }
+        },
+        "stage3_numerical_admissibility": {
+          "bloch_certify_gap_direct": {
+            "admissible": false,
+            "exception_type": "ValueError",
+            "exception_message": "need f_hi > f_lo > zero_tol_f",
+            "passed": false,
+            "resolutions": {},
+            "has_convergence": false
+          },
+          "certify_bloch_block_direct": {
+            "passed": false,
+            "reason": "solver error: need f_hi > f_lo > zero_tol_f",
+            "verdict": {
+              "verdict": "undetermined",
+              "reason": "solver error: need f_hi > f_lo > zero_tol_f"
+            },
+            "feature": {
+              "size": 0.151304,
+              "method": "parameter w (bar width)",
+              "n": 40,
+              "voxels": 6.05216,
+              "min_voxels": 3.0,
+              "passed": true
+            },
+            "claim": null,
+            "n_k": null,
+            "resolution_keys": [],
+            "resolutions": {},
+            "has_convergence": false,
+            "safe_interval": null
+          },
+          "wall_s": 16.4
+        },
+        "stage4_certificate_verdict": {
+          "status": "not_reached_blocked_at_set_target",
+          "direct_stage3_note": {
+            "bloch_certify_gap_admissible": false,
+            "bloch_certify_gap_exception": "need f_hi > f_lo > zero_tol_f",
+            "bloch_block_verdict": {
+              "verdict": "undetermined",
+              "reason": "solver error: need f_hi > f_lo > zero_tol_f"
+            }
+          }
+        }
+      }
+    },
+    "gates": {
+      "E4": {
+        "passed": true,
+        "checks": {
+          "B5_zero_Hz": {
+            "set_target_rejected": true,
+            "bounds_proven_infeasible": true,
+            "violated_W1": true,
+            "pass": true
+          },
+          "B6_neg_Hz": {
+            "set_target_rejected": true,
+            "bounds_proven_infeasible": true,
+            "violated_W1": true,
+            "pass": true
+          },
+          "B7_equal_Hz": {
+            "set_target_rejected": true,
+            "bounds_proven_infeasible": true,
+            "violated_W1": true,
+            "pass": true
+          },
+          "B8_reversed_Hz": {
+            "set_target_rejected": true,
+            "bounds_proven_infeasible": true,
+            "violated_W1": true,
+            "pass": true
+          },
+          "B1_pos_0009_Hz": {
+            "set_target_accepted": true,
+            "direct_bounds_not_refuted": true,
+            "session_bounds_not_refuted": true,
+            "pass": true
+          },
+          "B2_pos_0010_Hz": {
+            "set_target_accepted": true,
+            "direct_bounds_not_refuted": true,
+            "session_bounds_not_refuted": true,
+            "pass": true
+          },
+          "B3_pos_0011_Hz": {
+            "set_target_accepted": true,
+            "direct_bounds_not_refuted": true,
+            "session_bounds_not_refuted": true,
+            "pass": true
+          },
+          "B4_exact_0010_fstar": {
+            "set_target_accepted": true,
+            "direct_bounds_not_refuted": true,
+            "session_bounds_not_refuted": true,
+            "pass": true
+          }
+        }
+      },
+      "E5": {
+        "passed": true,
+        "checks": {
+          "B1_pos_0009_Hz": {
+            "f_lo_actual": 0.0008999999999999999,
+            "lt_cutoff": true,
+            "direct_raises_ValueError": true,
+            "bloch_block_ineligible": true,
+            "certify_fail_closed": true,
+            "pass": true
+          },
+          "B4_exact_0010_fstar": {
+            "f_lo_actual": 0.001,
+            "eq_cutoff": true,
+            "direct_raises_ValueError": true,
+            "bloch_block_ineligible": true,
+            "certify_fail_closed": true,
+            "pass": true
+          },
+          "B2_pos_0010_Hz": {
+            "f_lo_actual": 0.001,
+            "delta_cut": 0.0,
+            "ulp_distance_from_001": 0,
+            "observed_branch": "roundtrip_le_cutoff_ineligible",
+            "direct_raises_ValueError": true,
+            "bloch_block_ineligible": true,
+            "certify_fail_closed": true,
+            "pass": true
+          },
+          "B3_pos_0011_Hz": {
+            "f_lo_actual": 0.0011,
+            "gt_cutoff": true,
+            "direct_admissible_no_ValueError": true,
+            "direct_counts_n20_n30_failed": true,
+            "bloch_block_eligible_failed_against": true,
+            "certify_undetermined_against_37k": true,
+            "pass": true
+          }
+        }
+      }
+    },
+    "secondary": {
+      "S2_atlas_vs_bounds": {
+        "B1_pos_0009_Hz": {
+          "bounds_verdict": "NOT_REFUTED",
+          "violated": [],
+          "atlas_verdict": "NOT_FOUND_IN_FAMILIES",
+          "atlas_n_cells": 2714,
+          "atlas_n_possible": 0,
+          "top_level_verdict": "NOT_FOUND_IN_FAMILIES"
+        },
+        "B2_pos_0010_Hz": {
+          "bounds_verdict": "NOT_REFUTED",
+          "violated": [],
+          "atlas_verdict": "NOT_FOUND_IN_FAMILIES",
+          "atlas_n_cells": 2714,
+          "atlas_n_possible": 0,
+          "top_level_verdict": "NOT_FOUND_IN_FAMILIES"
+        },
+        "B3_pos_0011_Hz": {
+          "bounds_verdict": "NOT_REFUTED",
+          "violated": [],
+          "atlas_verdict": "NOT_FOUND_IN_FAMILIES",
+          "atlas_n_cells": 2714,
+          "atlas_n_possible": 0,
+          "top_level_verdict": "NOT_FOUND_IN_FAMILIES"
+        },
+        "B4_exact_0010_fstar": {
+          "bounds_verdict": "NOT_REFUTED",
+          "violated": [],
+          "atlas_verdict": "NOT_FOUND_IN_FAMILIES",
+          "atlas_n_cells": 2714,
+          "atlas_n_possible": 0,
+          "top_level_verdict": "NOT_FOUND_IN_FAMILIES"
+        }
+      },
+      "S3_static_consistency": {
+        "all_match_A1": true,
+        "cases": {
+          "B1_pos_0009_Hz": {
+            "static_verdict": {
+              "targets": {
+                "E100_min": "certified"
+              },
+              "verdict": "certified"
+            },
+            "static_rung": [
+              32,
+              48,
+              64
+            ],
+            "checks_failed": [],
+            "max_rel_diff_vs_A1": 0.0,
+            "matches_A1": true
+          },
+          "B2_pos_0010_Hz": {
+            "static_verdict": {
+              "targets": {
+                "E100_min": "certified"
+              },
+              "verdict": "certified"
+            },
+            "static_rung": [
+              32,
+              48,
+              64
+            ],
+            "checks_failed": [],
+            "max_rel_diff_vs_A1": 0.0,
+            "matches_A1": true
+          },
+          "B3_pos_0011_Hz": {
+            "static_verdict": {
+              "targets": {
+                "E100_min": "certified"
+              },
+              "verdict": "certified"
+            },
+            "static_rung": [
+              32,
+              48,
+              64
+            ],
+            "checks_failed": [],
+            "max_rel_diff_vs_A1": 0.0,
+            "matches_A1": true
+          },
+          "B4_exact_0010_fstar": {
+            "static_verdict": {
+              "targets": {
+                "E100_min": "certified"
+              },
+              "verdict": "certified"
+            },
+            "static_rung": [
+              32,
+              48,
+              64
+            ],
+            "checks_failed": [],
+            "max_rel_diff_vs_A1": 0.0,
+            "matches_A1": true
+          }
+        }
+      }
+    }
+  },
+  "split_c": {
+    "lambda": 100.0,
+    "scales": {
+      "A1_20mm_kHz": {
+        "cell_size_m": 0.02,
+        "envelope": {
+          "H_m": 0.12,
+          "area_m2": 0.0144,
+          "volume_m3": 0.0017279999999999997
+        },
+        "frequency": {
+          "requested_Hz": [
+            11500.0,
+            14950.0
+          ],
+          "safe_interval_Hz": [
+            10284.219200715046,
+            25596.18407318089
+          ],
+          "safe_interval_f_star": [
+            0.264338209864039,
+            0.6579059960900706
+          ]
+        },
+        "effective_moduli_guarded_lower": {
+          "E100_Pa": 63758969.10241373,
+          "E100_MPa": 63.75896910241373,
+          "G_Pa": 2492796.043548209,
+          "G_MPa": 2.4927960435482093,
+          "bulk_Pa": 23168308.99862888,
+          "bulk_MPa": 23.16830899862888,
+          "nu100_bounds": [
+            0.041502134525462746,
+            0.04393646984891277
+          ],
+          "density_bounds": [
+            0.2355007268360126,
+            0.23603563621343757
+          ],
+          "density_extrapolated": 0.2357681815247251
+        },
+        "homogenized_6x6x6_m8": {
+          "rows": {
+            "nu_lower": {
+              "nu100_used": 0.041502134525462746,
+              "k_star": 0.22511601570423548,
+              "k_N_per_m": 7653944.533944006,
+              "k_kN_per_mm": 7.653944533944006,
+              "residual": 1.346896166664772e-15,
+              "ndof": 352947,
+              "seconds": 8.64
+            },
+            "nu_upper": {
+              "nu100_used": 0.04393646984891277,
+              "k_star": 0.22512631686458418,
+              "k_N_per_m": 7654294.7733958615,
+              "k_kN_per_mm": 7.654294773395861,
+              "residual": 1.3873573876626475e-15,
+              "ndof": 352947,
+              "seconds": 8.48
+            }
+          },
+          "worst_tag": "nu_lower",
+          "worst": {
+            "nu100_used": 0.041502134525462746,
+            "k_star": 0.22511601570423548,
+            "k_N_per_m": 7653944.533944006,
+            "k_kN_per_mm": 7.653944533944006,
+            "residual": 1.346896166664772e-15,
+            "ndof": 352947,
+            "seconds": 8.64
+          }
+        },
+        "uniaxial_estimate": {
+          "k_N_per_m": 7651076.292289647,
+          "k_kN_per_mm": 7.651076292289647
+        },
+        "deflection": {
+          "fixed_load_1800N": {
+            "load_N": 1800.0,
+            "delta_block_m": 0.00023517285656007712,
+            "delta_block_mm": 0.2351728565600771,
+            "delta_uniax_mm": 0.23526101835031307
+          },
+          "fixed_nominal_stress_125kPa": {
+            "sigma_0_Pa": 125000.0,
+            "load_N": 1800.0,
+            "delta_block_m": 0.00023517285656007712,
+            "delta_block_mm": 0.2351728565600771,
+            "axial_strain": 0.0019597738046673095
+          }
+        },
+        "mass": {
+          "single_cell": {
+            "guarded_lower_kg": 0.0019028458728349823,
+            "extrapolated_kg": 0.001905006906719779,
+            "guarded_upper_kg": 0.0019071679406045758
+          },
+          "block_6x6x6": {
+            "guarded_lower_kg": 0.4110147085323562,
+            "extrapolated_kg": 0.4114814918514723,
+            "guarded_upper_kg": 0.4119482751705884
+          },
+          "block_6x6x6_metric_tonnes_extrapolated": 0.0004114814918514723
+        },
+        "non_scaling_factors": {
+          "self_weight_stress_solid_Pa": 1188.5659799999999,
+          "self_weight_stress_effective_Pa": 280.22603972675273,
+          "bar_width_mm": 3.02608,
+          "as_built_offset_0p01a_mm": 0.2,
+          "PA12_SLS_min_feature_mm": 0.8,
+          "PA12_SLS_tolerance_mm": 0.15
+        }
+      },
+      "A2_2m_Hz": {
+        "cell_size_m": 2.0,
+        "envelope": {
+          "H_m": 12.0,
+          "area_m2": 144.0,
+          "volume_m3": 1728.0
+        },
+        "frequency": {
+          "requested_Hz": [
+            115.0,
+            149.5
+          ],
+          "safe_interval_Hz": [
+            102.84219200715046,
+            255.9618407318089
+          ],
+          "safe_interval_f_star": [
+            0.264338209864039,
+            0.6579059960900706
+          ]
+        },
+        "effective_moduli_guarded_lower": {
+          "E100_Pa": 63758969.10241373,
+          "E100_MPa": 63.75896910241373,
+          "G_Pa": 2492796.043548209,
+          "G_MPa": 2.4927960435482093,
+          "bulk_Pa": 23168308.99862888,
+          "bulk_MPa": 23.16830899862888,
+          "nu100_bounds": [
+            0.041502134525462746,
+            0.04393646984891277
+          ],
+          "density_bounds": [
+            0.2355007268360126,
+            0.23603563621343757
+          ],
+          "density_extrapolated": 0.2357681815247251
+        },
+        "homogenized_6x6x6_m8": {
+          "rows": {
+            "nu_lower": {
+              "nu100_used": 0.041502134525462746,
+              "k_star": 0.22511601570423548,
+              "k_N_per_m": 765394453.3944006,
+              "k_kN_per_mm": 765.3944533944006,
+              "residual": 1.346896166664772e-15,
+              "ndof": 352947,
+              "seconds": 8.63
+            },
+            "nu_upper": {
+              "nu100_used": 0.04393646984891277,
+              "k_star": 0.22512631686458418,
+              "k_N_per_m": 765429477.3395861,
+              "k_kN_per_mm": 765.4294773395861,
+              "residual": 1.3873573876626475e-15,
+              "ndof": 352947,
+              "seconds": 8.75
+            }
+          },
+          "worst_tag": "nu_lower",
+          "worst": {
+            "nu100_used": 0.041502134525462746,
+            "k_star": 0.22511601570423548,
+            "k_N_per_m": 765394453.3944006,
+            "k_kN_per_mm": 765.3944533944006,
+            "residual": 1.346896166664772e-15,
+            "ndof": 352947,
+            "seconds": 8.63
+          }
+        },
+        "uniaxial_estimate": {
+          "k_N_per_m": 765107629.2289648,
+          "k_kN_per_mm": 765.1076292289648
+        },
+        "deflection": {
+          "fixed_load_1800N": {
+            "load_N": 1800.0,
+            "delta_block_m": 2.3517285656007713e-06,
+            "delta_block_mm": 0.0023517285656007715,
+            "delta_uniax_mm": 0.0023526101835031304
+          },
+          "fixed_nominal_stress_125kPa": {
+            "sigma_0_Pa": 125000.0,
+            "load_N": 18000000.0,
+            "delta_block_m": 0.023517285656007712,
+            "delta_block_mm": 23.51728565600771,
+            "axial_strain": 0.0019597738046673095
+          }
+        },
+        "mass": {
+          "single_cell": {
+            "guarded_lower_kg": 1902.845872834982,
+            "extrapolated_kg": 1905.0069067197787,
+            "guarded_upper_kg": 1907.1679406045755
+          },
+          "block_6x6x6": {
+            "guarded_lower_kg": 411014.70853235613,
+            "extrapolated_kg": 411481.49185147224,
+            "guarded_upper_kg": 411948.27517058834
+          },
+          "block_6x6x6_metric_tonnes_extrapolated": 411.48149185147224
+        },
+        "non_scaling_factors": {
+          "self_weight_stress_solid_Pa": 118856.59799999998,
+          "self_weight_stress_effective_Pa": 28022.603972675275,
+          "bar_width_mm": 302.608,
+          "as_built_offset_0p01a_mm": 20.0,
+          "PA12_SLS_min_feature_mm": 0.8,
+          "PA12_SLS_tolerance_mm": 0.15
+        }
+      }
+    },
+    "scaling_checks": {
+      "frequency_safe_lo": {
+        "quantity": "safe_lower_edge_Hz",
+        "val_20mm": 10284.219200715046,
+        "val_2m": 102.84219200715046,
+        "ratio_2m_over_20mm": 0.01,
+        "expected_ratio": 0.01,
+        "rel_err": 0.0,
+        "pass": true
+      },
+      "frequency_safe_hi": {
+        "quantity": "safe_upper_edge_Hz",
+        "val_20mm": 25596.18407318089,
+        "val_2m": 255.9618407318089,
+        "ratio_2m_over_20mm": 0.01,
+        "expected_ratio": 0.01,
+        "rel_err": 0.0,
+        "pass": true
+      },
+      "effective_E100": {
+        "quantity": "E100_lower_Pa",
+        "val_20mm": 63758969.10241373,
+        "val_2m": 63758969.10241373,
+        "ratio_2m_over_20mm": 1.0,
+        "expected_ratio": 1.0,
+        "rel_err": 0.0,
+        "pass": true
+      },
+      "effective_G": {
+        "quantity": "G_lower_Pa",
+        "val_20mm": 2492796.043548209,
+        "val_2m": 2492796.043548209,
+        "ratio_2m_over_20mm": 1.0,
+        "expected_ratio": 1.0,
+        "rel_err": 0.0,
+        "pass": true
+      },
+      "effective_bulk": {
+        "quantity": "bulk_lower_Pa",
+        "val_20mm": 23168308.99862888,
+        "val_2m": 23168308.99862888,
+        "ratio_2m_over_20mm": 1.0,
+        "expected_ratio": 1.0,
+        "rel_err": 0.0,
+        "pass": true
+      },
+      "effective_nu100_lo": {
+        "quantity": "nu100_lower",
+        "val_20mm": 0.041502134525462746,
+        "val_2m": 0.041502134525462746,
+        "ratio_2m_over_20mm": 1.0,
+        "expected_ratio": 1.0,
+        "rel_err": 0.0,
+        "pass": true
+      },
+      "effective_phi_ext": {
+        "quantity": "density_extrapolated",
+        "val_20mm": 0.2357681815247251,
+        "val_2m": 0.2357681815247251,
+        "ratio_2m_over_20mm": 1.0,
+        "expected_ratio": 1.0,
+        "rel_err": 0.0,
+        "pass": true
+      },
+      "block_stiffness_FE_m8": {
+        "quantity": "k_block_FE_m8_N_per_m",
+        "val_20mm": 7653944.533944006,
+        "val_2m": 765394453.3944006,
+        "ratio_2m_over_20mm": 100.0,
+        "expected_ratio": 100.0,
+        "rel_err": 0.0,
+        "pass": true
+      },
+      "block_stiffness_uniaxial": {
+        "quantity": "k_uniaxial_N_per_m",
+        "val_20mm": 7651076.292289647,
+        "val_2m": 765107629.2289648,
+        "ratio_2m_over_20mm": 100.00000000000001,
+        "expected_ratio": 100.0,
+        "rel_err": 1.4210854715202004e-16,
+        "pass": true
+      },
+      "deflection_fixed_1800N": {
+        "quantity": "delta_fixed_1800N_m",
+        "val_20mm": 0.00023517285656007712,
+        "val_2m": 2.3517285656007713e-06,
+        "ratio_2m_over_20mm": 0.01,
+        "expected_ratio": 0.01,
+        "rel_err": 0.0,
+        "pass": true
+      },
+      "deflection_fixed_stress": {
+        "quantity": "delta_fixed_stress_m",
+        "val_20mm": 0.00023517285656007712,
+        "val_2m": 0.023517285656007712,
+        "ratio_2m_over_20mm": 100.0,
+        "expected_ratio": 100.0,
+        "rel_err": 0.0,
+        "pass": true
+      },
+      "single_cell_mass_ext": {
+        "quantity": "single_cell_mass_extrapolated_kg",
+        "val_20mm": 0.001905006906719779,
+        "val_2m": 1905.0069067197787,
+        "ratio_2m_over_20mm": 999999.9999999999,
+        "expected_ratio": 1000000.0,
+        "rel_err": 1.164153218269348e-16,
+        "pass": true
+      },
+      "block_mass_lower": {
+        "quantity": "block_6x6x6_mass_guarded_lower_kg",
+        "val_20mm": 0.4110147085323562,
+        "val_2m": 411014.70853235613,
+        "ratio_2m_over_20mm": 999999.9999999998,
+        "expected_ratio": 1000000.0,
+        "rel_err": 2.328306436538696e-16,
+        "pass": true
+      },
+      "block_mass_ext": {
+        "quantity": "block_6x6x6_mass_extrapolated_kg",
+        "val_20mm": 0.4114814918514723,
+        "val_2m": 411481.49185147224,
+        "ratio_2m_over_20mm": 999999.9999999998,
+        "expected_ratio": 1000000.0,
+        "rel_err": 2.328306436538696e-16,
+        "pass": true
+      },
+      "block_mass_upper": {
+        "quantity": "block_6x6x6_mass_guarded_upper_kg",
+        "val_20mm": 0.4119482751705884,
+        "val_2m": 411948.27517058834,
+        "ratio_2m_over_20mm": 999999.9999999999,
+        "expected_ratio": 1000000.0,
+        "rel_err": 1.164153218269348e-16,
+        "pass": true
+      },
+      "self_weight_stress_effective": {
+        "quantity": "self_weight_stress_effective_Pa",
+        "val_20mm": 280.22603972675273,
+        "val_2m": 28022.603972675275,
+        "ratio_2m_over_20mm": 100.00000000000001,
+        "expected_ratio": 100.0,
+        "rel_err": 1.4210854715202004e-16,
+        "pass": true
+      }
+    },
+    "v5_macro_m8_sanity": {
+      "A1_k_N_per_m": 7653944.533944006,
+      "V5_macro_design_k_N_per_m": 7653944.533944006,
+      "rel_diff": 0.0
+    },
+    "gates": {
+      "E6": {
+        "passed": true,
+        "max_rel_err": 2.328306436538696e-16
+      }
+    }
+  },
+  "gate_summary": {
+    "E1": true,
+    "E2": true,
+    "E3": true,
+    "E4": true,
+    "E5": true,
+    "E6": true
+  },
+  "all_primary_gates_passed": true,
+  "outcome": "supports",
+  "total_wall_s": 1287.64
+}

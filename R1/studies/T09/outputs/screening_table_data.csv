@@ -1,0 +1,16 @@
+case,material,cell_mm,resolution,limit_mm,nominal_connector_mm,solid_opening_mm,solid_status,connector_grids,connector_span_min_mm,connector_junc_min_mm,connector_env_lo_mm,connector_env_hi_mm,connector_status,void_opening_mm,void_status,connectivity_status,watertight_status,exported_contour_min_mm,overall_status,passed,complete,verdict
+mount_PA12,PA12,20.0,64,0.8,3.02608,2.1875,pass,48/64,3.125,3.125,2.604166666666666,3.645833333333334,pass,5.3125,pass,pass,pass,3.0662387599999983,pass,True,True,screen passed
+mount_PA12,PA12,20.0,96,0.8,3.02608,1.875,pass,64/96,2.916666666666666,2.916666666666666,2.4999999999999996,3.541666666666667,pass,4.375,pass,pass,pass,2.986510159009821,pass,True,True,screen passed
+mount_PA12,PA12,20.0,128,0.8,3.02608,2.03125,pass,96/128,2.96875,2.96875,2.604166666666666,3.489583333333334,pass,4.21875,pass,pass,pass,3.0526322000000006,pass,True,True,screen passed
+mount_ref_PA12,PA12,20.0,64,0.8,2.3652,2.03125,pass,48/64,1.9024680721696752,1.9024680721696752,1.1524015223166886,2.6729575414656157,pass,5.15625,pass,pass,pass,2.3300275894522238,pass,True,True,screen passed
+mount_ref_PA12,PA12,20.0,96,0.8,2.3652,1.9921875,pass,64/96,2.03125,2.052506301587295,1.5066347388363415,2.5665210719878933,pass,4.375,pass,pass,pass,2.338260544033786,pass,True,True,screen passed
+mount_ref_PA12,PA12,20.0,128,0.8,2.3652,2.109375,pass,96/128,2.0997174754148475,2.1597147209252543,1.6771490859963287,2.5795117788370385,pass,4.0625,pass,pass,pass,2.339562919103846,pass,True,True,screen passed
+filter_PA12,PA12,10.0,64,0.8,1.08696,0.7421875,fail,48/64,0.8838834764831844,0.8838834764831844,0.6173219623414565,1.1573235650004294,unresolved,4.1015625,pass,pass,pass,1.0609326009702538,fail,False,False,screen failed (incomplete: connector unresolved)
+filter_PA12,PA12,10.0,96,0.8,1.08696,0.9375,pass,64/96,0.960685801498798,0.960685801498798,0.6570692779819827,1.345283190183482,unresolved,4.140625,pass,pass,pass,1.061092772950965,unresolved,False,False,screen incomplete (connector unresolved)
+filter_PA12,PA12,10.0,128,0.8,1.08696,0.91796875,pass,96/128,0.9882117688026186,0.9882117688026186,0.8253818709385707,1.1587321466126388,pass,4.1015625,pass,pass,pass,1.0758921819824632,pass,True,True,screen passed
+filter_316L,316L,10.0,64,0.3,0.6,1.40625,pass,48/64,0.625,0.625,0.26041666666666663,0.9895833333333335,unresolved,2.03125,pass,pass,pass,0.6114125200000009,unresolved,False,False,screen incomplete (connector unresolved)
+filter_316L,316L,10.0,96,0.3,0.6,0.9375,pass,64/96,0.625,0.625,0.5208333333333334,0.7291666666666667,pass,1.9921875,pass,pass,pass,0.6107962199999994,pass,True,True,screen passed
+filter_316L,316L,10.0,128,0.3,0.6,1.015625,pass,96/128,0.625,0.625,0.546875,0.703125,pass,2.109375,pass,pass,pass,0.6101188000000002,pass,True,True,screen passed
+filter_316L,316L,10.0,64,0.5,0.6,1.40625,pass,48/64,0.625,0.625,0.26041666666666663,0.9895833333333335,unresolved,2.03125,pass,pass,pass,0.6114125200000009,unresolved,False,False,screen incomplete (connector unresolved)
+filter_316L,316L,10.0,96,0.5,0.6,0.9375,pass,64/96,0.625,0.625,0.5208333333333334,0.7291666666666667,pass,1.9921875,pass,pass,pass,0.6107962199999994,pass,True,True,screen passed
+filter_316L,316L,10.0,128,0.5,0.6,1.015625,pass,96/128,0.625,0.625,0.546875,0.703125,pass,2.109375,pass,pass,pass,0.6101188000000002,pass,True,True,screen passed

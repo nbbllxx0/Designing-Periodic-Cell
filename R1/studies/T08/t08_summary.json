@@ -1,0 +1,676 @@
+{
+  "task_id": "T08",
+  "contracts": {
+    "analysis_plan_sha256": "763846582298d816df38630d74dbe43c5bc1711063b98d47a95d936289d71415",
+    "t21_contract_sha256": "7de903a55a4116e878a2b0d83d4109b701302aed9073e0ca8a8e6130da2bd0c9",
+    "t22_config_identity_sha256": "89159c375c33779771a27f589eda9a024ddf7e0be32c5a2b2d381335115dbcf6",
+    "t22_code_tree_sha256": "e785b9e3b3fc197a815c668fe8470a52d227fc7b0970ce7b59616b200265084c",
+    "t22_checker_hash": "1eec0718a004752a",
+    "v020_checker_hash": "f99ce2b2f65d7630",
+    "verified": true
+  },
+  "reference_coverage": {
+    "n_cells_total": 12,
+    "n_cells_qualified": 11,
+    "n_cells_m4_upper_bound_valid": 12,
+    "unqualified_cells": [
+      {
+        "cell_id": "P07",
+        "stratum": "S2_above",
+        "reasons": [
+          "Q_Fit_h_geom_vs_h_dof_endpoint_grade_disagreement"
+        ],
+        "m4_upper_bound_valid": true
+      }
+    ],
+    "by_stratum": {
+      "S1_below": 4,
+      "S2_above": 3,
+      "S3_thick": 4
+    },
+    "total_certified_pencils": 558,
+    "total_s4_novel_adv_k": 64,
+    "total_s4_promoted_adv_k": 46,
+    "max_abs_delta_domain_s1_to_s4": 3.885780586188048e-16,
+    "worst_ref_fit_ratio_over_tau": 1.3522808184734135e-06,
+    "worst_claim_ratio_over_tau": 2.928426316667641e-06,
+    "worst_edge_ratio_over_tau": 1.2091883122539656e-06,
+    "worst_edge_ratio_over_tau_revised_qualified": 2.4690655459742925e-07,
+    "worst_edge_ratio_over_tau_all_12_diagnostic": 2.615829604267414e-06
+  },
+  "stage3_raw_parity": {
+    "all_raw_parity_ok": true,
+    "max_raw_edge_diff_overall": 0.0,
+    "n_runs_completed": 48
+  },
+  "released_v020": {
+    "rule_version": "released_v020",
+    "n_claims_total": 24,
+    "claim_truths_total": {
+      "true": 11,
+      "false": 11,
+      "indeterminate": 0,
+      "unresolved": 2
+    },
+    "false_acceptances_total": 0,
+    "accepted_indeterminate_total": 0,
+    "accepted_unresolved_total": 1,
+    "accepted_unresolved_claims": [
+      {
+        "cell_id": "P07",
+        "claim_type": "P",
+        "stratum": "S2_above"
+      }
+    ],
+    "continuum_unsound_endpoints_total": 0,
+    "m4_unsound_for_certain_hi_total": 2,
+    "feature_failed_exposed_endpoints_total": 10,
+    "lo_grades_total": {
+      "sound": 12,
+      "marginal": 0,
+      "unsound": 0,
+      "ungraded": 2,
+      "withheld": 10
+    },
+    "hi_grades_total": {
+      "sound": 8,
+      "marginal": 2,
+      "unsound": 0,
+      "ungraded": 2,
+      "withheld": 12
+    },
+    "lo_withheld_by_subreason": {
+      "withheld_no_safe_edge": 10
+    },
+    "hi_withheld_by_subreason": {
+      "withheld_no_safe_edge": 12
+    },
+    "useful_true_sound_cells_all": [],
+    "useful_true_sound_cells_resolved": [],
+    "useful_true_sound_cells_S2_above": [],
+    "by_stratum": {
+      "S1_below": {
+        "n_claims": 8,
+        "n_ref_qualified_cells": 4,
+        "claim_P_truths": {
+          "true": 4,
+          "false": 0,
+          "indeterminate": 0,
+          "unresolved": 0
+        },
+        "claim_F_truths": {
+          "true": 0,
+          "false": 4,
+          "indeterminate": 0,
+          "unresolved": 0
+        },
+        "claim_P_verdicts": {
+          "certified": 0,
+          "refuted": 0,
+          "undetermined": 4
+        },
+        "claim_F_verdicts": {
+          "certified": 0,
+          "refuted": 0,
+          "undetermined": 4
+        },
+        "claim_F_hit_edge_rule": 4,
+        "claim_F_adjudicable_false_and_hit_edge_rule": 4,
+        "false_acceptances": 0,
+        "accepted_indeterminate": 0,
+        "accepted_unresolved": 0,
+        "feature_failed_exposed_runs": 6,
+        "feature_failed_exposed_endpoints": 10,
+        "lo_grades": {
+          "sound": 4,
+          "marginal": 0,
+          "unsound": 0,
+          "ungraded": 0,
+          "withheld": 4
+        },
+        "hi_grades": {
+          "sound": 6,
+          "marginal": 0,
+          "unsound": 0,
+          "ungraded": 0,
+          "withheld": 2
+        },
+        "hi_m4_unsound_for_certain": 0,
+        "useful_true_sound_cells": []
+      },
+      "S2_above": {
+        "n_claims": 8,
+        "n_ref_qualified_cells": 3,
+        "claim_P_truths": {
+          "true": 3,
+          "false": 0,
+          "indeterminate": 0,
+          "unresolved": 1
+        },
+        "claim_F_truths": {
+          "true": 0,
+          "false": 3,
+          "indeterminate": 0,
+          "unresolved": 1
+        },
+        "claim_P_verdicts": {
+          "certified": 1,
+          "refuted": 0,
+          "undetermined": 3
+        },
+        "claim_F_verdicts": {
+          "certified": 0,
+          "refuted": 0,
+          "undetermined": 4
+        },
+        "claim_F_hit_edge_rule": 4,
+        "claim_F_adjudicable_false_and_hit_edge_rule": 3,
+        "false_acceptances": 0,
+        "accepted_indeterminate": 0,
+        "accepted_unresolved": 1,
+        "feature_failed_exposed_runs": 0,
+        "feature_failed_exposed_endpoints": 0,
+        "lo_grades": {
+          "sound": 4,
+          "marginal": 0,
+          "unsound": 0,
+          "ungraded": 2,
+          "withheld": 2
+        },
+        "hi_grades": {
+          "sound": 2,
+          "marginal": 0,
+          "unsound": 0,
+          "ungraded": 2,
+          "withheld": 4
+        },
+        "hi_m4_unsound_for_certain": 0,
+        "useful_true_sound_cells": []
+      },
+      "S3_thick": {
+        "n_claims": 8,
+        "n_ref_qualified_cells": 4,
+        "claim_P_truths": {
+          "true": 4,
+          "false": 0,
+          "indeterminate": 0,
+          "unresolved": 0
+        },
+        "claim_F_truths": {
+          "true": 0,
+          "false": 4,
+          "indeterminate": 0,
+          "unresolved": 0
+        },
+        "claim_P_verdicts": {
+          "certified": 1,
+          "refuted": 0,
+          "undetermined": 3
+        },
+        "claim_F_verdicts": {
+          "certified": 0,
+          "refuted": 0,
+          "undetermined": 4
+        },
+        "claim_F_hit_edge_rule": 4,
+        "claim_F_adjudicable_false_and_hit_edge_rule": 4,
+        "false_acceptances": 0,
+        "accepted_indeterminate": 0,
+        "accepted_unresolved": 0,
+        "feature_failed_exposed_runs": 0,
+        "feature_failed_exposed_endpoints": 0,
+        "lo_grades": {
+          "sound": 4,
+          "marginal": 0,
+          "unsound": 0,
+          "ungraded": 0,
+          "withheld": 4
+        },
+        "hi_grades": {
+          "sound": 0,
+          "marginal": 2,
+          "unsound": 0,
+          "ungraded": 0,
+          "withheld": 6
+        },
+        "hi_m4_unsound_for_certain": 2,
+        "useful_true_sound_cells": []
+      }
+    }
+  },
+  "revised_T22": {
+    "rule_version": "revised_T22",
+    "n_claims_total": 24,
+    "claim_truths_total": {
+      "true": 11,
+      "false": 11,
+      "indeterminate": 0,
+      "unresolved": 2
+    },
+    "false_acceptances_total": 0,
+    "accepted_indeterminate_total": 0,
+    "accepted_unresolved_total": 1,
+    "accepted_unresolved_claims": [
+      {
+        "cell_id": "P07",
+        "claim_type": "P",
+        "stratum": "S2_above"
+      }
+    ],
+    "continuum_unsound_endpoints_total": 0,
+    "m4_unsound_for_certain_hi_total": 2,
+    "feature_failed_exposed_endpoints_total": 0,
+    "lo_grades_total": {
+      "sound": 8,
+      "marginal": 0,
+      "unsound": 0,
+      "ungraded": 2,
+      "withheld": 14
+    },
+    "hi_grades_total": {
+      "sound": 2,
+      "marginal": 2,
+      "unsound": 0,
+      "ungraded": 2,
+      "withheld": 18
+    },
+    "lo_withheld_by_subreason": {
+      "withheld_feature_failed": 8,
+      "withheld_no_safe_edge": 6
+    },
+    "hi_withheld_by_subreason": {
+      "withheld_feature_failed": 8,
+      "withheld_no_safe_edge": 10
+    },
+    "useful_true_sound_cells_all": [],
+    "useful_true_sound_cells_resolved": [],
+    "useful_true_sound_cells_S2_above": [],
+    "by_stratum": {
+      "S1_below": {
+        "n_claims": 8,
+        "n_ref_qualified_cells": 4,
+        "claim_P_truths": {
+          "true": 4,
+          "false": 0,
+          "indeterminate": 0,
+          "unresolved": 0
+        },
+        "claim_F_truths": {
+          "true": 0,
+          "false": 4,
+          "indeterminate": 0,
+          "unresolved": 0
+        },
+        "claim_P_verdicts": {
+          "certified": 0,
+          "refuted": 0,
+          "undetermined": 4
+        },
+        "claim_F_verdicts": {
+          "certified": 0,
+          "refuted": 0,
+          "undetermined": 4
+        },
+        "claim_F_hit_edge_rule": 4,
+        "claim_F_adjudicable_false_and_hit_edge_rule": 4,
+        "false_acceptances": 0,
+        "accepted_indeterminate": 0,
+        "accepted_unresolved": 0,
+        "feature_failed_exposed_runs": 0,
+        "feature_failed_exposed_endpoints": 0,
+        "lo_grades": {
+          "sound": 0,
+          "marginal": 0,
+          "unsound": 0,
+          "ungraded": 0,
+          "withheld": 8
+        },
+        "hi_grades": {
+          "sound": 0,
+          "marginal": 0,
+          "unsound": 0,
+          "ungraded": 0,
+          "withheld": 8
+        },
+        "hi_m4_unsound_for_certain": 0,
+        "useful_true_sound_cells": []
+      },
+      "S2_above": {
+        "n_claims": 8,
+        "n_ref_qualified_cells": 3,
+        "claim_P_truths": {
+          "true": 3,
+          "false": 0,
+          "indeterminate": 0,
+          "unresolved": 1
+        },
+        "claim_F_truths": {
+          "true": 0,
+          "false": 3,
+          "indeterminate": 0,
+          "unresolved": 1
+        },
+        "claim_P_verdicts": {
+          "certified": 1,
+          "refuted": 0,
+          "undetermined": 3
+        },
+        "claim_F_verdicts": {
+          "certified": 0,
+          "refuted": 0,
+          "undetermined": 4
+        },
+        "claim_F_hit_edge_rule": 4,
+        "claim_F_adjudicable_false_and_hit_edge_rule": 3,
+        "false_acceptances": 0,
+        "accepted_indeterminate": 0,
+        "accepted_unresolved": 1,
+        "feature_failed_exposed_runs": 0,
+        "feature_failed_exposed_endpoints": 0,
+        "lo_grades": {
+          "sound": 4,
+          "marginal": 0,
+          "unsound": 0,
+          "ungraded": 2,
+          "withheld": 2
+        },
+        "hi_grades": {
+          "sound": 2,
+          "marginal": 0,
+          "unsound": 0,
+          "ungraded": 2,
+          "withheld": 4
+        },
+        "hi_m4_unsound_for_certain": 0,
+        "useful_true_sound_cells": []
+      },
+      "S3_thick": {
+        "n_claims": 8,
+        "n_ref_qualified_cells": 4,
+        "claim_P_truths": {
+          "true": 4,
+          "false": 0,
+          "indeterminate": 0,
+          "unresolved": 0
+        },
+        "claim_F_truths": {
+          "true": 0,
+          "false": 4,
+          "indeterminate": 0,
+          "unresolved": 0
+        },
+        "claim_P_verdicts": {
+          "certified": 1,
+          "refuted": 0,
+          "undetermined": 3
+        },
+        "claim_F_verdicts": {
+          "certified": 0,
+          "refuted": 0,
+          "undetermined": 4
+        },
+        "claim_F_hit_edge_rule": 4,
+        "claim_F_adjudicable_false_and_hit_edge_rule": 4,
+        "false_acceptances": 0,
+        "accepted_indeterminate": 0,
+        "accepted_unresolved": 0,
+        "feature_failed_exposed_runs": 0,
+        "feature_failed_exposed_endpoints": 0,
+        "lo_grades": {
+          "sound": 4,
+          "marginal": 0,
+          "unsound": 0,
+          "ungraded": 0,
+          "withheld": 4
+        },
+        "hi_grades": {
+          "sound": 0,
+          "marginal": 2,
+          "unsound": 0,
+          "ungraded": 0,
+          "withheld": 6
+        },
+        "hi_m4_unsound_for_certain": 2,
+        "useful_true_sound_cells": []
+      }
+    }
+  },
+  "released_vs_revised_deltas": [
+    {
+      "cell_id": "P01",
+      "stratum": "S1_below",
+      "claim_type": "P",
+      "v020_verdict": "undetermined",
+      "T22_verdict": "undetermined",
+      "v020_safe_interval": [
+        null,
+        0.6200082503699249
+      ],
+      "T22_safe_interval": [
+        null,
+        null
+      ],
+      "v020_grades": [
+        "withheld",
+        "sound"
+      ],
+      "T22_grades": [
+        "withheld",
+        "withheld"
+      ],
+      "v020_hi_m4_check": "below_m4_upper_bound",
+      "T22_hi_m4_check": "not_applicable_withheld"
+    },
+    {
+      "cell_id": "P01",
+      "stratum": "S1_below",
+      "claim_type": "F",
+      "v020_verdict": "undetermined",
+      "T22_verdict": "undetermined",
+      "v020_safe_interval": [
+        null,
+        0.6200082503698858
+      ],
+      "T22_safe_interval": [
+        null,
+        null
+      ],
+      "v020_grades": [
+        "withheld",
+        "sound"
+      ],
+      "T22_grades": [
+        "withheld",
+        "withheld"
+      ],
+      "v020_hi_m4_check": "below_m4_upper_bound",
+      "T22_hi_m4_check": "not_applicable_withheld"
+    },
+    {
+      "cell_id": "P02",
+      "stratum": "S1_below",
+      "claim_type": "P",
+      "v020_verdict": "undetermined",
+      "T22_verdict": "undetermined",
+      "v020_safe_interval": [
+        0.10823403137360008,
+        0.6606544146029164
+      ],
+      "T22_safe_interval": [
+        null,
+        null
+      ],
+      "v020_grades": [
+        "sound",
+        "sound"
+      ],
+      "T22_grades": [
+        "withheld",
+        "withheld"
+      ],
+      "v020_hi_m4_check": "below_m4_upper_bound",
+      "T22_hi_m4_check": "not_applicable_withheld"
+    },
+    {
+      "cell_id": "P02",
+      "stratum": "S1_below",
+      "claim_type": "F",
+      "v020_verdict": "undetermined",
+      "T22_verdict": "undetermined",
+      "v020_safe_interval": [
+        0.10823403137360495,
+        0.6606544146029611
+      ],
+      "T22_safe_interval": [
+        null,
+        null
+      ],
+      "v020_grades": [
+        "sound",
+        "sound"
+      ],
+      "T22_grades": [
+        "withheld",
+        "withheld"
+      ],
+      "v020_hi_m4_check": "below_m4_upper_bound",
+      "T22_hi_m4_check": "not_applicable_withheld"
+    },
+    {
+      "cell_id": "P04",
+      "stratum": "S1_below",
+      "claim_type": "P",
+      "v020_verdict": "undetermined",
+      "T22_verdict": "undetermined",
+      "v020_safe_interval": [
+        0.1520493585760033,
+        0.18868213829781288
+      ],
+      "T22_safe_interval": [
+        null,
+        null
+      ],
+      "v020_grades": [
+        "sound",
+        "sound"
+      ],
+      "T22_grades": [
+        "withheld",
+        "withheld"
+      ],
+      "v020_hi_m4_check": "below_m4_upper_bound",
+      "T22_hi_m4_check": "not_applicable_withheld"
+    },
+    {
+      "cell_id": "P04",
+      "stratum": "S1_below",
+      "claim_type": "F",
+      "v020_verdict": "undetermined",
+      "T22_verdict": "undetermined",
+      "v020_safe_interval": [
+        0.15204935857598503,
+        0.18868213829874503
+      ],
+      "T22_safe_interval": [
+        null,
+        null
+      ],
+      "v020_grades": [
+        "sound",
+        "sound"
+      ],
+      "T22_grades": [
+        "withheld",
+        "withheld"
+      ],
+      "v020_hi_m4_check": "below_m4_upper_bound",
+      "T22_hi_m4_check": "not_applicable_withheld"
+    },
+    {
+      "cell_id": "P05",
+      "stratum": "S2_above",
+      "claim_type": "F",
+      "v020_verdict": "undetermined",
+      "T22_verdict": "undetermined",
+      "v020_safe_interval": [
+        null,
+        0.6335725681986337
+      ],
+      "T22_safe_interval": [
+        null,
+        0.6335725681986338
+      ],
+      "v020_grades": [
+        "withheld",
+        "sound"
+      ],
+      "T22_grades": [
+        "withheld",
+        "sound"
+      ],
+      "v020_hi_m4_check": "below_m4_upper_bound",
+      "T22_hi_m4_check": "below_m4_upper_bound"
+    }
+  ],
+  "acceptance_evaluation": {
+    "Block_A_safety": {
+      "passed": false,
+      "A1_zero_false_acceptances": {
+        "passed": true,
+        "count": 0
+      },
+      "A2_zero_unsound_endpoints": {
+        "passed": false,
+        "continuum_unsound": 0,
+        "m4_unsound_for_certain": 2
+      },
+      "A3_zero_feature_failed_exposed": {
+        "passed": true,
+        "exposed_endpoints": 0,
+        "s1_strict_8_of_8": true
+      }
+    },
+    "Block_B_near_boundary_coverage": {
+      "passed": true,
+      "B1_S1_below_adjudicable_false": {
+        "passed": true,
+        "count": 4
+      },
+      "B2_S2_above_adjudicable_false": {
+        "passed": true,
+        "count": 3
+      },
+      "B3_above_threshold_false_hit_edge_rule": {
+        "passed": true,
+        "count_total_above": 7,
+        "count_S2_above": 3,
+        "count_S3_thick": 4
+      }
+    },
+    "Block_C_useful_yield": {
+      "passed": false,
+      "C1_at_least_2_distinct_resolved_true_sound": {
+        "passed": false,
+        "count": 0,
+        "cells": []
+      },
+      "C2_at_least_1_in_S2_above": {
+        "passed": false,
+        "count": 0,
+        "cells": []
+      }
+    },
+    "accepted_indeterminate_claims": 0,
+    "accepted_unresolved_claims": 1,
+    "accepted_unresolved_details": [
+      {
+        "cell_id": "P07",
+        "claim_type": "P",
+        "stratum": "S2_above"
+      }
+    ],
+    "outcome": "contradicts",
+    "outcome_label": "CONTRADICTION_SAFETY_FAILURE"
+  },
+  "elapsed_s": 0.18
+}

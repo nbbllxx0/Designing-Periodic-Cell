@@ -1,0 +1,378 @@
+{
+  "submitted_table_s6_rows": [
+    {
+      "replay_set": "Frozen agent sample",
+      "sessions": 15,
+      "exact": 15,
+      "within_tol": 0,
+      "changed": 0
+    },
+    {
+      "replay_set": "Targeted refusal replay",
+      "sessions": 1,
+      "exact": 0,
+      "within_tol": 0,
+      "changed": 1
+    },
+    {
+      "replay_set": "Engineering cases and walkthrough",
+      "sessions": 7,
+      "exact": 7,
+      "within_tol": 0,
+      "changed": 0
+    },
+    {
+      "replay_set": "Earlier tutorials",
+      "sessions": 2,
+      "exact": 2,
+      "within_tol": 0,
+      "changed": 0
+    },
+    {
+      "replay_set": "Earlier browser sessions",
+      "sessions": 3,
+      "exact": 3,
+      "within_tol": 0,
+      "changed": 0
+    },
+    {
+      "replay_set": "Earlier smoke tests",
+      "sessions": 5,
+      "exact": 5,
+      "within_tol": 0,
+      "changed": 0
+    },
+    {
+      "replay_set": "Linux container",
+      "sessions": 3,
+      "exact": 1,
+      "within_tol": 2,
+      "changed": 0
+    }
+  ],
+  "submitted_table_s6_session_total": 36,
+  "reconciled_strata": [
+    {
+      "stratum_id": "e4_frozen",
+      "table_s6_label": "Frozen agent sample",
+      "in_submitted_table_s6": true,
+      "source_record": "results/verification/v10/T15_v10.csv",
+      "tested_build_category": "earlier_pre_v020_build",
+      "replay_code_hash": "f1a6d625064a6d18",
+      "replay_checker_hash": "c5f8c89871b3bad6",
+      "source_code_hash": "90f3823f15cbeff4",
+      "schemas": "amm-tools/1",
+      "sessions_or_entries": 15,
+      "unit": "sessions",
+      "calls": 176,
+      "exact": 15,
+      "within_tolerance": 0,
+      "expected_change_or_differing": 0,
+      "numeric_differences": 0,
+      "decision_changes": 0,
+      "reconciliation_note": "Present in submitted Table S6; replayed on earlier build f1a6d625064a6d18 (not released wheel bb1a90cdc52b7f93)."
+    },
+    {
+      "stratum_id": "e4_targeted",
+      "table_s6_label": "Targeted refusal replay",
+      "in_submitted_table_s6": true,
+      "source_record": "results/verification/v10/T15_v10.csv",
+      "tested_build_category": "earlier_pre_v020_build",
+      "replay_code_hash": "f1a6d625064a6d18",
+      "replay_checker_hash": "c5f8c89871b3bad6",
+      "source_code_hash": "90f3823f15cbeff4",
+      "schemas": "amm-tools/1",
+      "sessions_or_entries": 1,
+      "unit": "sessions",
+      "calls": 18,
+      "exact": 0,
+      "within_tolerance": 0,
+      "expected_change_or_differing": 1,
+      "numeric_differences": 0,
+      "decision_changes": 1,
+      "reconciliation_note": "codex-C-r1-M13: 17/18 calls exact, 0 numeric differences, 1 expected decision change (B1 refusal-evidence gate rejects seq 18 UNDETERMINED submit without an undetermined certificate)."
+    },
+    {
+      "stratum_id": "release_v6",
+      "table_s6_label": "Engineering cases and walkthrough",
+      "in_submitted_table_s6": true,
+      "source_record": "results/verification/v10/T15_v10.csv",
+      "tested_build_category": "earlier_pre_v020_build",
+      "replay_code_hash": "f1a6d625064a6d18",
+      "replay_checker_hash": "c5f8c89871b3bad6",
+      "source_code_hash": "f1a6d625064a6d18",
+      "schemas": "amm-tools/3",
+      "sessions_or_entries": 7,
+      "unit": "sessions",
+      "calls": 83,
+      "exact": 7,
+      "within_tolerance": 0,
+      "expected_change_or_differing": 0,
+      "numeric_differences": 0,
+      "decision_changes": 0,
+      "reconciliation_note": "Present in submitted Table S6; replayed on earlier build f1a6d625064a6d18."
+    },
+    {
+      "stratum_id": "release_tutorial",
+      "table_s6_label": "Earlier tutorials",
+      "in_submitted_table_s6": true,
+      "source_record": "results/verification/v10/T15_v10.csv",
+      "tested_build_category": "earlier_pre_v020_build",
+      "replay_code_hash": "f1a6d625064a6d18",
+      "replay_checker_hash": "c5f8c89871b3bad6",
+      "source_code_hash": "5970bf55108f1584",
+      "schemas": "amm-tools/2",
+      "sessions_or_entries": 2,
+      "unit": "sessions",
+      "calls": 20,
+      "exact": 2,
+      "within_tolerance": 0,
+      "expected_change_or_differing": 0,
+      "numeric_differences": 0,
+      "decision_changes": 0,
+      "reconciliation_note": "Present in submitted Table S6 (02_session and 03_session)."
+    },
+    {
+      "stratum_id": "release_gui",
+      "table_s6_label": "Earlier browser sessions",
+      "in_submitted_table_s6": true,
+      "source_record": "results/verification/v10/T15_v10.csv",
+      "tested_build_category": "earlier_pre_v020_build",
+      "replay_code_hash": "f1a6d625064a6d18",
+      "replay_checker_hash": "c5f8c89871b3bad6",
+      "source_code_hash": "5970bf55108f1584",
+      "schemas": "amm-tools/2",
+      "sessions_or_entries": 3,
+      "unit": "sessions",
+      "calls": 19,
+      "exact": 3,
+      "within_tolerance": 0,
+      "expected_change_or_differing": 0,
+      "numeric_differences": 0,
+      "decision_changes": 0,
+      "reconciliation_note": "Present in submitted Table S6 (3 recorded GUI sessions)."
+    },
+    {
+      "stratum_id": "release_smoke",
+      "table_s6_label": "Earlier smoke tests",
+      "in_submitted_table_s6": true,
+      "source_record": "results/verification/v10/T15_v10.csv",
+      "tested_build_category": "earlier_pre_v020_build",
+      "replay_code_hash": "f1a6d625064a6d18",
+      "replay_checker_hash": "c5f8c89871b3bad6",
+      "source_code_hash": "90f3823f15cbeff4",
+      "schemas": "amm-tools/1",
+      "sessions_or_entries": 5,
+      "unit": "sessions",
+      "calls": 54,
+      "exact": 5,
+      "within_tolerance": 0,
+      "expected_change_or_differing": 0,
+      "numeric_differences": 0,
+      "decision_changes": 0,
+      "reconciliation_note": "Present in submitted Table S6 (5 smoke sessions)."
+    },
+    {
+      "stratum_id": "xenv_linux",
+      "table_s6_label": "Linux container",
+      "in_submitted_table_s6": true,
+      "source_record": "results/verification/v10/T15_v10.csv",
+      "tested_build_category": "earlier_pre_v020_build",
+      "replay_code_hash": "f1a6d625064a6d18",
+      "replay_checker_hash": "c5f8c89871b3bad6",
+      "source_code_hash": "5970bf55108f1584 90f3823f15cbeff4",
+      "schemas": "amm-tools/1 amm-tools/2",
+      "sessions_or_entries": 3,
+      "unit": "sessions",
+      "calls": 30,
+      "exact": 1,
+      "within_tolerance": 2,
+      "expected_change_or_differing": 0,
+      "numeric_differences": 307,
+      "decision_changes": 0,
+      "reconciliation_note": "Present in submitted Table S6; max_rel_T64=9.5357e-9, max_rel_T32=0; 03_session report.json hash difference traced by diagnostic D3 to float64 round-off (<=6e-15 relative)."
+    },
+    {
+      "stratum_id": "v2_main_sessions",
+      "table_s6_label": "V2 acceptance matrix \u2014 main sessions (omitted from submitted Table S6)",
+      "in_submitted_table_s6": false,
+      "source_record": "results/verification/v2/replays.csv & T15_v10.csv",
+      "tested_build_category": "earlier_pre_v020_build",
+      "replay_code_hash": "f1a6d625064a6d18",
+      "replay_checker_hash": "c5f8c89871b3bad6",
+      "source_code_hash": "f1a6d625064a6d18",
+      "schemas": "amm-tools/2 amm-tools/3",
+      "sessions_or_entries": 170,
+      "unit": "sessions",
+      "calls": 937,
+      "exact": 170,
+      "within_tolerance": 0,
+      "expected_change_or_differing": 0,
+      "numeric_differences": 0,
+      "decision_changes": 0,
+      "reconciliation_note": "Restored stratum: 170/170 exact main sessions across 937 calls (main text cited 170/170, omitted from submitted Table S6)."
+    },
+    {
+      "stratum_id": "v2_additional_probes",
+      "table_s6_label": "V2 acceptance matrix \u2014 additional pre-fix probes (omitted from submitted Table S6)",
+      "in_submitted_table_s6": false,
+      "source_record": "results/verification/v2/replays.csv & T15_v10.csv",
+      "tested_build_category": "earlier_pre_v020_build",
+      "replay_code_hash": "f1a6d625064a6d18",
+      "replay_checker_hash": "c5f8c89871b3bad6",
+      "source_code_hash": "pre-V2-fix build",
+      "schemas": "amm-tools/2 amm-tools/3",
+      "sessions_or_entries": 3,
+      "unit": "sessions",
+      "calls": 64,
+      "exact": 1,
+      "within_tolerance": 0,
+      "expected_change_or_differing": 2,
+      "numeric_differences": 0,
+      "decision_changes": 0,
+      "reconciliation_note": "Restored stratum: S10_refuted_budget exact (9/9 calls); S01_targets (46 calls, 8 mismatches at seqs 41-46) and S03_underspecified (9 calls, 1 mismatch at seq 7) differ strictly due to fixes V2-2..V2-4 (NOTES_V2_fixes.md)."
+    },
+    {
+      "stratum_id": "probe_old",
+      "table_s6_label": "Older-code pre-E4 probes P1-P5 (omitted from submitted Table S6)",
+      "in_submitted_table_s6": false,
+      "source_record": "results/verification/v10/T15_v10.csv & replays.csv",
+      "tested_build_category": "earlier_pre_v020_build",
+      "replay_code_hash": "f1a6d625064a6d18",
+      "replay_checker_hash": "c5f8c89871b3bad6",
+      "source_code_hash": "b072e26f18aac521",
+      "schemas": "amm-tools/1",
+      "sessions_or_entries": 5,
+      "unit": "sessions",
+      "calls": 58,
+      "exact": 0,
+      "within_tolerance": 0,
+      "expected_change_or_differing": 5,
+      "numeric_differences": 0,
+      "decision_changes": 0,
+      "reconciliation_note": "Restored stratum: 0/5 exact across P1-P5 (58 calls) strictly from schema/contract field additions after b072e26f18aac521; 0 numeric differences and 0 decision/ok/error changes."
+    },
+    {
+      "stratum_id": "release_reference",
+      "table_s6_label": "Reference certificate bit-identity check (omitted from submitted Table S6)",
+      "in_submitted_table_s6": false,
+      "source_record": "results/verification/v10/T15_v10.csv",
+      "tested_build_category": "earlier_pre_v020_build",
+      "replay_code_hash": "f1a6d625064a6d18",
+      "replay_checker_hash": "c5f8c89871b3bad6",
+      "source_code_hash": "5970bf55108f1584",
+      "schemas": "-",
+      "sessions_or_entries": 132,
+      "unit": "reference_entries",
+      "calls": 0,
+      "exact": 132,
+      "within_tolerance": 0,
+      "expected_change_or_differing": 0,
+      "numeric_differences": 0,
+      "decision_changes": 0,
+      "reconciliation_note": "Restored stratum: 132/132 bit-identical reference entries against b1b3_reference_final.json (checker field and timing excluded)."
+    }
+  ],
+  "omitted_strata_restored": [
+    "v2_main_sessions",
+    "v2_additional_probes",
+    "probe_old",
+    "release_reference"
+  ],
+  "v2_breakdown": {
+    "total_rows": 173,
+    "main_sessions": {
+      "total": 170,
+      "exact": 170,
+      "calls": 937
+    },
+    "additional_probes": {
+      "total": 3,
+      "exact": 1,
+      "differing": 2,
+      "calls": 64,
+      "details": [
+        {
+          "log": "results/verification/v2/sessions/probe/lib/S01_targets/session.jsonl",
+          "n_calls": 46,
+          "exact": false,
+          "mismatches": 8,
+          "mismatch_tools": "41:set_target:ok;42:check_bounds:state_hash;42:check_bounds:result;43:set_target:state_hash;44:set_target:state_hash;44:set_target:error;45:set_target:state_hash;46:set_target:state_hash"
+        },
+        {
+          "log": "results/verification/v2/sessions/probe/lib/S03_underspecified/session.jsonl",
+          "n_calls": 9,
+          "exact": false,
+          "mismatches": 1,
+          "mismatch_tools": "7:check_bounds:result"
+        },
+        {
+          "log": "results/verification/v2/sessions/probe/lib/S10_refuted_budget/session.jsonl",
+          "n_calls": 9,
+          "exact": true,
+          "mismatches": 0,
+          "mismatch_tools": ""
+        }
+      ]
+    }
+  },
+  "probe_old_breakdown": {
+    "total": 5,
+    "exact": 0,
+    "differing": 5,
+    "calls": 58,
+    "numeric_differences": 0,
+    "decision_changes": 0,
+    "logs": [
+      "results/probe/C/P1/session/session.jsonl",
+      "results/probe/C/P2/session/session.jsonl",
+      "results/probe/C/P3/session/session.jsonl",
+      "results/probe/C/P4/session/session.jsonl",
+      "results/probe/C/P5/session/session.jsonl"
+    ]
+  },
+  "b6_vs_b7_vs_v020_wheel_distinction": {
+    "B6_earlier_build": {
+      "code_hash": "5970bf55108f1584",
+      "checker_hash": "f141e46cb67a78db",
+      "cpu_pytest_result": "90 passed, 3 skipped, 1 deselected, 0 failed (both Windows clean venv and Linux python:3.12-slim WSL2 container)",
+      "source": "results/software/NOTES_B6.md"
+    },
+    "B7_earlier_pre_v020_build": {
+      "wheel_sha256": "69025768650ba2ed135c4a807171aeedaa23d54c77e43377b2de07e0ef107484",
+      "code_hash": "f1a6d625064a6d18",
+      "checker_hash": "c5f8c89871b3bad6",
+      "cpu_pytest_result": "114 passed, 3 skipped, 1 deselected, 0 failed (Windows 538.52 s; Linux python:3.12-slim WSL2 603.14 s)",
+      "linux_command_defect": "T14_b7.csv copied Windows gpulock_run.py / CUDA_VISIBLE_DEVICES=-1 command onto the Linux row",
+      "actual_linux_command_from_run_linux_sh": "MKL_NUM_THREADS=8 python -m pytest -q -m \"not gpu\" -rs --durations=10 -p no:cacheprovider tests (inside python:3.12-slim container under WSL2; AMM_DATA_DIR=/data; no gpulock_run.py; no CUDA_VISIBLE_DEVICES=-1)",
+      "source": "results/software/b7/T14_b7.csv & run_linux.sh"
+    },
+    "archived_v020_released_wheel": {
+      "wheel_path": "C:\\AI\\AgenticMetamaterials\\release\\dist\\amm-0.2.0-py3-none-any.whl",
+      "wheel_bytes": 114328,
+      "wheel_sha256": "4a300c5e3a2ffc78586d29d78b261a771e420be27056ff3a8140f0827078b31a",
+      "code_hash": "bb1a90cdc52b7f93",
+      "checker_hash": "f99ce2b2f65d7630",
+      "tested_in_b7": false,
+      "tested_in_t12": true
+    }
+  },
+  "immutable_parent_files_verified_untouched": {
+    "C:\\AI\\AgenticMetamaterials\\results\\software\\b7\\T14_b7.csv": {
+      "bytes": 723,
+      "sha256": "0b91fd04c0573777b9ea28dbdf4fc6cfdd4d4c80e240f766bad4905985bce1f0"
+    },
+    "C:\\AI\\AgenticMetamaterials\\results\\verification\\v10\\T15_v10.csv": {
+      "bytes": 4236,
+      "sha256": "eb54b606e16b5269a1683779262d64a2cde612eca67394a2bc29772eb56f0d2f"
+    },
+    "C:\\AI\\AgenticMetamaterials\\results\\verification\\v2\\replays.csv": {
+      "bytes": 28641,
+      "sha256": "554c212f53932c68c9e5f7a2249d41f2e4b8b97e01cc96a10c09bc9d9464dcbe"
+    },
+    "C:\\AI\\AgenticMetamaterials\\release\\dist\\amm-0.2.0-py3-none-any.whl": {
+      "bytes": 114328,
+      "sha256": "4a300c5e3a2ffc78586d29d78b261a771e420be27056ff3a8140f0827078b31a"
+    }
+  }
+}

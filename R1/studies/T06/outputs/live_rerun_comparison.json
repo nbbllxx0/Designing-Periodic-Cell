@@ -1,0 +1,811 @@
+[
+  {
+    "case_id": "g2_867a7e97a71e67e6",
+    "kind": "schwarz_p",
+    "params": {
+      "density": 0.15,
+      "mode": "sheet"
+    },
+    "nu": 0.3,
+    "description": "50-cell static borderline TPMS (schwarz_p sheet phi=0.15): mv=4 skips (32,48,64)->(48,64,80)",
+    "solve_meta": {
+      "reused_solves": 10,
+      "newly_solved": 5,
+      "total_cached_new": 5,
+      "parity_check": {
+        "n": 64,
+        "phase": 0.0,
+        "max_abs_diff": 1.6653345369377348e-15,
+        "diffs": {
+          "E100": 1.0408340855860843e-16,
+          "G": 6.938893903907228e-18,
+          "bulk": 6.938893903907228e-18,
+          "density": 0.0,
+          "nu100": 1.6653345369377348e-15
+        },
+        "seconds": 7.17
+      },
+      "solve_seconds": 73.87
+    },
+    "outcomes": [
+      {
+        "setting": "s=2.0,mv=4,5ph,cap=1",
+        "safety": 2.0,
+        "feature_min_voxels": 4.0,
+        "p_max": 1.0,
+        "phase_set": "5ph_{0,0.125,0.25,0.375,0.5}",
+        "stored_rung": [
+          32,
+          48,
+          64
+        ],
+        "fixed_rung_verdict": "undetermined",
+        "fixed_rung_reason": "load-path feature 0.05848 a spans 3.74 voxels at n = 64 (< 4): raise the resolution",
+        "stored_only_adaptive_status": "unavailable_needs_finer_rung",
+        "live_adaptive_status": "verified_later_rung_stored",
+        "live_adaptive_rung": [
+          48,
+          64,
+          80
+        ],
+        "live_adaptive_verdict": "certified",
+        "live_adaptive_reason": null,
+        "live_margin_value": 0.028377942389947862,
+        "live_margin_unit": "rel_target_margin",
+        "verdict_changed_fixed_vs_live": true,
+        "g2_30_claims_live_rung": {
+          "live_rung": [
+            48,
+            64,
+            80
+          ],
+          "live_voxels": 4.678300858899106,
+          "false_certified": 0,
+          "true_certified": 12,
+          "false_refuted": 13,
+          "true_refuted": 0,
+          "refuted": 13,
+          "false_undetermined": 2,
+          "true_undetermined": 3,
+          "undetermined": 5,
+          "min_cert_rel_margin": 8.698844481498799e-05,
+          "margin_unit": "rel_claim_margin",
+          "fixed_rung_true_certified": 0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "g2_9fe1d5c78b597e77",
+    "kind": "diamond",
+    "params": {
+      "density": 0.25,
+      "mode": "sheet"
+    },
+    "nu": 0.3,
+    "description": "50-cell static borderline TPMS (diamond sheet phi=0.25): mv=4 skips (32,48,64)->(48,64,80)",
+    "solve_meta": {
+      "reused_solves": 10,
+      "newly_solved": 5,
+      "total_cached_new": 5,
+      "parity_check": {
+        "n": 64,
+        "phase": 0.0,
+        "max_abs_diff": 1.1102230246251565e-16,
+        "diffs": {
+          "E100": 4.163336342344337e-17,
+          "G": 6.938893903907228e-18,
+          "bulk": 2.7755575615628914e-17,
+          "density": 0.0,
+          "nu100": 1.1102230246251565e-16
+        },
+        "seconds": 13.0
+      },
+      "solve_seconds": 182.52
+    },
+    "outcomes": [
+      {
+        "setting": "s=2.0,mv=4,5ph,cap=1",
+        "safety": 2.0,
+        "feature_min_voxels": 4.0,
+        "p_max": 1.0,
+        "phase_set": "5ph_{0,0.125,0.25,0.375,0.5}",
+        "stored_rung": [
+          32,
+          48,
+          64
+        ],
+        "fixed_rung_verdict": "undetermined",
+        "fixed_rung_reason": "load-path feature 0.05848 a spans 3.74 voxels at n = 64 (< 4): raise the resolution",
+        "stored_only_adaptive_status": "unavailable_needs_finer_rung",
+        "live_adaptive_status": "verified_later_rung_stored",
+        "live_adaptive_rung": [
+          48,
+          64,
+          80
+        ],
+        "live_adaptive_verdict": "certified",
+        "live_adaptive_reason": null,
+        "live_margin_value": 0.022671850118875073,
+        "live_margin_unit": "rel_target_margin",
+        "verdict_changed_fixed_vs_live": true,
+        "g2_30_claims_live_rung": {
+          "live_rung": [
+            48,
+            64,
+            80
+          ],
+          "live_voxels": 4.678300858899106,
+          "false_certified": 0,
+          "true_certified": 12,
+          "false_refuted": 13,
+          "true_refuted": 0,
+          "refuted": 13,
+          "false_undetermined": 2,
+          "true_undetermined": 3,
+          "undetermined": 5,
+          "min_cert_rel_margin": 0.00018687341252787167,
+          "margin_unit": "rel_claim_margin",
+          "fixed_rung_true_certified": 0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "g2_e150510ea221d968",
+    "kind": "iwp",
+    "params": {
+      "density": 0.25,
+      "mode": "sheet"
+    },
+    "nu": 0.3,
+    "description": "50-cell static borderline TPMS (iwp sheet phi=0.25): mv=4 skips (32,48,64)->(48,64,80)",
+    "solve_meta": {
+      "reused_solves": 10,
+      "newly_solved": 5,
+      "total_cached_new": 5,
+      "parity_check": null,
+      "solve_seconds": 139.73
+    },
+    "outcomes": [
+      {
+        "setting": "s=2.0,mv=4,5ph,cap=1",
+        "safety": 2.0,
+        "feature_min_voxels": 4.0,
+        "p_max": 1.0,
+        "phase_set": "5ph_{0,0.125,0.25,0.375,0.5}",
+        "stored_rung": [
+          32,
+          48,
+          64
+        ],
+        "fixed_rung_verdict": "undetermined",
+        "fixed_rung_reason": "load-path feature 0.05848 a spans 3.74 voxels at n = 64 (< 4): raise the resolution",
+        "stored_only_adaptive_status": "unavailable_needs_finer_rung",
+        "live_adaptive_status": "verified_later_rung_stored",
+        "live_adaptive_rung": [
+          48,
+          64,
+          80
+        ],
+        "live_adaptive_verdict": "certified",
+        "live_adaptive_reason": null,
+        "live_margin_value": 0.028188386006162695,
+        "live_margin_unit": "rel_target_margin",
+        "verdict_changed_fixed_vs_live": true,
+        "g2_30_claims_live_rung": {
+          "live_rung": [
+            48,
+            64,
+            80
+          ],
+          "live_voxels": 4.678300858899106,
+          "false_certified": 0,
+          "true_certified": 10,
+          "false_refuted": 12,
+          "true_refuted": 0,
+          "refuted": 12,
+          "false_undetermined": 3,
+          "true_undetermined": 5,
+          "undetermined": 8,
+          "min_cert_rel_margin": 0.004999499876768427,
+          "margin_unit": "rel_claim_margin",
+          "fixed_rung_true_certified": 0
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "v1b_thin_sl_c0.402_w0.061",
+    "kind": "sphere_ligaments",
+    "params": {
+      "c": 0.402036,
+      "w": 0.060598
+    },
+    "nu": 0.3,
+    "description": "v1b finite-cell borderline resonator (w=0.0606): mv=4 skips (32,48,64)->(48,64,80)",
+    "solve_meta": {
+      "reused_solves": 10,
+      "newly_solved": 5,
+      "total_cached_new": 5,
+      "parity_check": null,
+      "solve_seconds": 184.14
+    },
+    "outcomes": [
+      {
+        "setting": "s=2.0,mv=4,5ph,cap=1",
+        "safety": 2.0,
+        "feature_min_voxels": 4.0,
+        "p_max": 1.0,
+        "phase_set": "5ph_{0,0.125,0.25,0.375,0.5}",
+        "stored_rung": [
+          32,
+          48,
+          64
+        ],
+        "fixed_rung_verdict": "undetermined",
+        "fixed_rung_reason": "load-path feature 0.0606 a spans 3.88 voxels at n = 64 (< 4): raise the resolution",
+        "stored_only_adaptive_status": "unavailable_needs_finer_rung",
+        "live_adaptive_status": "verified_later_rung_stored",
+        "live_adaptive_rung": [
+          48,
+          64,
+          80
+        ],
+        "live_adaptive_verdict": "certified",
+        "live_adaptive_reason": null,
+        "live_margin_value": null,
+        "live_margin_unit": "no_static_targets",
+        "verdict_changed_fixed_vs_live": true,
+        "v1b_10_bounds_live_rung": {
+          "E100": {
+            "lo": "sound",
+            "hi": "sound",
+            "lo_2u": 4.761814975039126,
+            "hi_2u": 2.5735688683123517
+          },
+          "G": {
+            "lo": "sound",
+            "hi": "sound",
+            "lo_2u": 7.433008226165691,
+            "hi_2u": 3.5613537123681693
+          },
+          "bulk": {
+            "lo": "sound",
+            "hi": "sound",
+            "lo_2u": 4.766209160503015,
+            "hi_2u": 2.5785797050702253
+          },
+          "density": {
+            "lo": "marginal",
+            "hi": "marginal",
+            "lo_2u": 0.2084359625451436,
+            "hi_2u": 0.5408316452732617
+          },
+          "nu100": {
+            "lo": "sound",
+            "hi": "sound",
+            "lo_2u": 4.869232941458228,
+            "hi_2u": 2.71953219370464
+          }
+        }
+      }
+    ]
+  },
+  {
+    "case_id": "eng_316L_nominal",
+    "kind": "cube_bars",
+    "params": {
+      "c": 0.786957,
+      "w": 0.06
+    },
+    "nu": 0.3,
+    "description": "Engineering 316L nominal (w=0.06): mv=4 skips (32,48,64)->(48,64,80)",
+    "solve_meta": {
+      "reused_solves": 10,
+      "newly_solved": 5,
+      "total_cached_new": 5,
+      "parity_check": null,
+      "solve_seconds": 304.95
+    },
+    "outcomes": [
+      {
+        "setting": "s=2.0,mv=4,5ph,cap=1",
+        "safety": 2.0,
+        "feature_min_voxels": 4.0,
+        "p_max": 1.0,
+        "phase_set": "5ph_{0,0.125,0.25,0.375,0.5}",
+        "stored_rung": [
+          32,
+          48,
+          64
+        ],
+        "fixed_rung_verdict": "undetermined",
+        "fixed_rung_reason": "load-path feature 0.06 a spans 3.84 voxels at n = 64 (< 4): raise the resolution",
+        "stored_only_adaptive_status": "unavailable_needs_finer_rung",
+        "live_adaptive_status": "verified_later_rung_stored",
+        "live_adaptive_rung": [
+          48,
+          64,
+          80
+        ],
+        "live_adaptive_verdict": "certified",
+        "live_adaptive_reason": null,
+        "live_margin_value": null,
+        "live_margin_unit": "no_static_targets",
+        "verdict_changed_fixed_vs_live": true
+      }
+    ]
+  },
+  {
+    "case_id": "eng_mount_octet_ref",
+    "kind": "octet",
+    "params": {
+      "R": 0.2,
+      "r": 0.05913
+    },
+    "nu": 0.39,
+    "description": "Engineering mount octet reference: s=3.0 climbs (32,48,64)->(48,64,80)",
+    "solve_meta": {
+      "reused_solves": 10,
+      "newly_solved": 10,
+      "total_cached_new": 10,
+      "parity_check": null,
+      "solve_seconds": 359.75
+    },
+    "outcomes": [
+      {
+        "setting": "s=3.0,mv=3,5ph,cap=1",
+        "safety": 3.0,
+        "feature_min_voxels": 3.0,
+        "p_max": 1.0,
+        "phase_set": "5ph_{0,0.125,0.25,0.375,0.5}",
+        "stored_rung": [
+          32,
+          48,
+          64
+        ],
+        "fixed_rung_verdict": "undetermined",
+        "fixed_rung_reason": null,
+        "stored_only_adaptive_status": "unavailable_needs_finer_rung",
+        "live_adaptive_status": "verified_later_rung_stored",
+        "live_adaptive_rung": [
+          64,
+          80,
+          96
+        ],
+        "live_adaptive_verdict": "certified",
+        "live_adaptive_reason": null,
+        "live_margin_value": 0.0319616389432075,
+        "live_margin_unit": "rel_target_margin",
+        "verdict_changed_fixed_vs_live": true
+      }
+    ]
+  },
+  {
+    "case_id": "bench_S19_681bb6c1a463fc79",
+    "kind": "schwarz_p",
+    "params": {
+      "density": 0.14,
+      "mode": "sheet"
+    },
+    "nu": 0.3,
+    "description": "Benchmark TPMS Schwarz P sheet (3.24 vox at n=64): mv=4 skips (32,48,64)->(48,64,80)",
+    "solve_meta": {
+      "reused_solves": 10,
+      "newly_solved": 5,
+      "total_cached_new": 5,
+      "parity_check": null,
+      "solve_seconds": 69.54
+    },
+    "outcomes": [
+      {
+        "setting": "s=2.0,mv=4,5ph,cap=1",
+        "safety": 2.0,
+        "feature_min_voxels": 4.0,
+        "p_max": 1.0,
+        "phase_set": "5ph_{0,0.125,0.25,0.375,0.5}",
+        "stored_rung": [
+          32,
+          48,
+          64
+        ],
+        "fixed_rung_verdict": "undetermined",
+        "fixed_rung_reason": "load-path feature 0.05065 a spans 3.24 voxels at n = 64 (< 4): raise the resolution",
+        "stored_only_adaptive_status": "unavailable_needs_finer_rung",
+        "live_adaptive_status": "verified_later_rung_stored",
+        "live_adaptive_rung": [
+          48,
+          64,
+          80
+        ],
+        "live_adaptive_verdict": "certified",
+        "live_adaptive_reason": null,
+        "live_margin_value": 0.1249654968694341,
+        "live_margin_unit": "rel_target_margin",
+        "verdict_changed_fixed_vs_live": true
+      }
+    ]
+  },
+  {
+    "case_id": "bench_S07_aa3e84b2f34c32a1",
+    "kind": "diamond",
+    "params": {
+      "density": 0.207638,
+      "mode": "sheet"
+    },
+    "nu": 0.3,
+    "description": "Benchmark TPMS Diamond sheet (3.11 vox at n=64, 3.88 at n=80): mv=4 skips to (64,80,96)",
+    "solve_meta": {
+      "reused_solves": 5,
+      "newly_solved": 10,
+      "total_cached_new": 10,
+      "parity_check": null,
+      "solve_seconds": 463.26
+    },
+    "outcomes": [
+      {
+        "setting": "s=2.0,mv=4,5ph,cap=1",
+        "safety": 2.0,
+        "feature_min_voxels": 4.0,
+        "p_max": 1.0,
+        "phase_set": "5ph_{0,0.125,0.25,0.375,0.5}",
+        "stored_rung": [
+          32,
+          48,
+          64
+        ],
+        "fixed_rung_verdict": "undetermined",
+        "fixed_rung_reason": "load-path feature 0.04852 a spans 3.11 voxels at n = 64 (< 4): raise the resolution",
+        "stored_only_adaptive_status": "unavailable_needs_finer_rung",
+        "live_adaptive_status": "verified_later_rung_stored",
+        "live_adaptive_rung": [
+          64,
+          80,
+          96
+        ],
+        "live_adaptive_verdict": "certified",
+        "live_adaptive_reason": null,
+        "live_margin_value": 0.41562723020019826,
+        "live_margin_unit": "rel_target_margin",
+        "verdict_changed_fixed_vs_live": true
+      }
+    ]
+  },
+  {
+    "case_id": "bench_M09_380c4824d89ea3a9",
+    "kind": "sphere_ligaments",
+    "params": {
+      "c": 0.427955,
+      "w": 0.280512
+    },
+    "nu": 0.3,
+    "description": "Benchmark M09 resonator: s=1.0/1.25 and 1ph fail noise-gate at (32,48,64)->climb to (48,64,80)",
+    "solve_meta": {
+      "reused_solves": 10,
+      "newly_solved": 10,
+      "total_cached_new": 10,
+      "parity_check": null,
+      "solve_seconds": 1243.68
+    },
+    "outcomes": [
+      {
+        "setting": "s=1.0,mv=3,5ph,cap=1",
+        "safety": 1.0,
+        "feature_min_voxels": 3.0,
+        "p_max": 1.0,
+        "phase_set": "5ph_{0,0.125,0.25,0.375,0.5}",
+        "stored_rung": [
+          32,
+          48,
+          64
+        ],
+        "fixed_rung_verdict": "undetermined",
+        "fixed_rung_reason": null,
+        "stored_only_adaptive_status": "unavailable_needs_finer_rung",
+        "live_adaptive_status": "verified_later_rung_stored",
+        "live_adaptive_rung": [
+          48,
+          64,
+          80
+        ],
+        "live_adaptive_verdict": "certified",
+        "live_adaptive_reason": null,
+        "live_margin_value": 0.12106562362957045,
+        "live_margin_unit": "rel_target_margin",
+        "verdict_changed_fixed_vs_live": true
+      },
+      {
+        "setting": "s=1.25,mv=3,5ph,cap=1",
+        "safety": 1.25,
+        "feature_min_voxels": 3.0,
+        "p_max": 1.0,
+        "phase_set": "5ph_{0,0.125,0.25,0.375,0.5}",
+        "stored_rung": [
+          32,
+          48,
+          64
+        ],
+        "fixed_rung_verdict": "undetermined",
+        "fixed_rung_reason": null,
+        "stored_only_adaptive_status": "unavailable_needs_finer_rung",
+        "live_adaptive_status": "verified_later_rung_stored",
+        "live_adaptive_rung": [
+          48,
+          64,
+          80
+        ],
+        "live_adaptive_verdict": "certified",
+        "live_adaptive_reason": null,
+        "live_margin_value": 0.11785866368347916,
+        "live_margin_unit": "rel_target_margin",
+        "verdict_changed_fixed_vs_live": true
+      },
+      {
+        "setting": "s=2.0,mv=3,1ph,cap=1",
+        "safety": 2.0,
+        "feature_min_voxels": 3.0,
+        "p_max": 1.0,
+        "phase_set": "1ph_{0}",
+        "stored_rung": [
+          32,
+          48,
+          64
+        ],
+        "fixed_rung_verdict": "undetermined",
+        "fixed_rung_reason": null,
+        "stored_only_adaptive_status": "unavailable_needs_finer_rung",
+        "live_adaptive_status": "verified_later_rung_stored",
+        "live_adaptive_rung": [
+          64,
+          80,
+          96
+        ],
+        "live_adaptive_verdict": "undetermined",
+        "live_adaptive_reason": null,
+        "live_margin_value": 0.12340486808368908,
+        "live_margin_unit": "rel_target_margin",
+        "verdict_changed_fixed_vs_live": false
+      }
+    ]
+  },
+  {
+    "case_id": "bench_M11_2effc48ef52bbe43",
+    "kind": "schwarz_p",
+    "params": {
+      "density": 0.221072,
+      "mode": "network"
+    },
+    "nu": 0.39,
+    "description": "Benchmark M11 Schwarz P network (3.62 vox at n=64): 3ph and mv=4 climb (32,48,64)->(48,64,80)",
+    "solve_meta": {
+      "reused_solves": 10,
+      "newly_solved": 5,
+      "total_cached_new": 5,
+      "parity_check": null,
+      "solve_seconds": 170.71
+    },
+    "outcomes": [
+      {
+        "setting": "s=2.0,mv=3,3ph,cap=1",
+        "safety": 2.0,
+        "feature_min_voxels": 3.0,
+        "p_max": 1.0,
+        "phase_set": "3ph_{0,0.25,0.5}",
+        "stored_rung": [
+          32,
+          48,
+          64
+        ],
+        "fixed_rung_verdict": "undetermined",
+        "fixed_rung_reason": null,
+        "stored_only_adaptive_status": "unavailable_needs_finer_rung",
+        "live_adaptive_status": "verified_later_rung_stored",
+        "live_adaptive_rung": [
+          48,
+          64,
+          80
+        ],
+        "live_adaptive_verdict": "certified",
+        "live_adaptive_reason": null,
+        "live_margin_value": 0.1811282833269971,
+        "live_margin_unit": "rel_target_margin",
+        "verdict_changed_fixed_vs_live": true
+      },
+      {
+        "setting": "s=2.0,mv=4,5ph,cap=1",
+        "safety": 2.0,
+        "feature_min_voxels": 4.0,
+        "p_max": 1.0,
+        "phase_set": "5ph_{0,0.125,0.25,0.375,0.5}",
+        "stored_rung": [
+          32,
+          48,
+          64
+        ],
+        "fixed_rung_verdict": "undetermined",
+        "fixed_rung_reason": "load-path feature 0.05661 a spans 3.62 voxels at n = 64 (< 4): raise the resolution",
+        "stored_only_adaptive_status": "unavailable_needs_finer_rung",
+        "live_adaptive_status": "verified_later_rung_stored",
+        "live_adaptive_rung": [
+          48,
+          64,
+          80
+        ],
+        "live_adaptive_verdict": "certified",
+        "live_adaptive_reason": null,
+        "live_margin_value": 0.180762328747811,
+        "live_margin_unit": "rel_target_margin",
+        "verdict_changed_fixed_vs_live": true
+      }
+    ]
+  },
+  {
+    "case_id": "bench_M11_7990ca6173b0fd78",
+    "kind": "sc",
+    "params": {
+      "r": 0.054348,
+      "R": 0.32
+    },
+    "nu": 0.39,
+    "description": "Benchmark M11 SC strut: 3ph and 1ph climb (32,48,64)->(48,64,80)",
+    "solve_meta": {
+      "reused_solves": 10,
+      "newly_solved": 10,
+      "total_cached_new": 10,
+      "parity_check": null,
+      "solve_seconds": 248.73
+    },
+    "outcomes": [
+      {
+        "setting": "s=2.0,mv=3,3ph,cap=1",
+        "safety": 2.0,
+        "feature_min_voxels": 3.0,
+        "p_max": 1.0,
+        "phase_set": "3ph_{0,0.25,0.5}",
+        "stored_rung": [
+          32,
+          48,
+          64
+        ],
+        "fixed_rung_verdict": "undetermined",
+        "fixed_rung_reason": null,
+        "stored_only_adaptive_status": "unavailable_needs_finer_rung",
+        "live_adaptive_status": "verified_later_rung_stored",
+        "live_adaptive_rung": [
+          64,
+          80,
+          96
+        ],
+        "live_adaptive_verdict": "undetermined",
+        "live_adaptive_reason": null,
+        "live_margin_value": 0.3743018110247493,
+        "live_margin_unit": "rel_target_margin",
+        "verdict_changed_fixed_vs_live": false
+      },
+      {
+        "setting": "s=2.0,mv=3,1ph,cap=1",
+        "safety": 2.0,
+        "feature_min_voxels": 3.0,
+        "p_max": 1.0,
+        "phase_set": "1ph_{0}",
+        "stored_rung": [
+          32,
+          48,
+          64
+        ],
+        "fixed_rung_verdict": "undetermined",
+        "fixed_rung_reason": null,
+        "stored_only_adaptive_status": "unavailable_needs_finer_rung",
+        "live_adaptive_status": "verified_later_rung_stored",
+        "live_adaptive_rung": [
+          64,
+          80,
+          96
+        ],
+        "live_adaptive_verdict": "undetermined",
+        "live_adaptive_reason": null,
+        "live_margin_value": 0.3718660572245796,
+        "live_margin_unit": "rel_target_margin",
+        "verdict_changed_fixed_vs_live": false
+      }
+    ]
+  },
+  {
+    "case_id": "bench_M09_71a318e34b5650f5",
+    "kind": "sphere_ligaments",
+    "params": {
+      "c": 0.430466,
+      "w": 0.25908
+    },
+    "nu": 0.3,
+    "description": "Benchmark M09 resonator (stored 48,64,80): stops earlier at (32,48,64) under 3ph/s=1.0/cap=1.5; climbs to (64,80,96) at s=3.0",
+    "solve_meta": {
+      "reused_solves": 10,
+      "newly_solved": 5,
+      "total_cached_new": 5,
+      "parity_check": null,
+      "solve_seconds": 924.0
+    },
+    "outcomes": [
+      {
+        "setting": "s=2.0,mv=3,3ph,cap=1",
+        "safety": 2.0,
+        "feature_min_voxels": 3.0,
+        "p_max": 1.0,
+        "phase_set": "3ph_{0,0.25,0.5}",
+        "stored_rung": [
+          48,
+          64,
+          80
+        ],
+        "fixed_rung_verdict": "undetermined",
+        "fixed_rung_reason": null,
+        "stored_only_adaptive_status": "verified_earlier_rung",
+        "live_adaptive_status": "verified_earlier_rung",
+        "live_adaptive_rung": [
+          32,
+          48,
+          64
+        ],
+        "live_adaptive_verdict": "certified",
+        "live_adaptive_reason": null,
+        "live_margin_value": 0.0003208903430931167,
+        "live_margin_unit": "rel_target_margin",
+        "verdict_changed_fixed_vs_live": true
+      },
+      {
+        "setting": "s=2.0,mv=3,5ph,cap=1.5",
+        "safety": 2.0,
+        "feature_min_voxels": 3.0,
+        "p_max": 1.5,
+        "phase_set": "5ph_{0,0.125,0.25,0.375,0.5}",
+        "stored_rung": [
+          48,
+          64,
+          80
+        ],
+        "fixed_rung_verdict": "certified",
+        "fixed_rung_reason": null,
+        "stored_only_adaptive_status": "verified_earlier_rung",
+        "live_adaptive_status": "verified_earlier_rung",
+        "live_adaptive_rung": [
+          32,
+          48,
+          64
+        ],
+        "live_adaptive_verdict": "certified",
+        "live_adaptive_reason": null,
+        "live_margin_value": 0.003667697918826608,
+        "live_margin_unit": "rel_target_margin",
+        "verdict_changed_fixed_vs_live": false
+      },
+      {
+        "setting": "s=3.0,mv=3,5ph,cap=1",
+        "safety": 3.0,
+        "feature_min_voxels": 3.0,
+        "p_max": 1.0,
+        "phase_set": "5ph_{0,0.125,0.25,0.375,0.5}",
+        "stored_rung": [
+          48,
+          64,
+          80
+        ],
+        "fixed_rung_verdict": "undetermined",
+        "fixed_rung_reason": null,
+        "stored_only_adaptive_status": "unavailable_needs_finer_rung",
+        "live_adaptive_status": "verified_later_rung_stored",
+        "live_adaptive_rung": [
+          64,
+          80,
+          96
+        ],
+        "live_adaptive_verdict": "certified",
+        "live_adaptive_reason": null,
+        "live_margin_value": 0.003119195821426388,
+        "live_margin_unit": "rel_target_margin",
+        "verdict_changed_fixed_vs_live": true
+      }
+    ]
+  }
+]
